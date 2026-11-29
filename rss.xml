@@ -6,6 +6,14 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] bébé9 : un hacker met en vente 1,2 million d’emails et des listes de naissance</title>
+    <link>https://www.cyberattaque.org/bebe9-un-hacker-met-en-vente-12-million-demails-et-des-listes-de-naissance/</link>
+    <description>bébé9, l&amp;#8217;une des principales enseignes françaises de puériculture, est visée par une importante fuite de données revendiquée par...
+L’article bébé9 : un hacker met en vente 1,2 million d’emails et des listes de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 29 Nov 2026 08:04:52 +0000</pubDate>
+  </item>
+  <item>
     <title>[Élevé] College Board confirms data breach after unauthorized password changes</title>
     <link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
     <description>College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…</description>
@@ -26,39 +34,6 @@
 L’article Cyberattaque chez lePERMISLIBRE : les dossiers des candidats au permis de…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sat, 28 Nov 2026 12:28:45 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</title>
-    <link>https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html</link>
-    <description>Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
-
-"A cyber attack targeting pCloud Pass occurred,…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 28 Nov 2026 13:38:11 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Telegram alerte ses utilisateurs face à une vague de piratage massif des iPhone</title>
-    <link>https://www.cyberattaque.org/telegram-alerte-ses-utilisateurs-face-a-une-vague-de-piratage-massif-des-iphone/</link>
-    <description>Telegram lance une alerte de sécurité à destination des propriétaires d&amp;#8217;iPhone alors que plusieurs campagnes de piratage de...
-L’article Telegram alerte ses utilisateurs face à une vague de piratage massif des…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 28 Nov 2026 07:19:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Have I Been Pwned alerte ses clients sur un risque de vol d’identifiants</title>
-    <link>https://www.cyberattaque.org/have-i-been-pwned-alerte-ses-clients-sur-un-risque-de-vol-didentifiants/</link>
-    <description>L&amp;#8217;ironie est particulièrement frappante : Have I Been Pwned, l&amp;#8217;un des services les plus connus au monde pour...
-L’article Have I Been Pwned alerte ses clients sur un risque de vol d’identifiants est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 28 Nov 2026 07:03:23 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Centre hospitalier de Cadillac : l’établissement psychiatrique frappé par une cyberattaque</title>
-    <link>https://www.cyberattaque.org/centre-hospitalier-de-cadillac-letablissement-psychiatrique-frappe-par-une-cyberattaque/</link>
-    <description>Le Centre hospitalier de Cadillac, un établissement de référence dans le domaine de la psychiatrie en Gironde, confirme...
-L’article Centre hospitalier de Cadillac : l’établissement psychiatrique frappé par une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 28 Nov 2026 06:38:56 +0000</pubDate>
   </item>
 </channel>
 </rss>
