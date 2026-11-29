@@ -6,34 +6,26 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] New Balance Japan suffers breach exposing 3.7 million customer records</title>
+    <link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
+    <description>New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 29 Nov 2026 10:16:42 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Webz.io launches self-service dark web APIs with free monthly credits</title>
+    <link>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/</link>
+    <description>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 29 Nov 2026 09:20:29 -0500</pubDate>
+  </item>
+  <item>
     <title>[Élevé] bébé9 : un hacker met en vente 1,2 million d’emails et des listes de naissance</title>
     <link>https://www.cyberattaque.org/bebe9-un-hacker-met-en-vente-12-million-demails-et-des-listes-de-naissance/</link>
     <description>bébé9, l&amp;#8217;une des principales enseignes françaises de puériculture, est visée par une importante fuite de données revendiquée par...
 L’article bébé9 : un hacker met en vente 1,2 million d’emails et des listes de…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sun, 29 Nov 2026 08:04:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] College Board confirms data breach after unauthorized password changes</title>
-    <link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
-    <description>College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 28 Nov 2026 12:45:59 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
-    <link>https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</link>
-    <description>Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 28 Nov 2026 10:32:49 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque chez lePERMISLIBRE : les dossiers des candidats au permis de conduire aux mains des hackers</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-lepermislibre-les-dossiers-des-candidats-au-permis-de-conduire-aux-mains-des-pirates/</link>
-    <description>lePERMISLIBRE, l&amp;#8217;un des principaux acteurs de l&amp;#8217;auto-école en ligne en France, annonce à ses clients avoir été victime...
-L’article Cyberattaque chez lePERMISLIBRE : les dossiers des candidats au permis de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 28 Nov 2026 12:28:45 +0000</pubDate>
   </item>
 </channel>
 </rss>
