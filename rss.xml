@@ -6,6 +6,51 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] easyDNS data breach exposes customer personal info, AWS keys</title>
+    <link>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</link>
+    <description>Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 30 Nov 2026 03:53:56 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+    <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
+    <description>Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 30 Nov 2026 14:21:11 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Une IA aurait réussi à casser le chiffrement RSA : 21 des plus grands cryptographes mondiaux se mobilisent</title>
+    <link>https://www.cyberattaque.org/ia-cryptographe-cybersecurite/</link>
+    <description>Une intelligence artificielle aurait-elle réussi à mettre à mal l&amp;#8217;un des principaux piliers de la sécurité informatique mondiale...
+L’article Une IA aurait réussi à casser le chiffrement RSA : 21 des plus grands…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 30 Nov 2026 05:58:23 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
+    <link>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</link>
+    <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 30 Nov 2026 11:16:07 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Entoria : les dossiers d’invalidité et près de 10 000 numéros de Sécurité sociale en fuite</title>
+    <link>https://www.cyberattaque.org/entoria-les-dossiers-dinvalidite-et-pres-de-10-000-numeros-de-securite-sociale-en-fuite/</link>
+    <description>Entoria, l&amp;#8217;un des principaux courtiers grossistes en assurances français, est visé par une importante fuite de données particulièrement...
+L’article Entoria : les dossiers d’invalidité et près de 10 000 numéros de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 30 Nov 2026 05:36:04 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Comité Champagne : un hacker diffuse les données de milliers de vignerons et prestataires</title>
+    <link>https://www.cyberattaque.org/comite-champagne-un-hacker-diffuse-les-donnees-de-milliers-de-vignerons-et-prestataires/</link>
+    <description>Le Comité Champagne, organisme représentant les vignerons et les maisons de Champagne, est visé par une nouvelle fuite...
+L’article Comité Champagne : un hacker diffuse les données de milliers de vignerons et…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 30 Nov 2026 05:30:10 +0000</pubDate>
+  </item>
+  <item>
     <title>[Élevé] New Balance Japan suffers breach exposing 3.7 million customer records</title>
     <link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
     <description>New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]</description>
@@ -18,14 +63,6 @@
     <description>Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…</description>
     <source>BleepingComputer</source>
     <pubDate>Sun, 29 Nov 2026 09:20:29 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] bébé9 : un hacker met en vente 1,2 million d’emails et des listes de naissance</title>
-    <link>https://www.cyberattaque.org/bebe9-un-hacker-met-en-vente-12-million-demails-et-des-listes-de-naissance/</link>
-    <description>bébé9, l&amp;#8217;une des principales enseignes françaises de puériculture, est visée par une importante fuite de données revendiquée par...
-L’article bébé9 : un hacker met en vente 1,2 million d’emails et des listes de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 29 Nov 2026 08:04:52 +0000</pubDate>
   </item>
 </channel>
 </rss>
