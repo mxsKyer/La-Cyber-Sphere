@@ -6,6 +6,197 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Moyen] Hackers exploit new Acronis Backup vulnerability in the wild</title>
+    <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
+    <description>Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 02:37:14 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
+    <link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
+    <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 12:56:58 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
+    <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
+    <description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 12:38:57 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] PLC2SHELL : une faille critique menace les automates industriels à travers le monde</title>
+    <link>https://www.cyberattaque.org/plc2shell-faille-codesys-automates-industriels-cve-2026-127148/</link>
+    <description>Escalators, feux de circulation, chaînes de production automobile, tapis à bagages des aéroports ou encore stations de traitement...
+L’article PLC2SHELL : une faille critique menace les automates industriels à travers…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 05:40:46 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] LovSuit : les conversations intimes de 25 000 utilisateurs dont des mineurs diffusées sur le darkweb</title>
+    <link>https://www.cyberattaque.org/lovsuit-les-conversations-intimes-de-25-000-utilisateurs-dont-des-mineurs-diffusees-sur-le-darkweb/</link>
+    <description>LovSuit, un site de rencontres francophone accessible aux adolescents dès 15 ans, est concerné par une nouvelle diffusion...
+L’article LovSuit : les conversations intimes de 25 000 utilisateurs dont des mineurs…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 04:57:59 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
+    <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 09:49:14 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] DoorDash discloses data breach caused by AI-powered cyberattack</title>
+    <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
+    <description>DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 20:08:48 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Fake Meta Ads Manager apps in App Store stole Facebook accounts</title>
+    <link>https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</link>
+    <description>Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 17:14:03 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] American Bar Association battles AI-powered cyberattack</title>
+    <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
+    <description>The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 16:39:06 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical vBulletin flaw lets attackers run commands without logging in</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</link>
+    <description>A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 16:04:26 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] European Commission: Meta likely broke the law by allowing scam ads</title>
+    <link>https://therecord.media/ec-says-meta-likely-broke-law-scam-ads</link>
+    <description>An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 03 Dec 2026 20:18:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
+    <description>A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 14:21:39 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
+    <link>https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</link>
+    <description>A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
+
+The bug, tracked as…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 23:53:43 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
+    <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
+    <description>It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 23:15:35 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Port of Rotterdam investigating theft of employee data</title>
+    <link>https://therecord.media/rotterdam-port-cyberattack-data</link>
+    <description>The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 03 Dec 2026 17:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
+    <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
+    <description>A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 23:13:10 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</title>
+    <link>https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html</link>
+    <description>An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 22:54:41 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
+    <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
+    <description>Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.
+
+The servers pose as tools for the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 22:34:49 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattack on French bank BRED exposes customer data, disrupts transactions</title>
+    <link>https://therecord.media/france-cyberattack-bred-breach</link>
+    <description>French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 03 Dec 2026 16:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une rançon exigée</title>
+    <link>https://www.cyberattaque.org/cormeilles-en-parisis-une-cyberattaque-frappe-la-mairie-une-rancon-exigee/</link>
+    <description>La ville de Cormeilles-en-Parisis, dans le Val-d&amp;#8217;Oise, fait face à une importante cyberattaque accompagnée d&amp;#8217;une demande de rançon....
+L’article Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 03 Dec 2026 15:40:11 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] UK cyber agency confirms new encryption threat, separate from Anthropic research</title>
+    <link>https://therecord.media/uk-cryptography-cyber-encryption</link>
+    <description>Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about…</description>
+    <source>The Record</source>
+    <pubDate>Thu, 03 Dec 2026 15:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Primagaz confirme une fuite de données de ses clients après la cyberattaque de Maileva</title>
+    <link>https://www.cyberattaque.org/primagaz-confirme-une-fuite-de-donnees-de-ses-clients-apres-la-cyberattaque-de-maileva/</link>
+    <description>Primagaz, l&amp;#8217;un des principaux fournisseurs de gaz propane en France, confirme en exclusivité auprès de Cyberattaque.org être concerné...
+L’article Primagaz confirme une fuite de données de ses clients après la…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 03 Dec 2026 15:06:54 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
+    <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
+    <description>ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 10:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Lodgify : une cyberattaque frappe un acteur majeur des logiciels de réservation touristique</title>
+    <link>https://www.cyberattaque.org/lodgify-une-cyberattaque-frappe-un-acteur-majeur-des-logiciels-de-reservation-touristique/</link>
+    <description>En exclusivité pour Cyberattaque.org, Lodgify, l&amp;#8217;un des principaux éditeurs de logiciels de gestion de locations saisonnières, confirme auprès...
+L’article Lodgify : une cyberattaque frappe un acteur majeur des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 03 Dec 2026 14:30:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
+    <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
+    <description>Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 03 Dec 2026 09:14:17 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</title>
+    <link>https://thehackernews.com/2026/12/lunex-stealer-targets-european.html</link>
+    <description>Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 03 Dec 2026 19:43:09 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] UK moves forward on ransomware ban, waters down reporting requirements</title>
     <link>https://therecord.media/ransomware-united-kingdom-ban</link>
     <description>Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.</description>
@@ -89,251 +280,6 @@ The flaw, tracked as CVE-2026-137330 and…</description>
     <description>Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early…</description>
     <source>The Hacker News</source>
     <pubDate>Thu, 03 Dec 2026 14:26:46 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft: Recent Windows updates cause boot issues on some PCs</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
-    <description>Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 02:25:58 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries</title>
-    <link>https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html</link>
-    <description>The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
-
-Frontier AI companies have…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 12:33:36 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication</title>
-    <link>https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html</link>
-    <description>JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
-
-The vulnerability, tracked as…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 12:14:42 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</title>
-    <link>https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html</link>
-    <description>A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.
-
-The activity has…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 11:14:47 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque à la BRED : une fuite de données confirmée</title>
-    <link>https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/</link>
-    <description>La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés…</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 03 Dec 2026 05:32:25 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Sécurité mondiale : la NSA et huit géants de la tech appellent à accélérer le remplacement des systèmes de chiffrement</title>
-    <link>https://www.cyberattaque.org/la-nsa-demande-une-transition-immediate-vers-la-cryptographie-post-quantique/</link>
-    <description>La sécurité du monde numérique pourrait entrer dans une nouvelle ère. Le 2 décembre 2026, la NSA a...
-L’article Sécurité mondiale : la NSA et huit géants de la tech appellent à accélérer le remplacement des systèmes de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 05:25:18 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Osaic Wealth data breach impacts personal info of 3.3 million people</title>
-    <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
-    <description>Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 17:32:39 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Flock announces major staff reduction amid ongoing backlash</title>
-    <link>https://therecord.media/flock-safety-cameras-layoffs</link>
-    <description>Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 02 Dec 2026 21:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mattel visé par une revendication de cyberextorsion</title>
-    <link>https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/</link>
-    <description>n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 21:23:06 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
-    <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
-    <description>Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 16:06:22 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New TZRat Android malware silently livestreams victims’ screens</title>
-    <link>https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</link>
-    <description>A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 15:57:23 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] BDL, la vitrine d’extorsion de Silent Ransom Group</title>
-    <link>https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/</link>
-    <description>Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 20:43:11 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
-    <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
-    <description>Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 14:30:57 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Foxconn confirms security breach after hackers demand $15 million</title>
-    <link>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</link>
-    <description>Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 14:28:48 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NSO Group had ‘full access’ to data collected through spyware, Polish PM says</title>
-    <link>https://therecord.media/spyware-pegasus-poland-israel</link>
-    <description>Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 02 Dec 2026 19:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Accenture, Foxconn confirm breaches after ransomware groups claim attacks</title>
-    <link>https://therecord.media/accenture-foxconn-ransomware-cyber</link>
-    <description>The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 02 Dec 2026 18:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Paramount : des pirates pakistanais revendiquent un vol de données</title>
-    <link>https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/</link>
-    <description>Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 17:58:25 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</title>
-    <link>https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance</link>
-    <description>In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries "that impact the security of some cryptographic systems currently in use."</description>
-    <source>The Record</source>
-    <pubDate>Wed, 02 Dec 2026 17:55:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Supermarchés : les pirates s’entraînent sur les frigos ?</title>
-    <link>https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/</link>
-    <description>Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 17:48:38 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NoName : débranchés de Telegram, les pirates rebondissent</title>
-    <link>https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/</link>
-    <description>NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 17:21:55 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] macompta.fr : une cyberattaque paralyse la comptabilité et la facturation des entreprises</title>
-    <link>https://www.cyberattaque.org/macompta-fr-une-cyberattaque-paralyse-la-comptabilite-et-la-facturation-des-entreprises/</link>
-    <description>C’est une info exclusive révélée par cyberattaque.org : macompta.fr, éditeur français de logiciels de comptabilité et de facturation...
-L’article macompta.fr : une cyberattaque paralyse la comptabilité et la facturation…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 02 Dec 2026 17:20:27 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
-    <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
-    <description>AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 12:18:56 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Loyer de décembre, le piège du faux RIB</title>
-    <link>https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/</link>
-    <description>Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 17:00:31 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Iran : le Basij mise sur l’IA pour cartographier les quartiers</title>
-    <link>https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/</link>
-    <description>En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 16:35:10 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] À Lyon, un faux prêtre créé par IA suscite des confidences</title>
-    <link>https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/</link>
-    <description>À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 02 Dec 2026 16:17:41 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] pCloud confirms hackers accessed encrypted password vaults</title>
-    <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</link>
-    <description>pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 02 Dec 2026 11:06:23 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ClubVET Shop : des pirates volent les données bancaires des clients lors de leurs achats</title>
-    <link>https://www.cyberattaque.org/clubvet-shop-une-fausse-page-paiement-permet-a-des-pirates-de-voler-les-donnees-bancaires-des-clients/</link>
-    <description>ClubVET Shop, boutique française spécialisée dans les produits vétérinaires et l&amp;#8217;alimentation pour animaux, confirme une cyberattaque ayant entraîné...
-L’article ClubVET Shop : des pirates volent les données…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 02 Dec 2026 15:42:40 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</title>
-    <link>https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html</link>
-    <description>Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
-
-They sit among 85 flaws the company…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 02 Dec 2026 21:00:43 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Lawmakers Probe Data Security at ID Verification Firms</title>
-    <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
-    <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…</description>
-    <source>Krebs on Security</source>
-    <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access</title>
-    <link>https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html</link>
-    <description>Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 02 Dec 2026 20:27:04 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Cyberattaques contre les OPCO : L’Opcommerce frappé à son tour</title>
-    <link>https://www.cyberattaque.org/cyberattaques-contre-les-opco-lopcommerce-frappe-a-son-tour/</link>
-    <description>Après OPCO EP et Constructys, c&amp;#8217;est au tour de L&amp;#8217;Opcommerce, l&amp;#8217;opérateur de compétences de 160 000 entreprises françaises...
-L’article Cyberattaques contre les OPCO : L’Opcommerce frappé à son tour est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 02 Dec 2026 14:48:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque : la BRED Banque Populaire confirme une fuite de données</title>
-    <link>https://www.cyberattaque.org/cyberattaque-la-bred-banque-populaire-confirme-une-fuite-de-donnees/</link>
-    <description>La BRED Banque Populaire, établissement bancaire français membre du groupe BPCE qui compte 1,7 million de clients à...
-L’article Cyberattaque : la BRED Banque Populaire confirme une fuite de données est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 02 Dec 2026 14:06:10 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Constructys : l’OPCO de 244 000 entreprises de la construction victime d’une fuite de données</title>
-    <link>https://www.cyberattaque.org/constructys-lopco-de-244-000-entreprises-de-la-construction-victime-dune-fuite-de-donnees/</link>
-    <description>Constructys, l&amp;#8217;opérateur de compétences (OPCO) qui accompagne près de 244 000 entreprises du secteur de la construction et...
-L’article Constructys : l’OPCO de 244 000 entreprises de la construction victime d’une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 02 Dec 2026 13:50:05 +0000</pubDate>
   </item>
 </channel>
 </rss>
