@@ -6,6 +6,197 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment</title>
+    <link>https://therecord.media/artificial-intelligence-doj-regulation</link>
+    <description>The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI…</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 17:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Opaline Santé : 203 562 professionnels de santé en fuite</title>
+    <link>https://www.cyberattaque.org/opaline-sante-203-562-professionnels-de-sante-en-fuite/</link>
+    <description>Opaline Santé, plateforme française de mise en relation entre patients et professionnels de santé, fait l&amp;#8217;objet d&amp;#8217;une importante...
+L’article Opaline Santé : 203 562 professionnels de santé en fuite est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 16:52:50 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] DoorDash says AI tools used to steal user data</title>
+    <link>https://therecord.media/doordash-data-breach-used-ai-tools</link>
+    <description>DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 16:47:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
+    <link>https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html</link>
+    <description>Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
+
+The…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 21:46:11 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyber actualités ZATAZ de la semaine</title>
+    <link>https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/</link>
+    <description>Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 04 Dec 2026 15:55:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Chiffrement post-quantique : pourquoi accélérer ?</title>
+    <link>https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/</link>
+    <description>Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a…</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 04 Dec 2026 15:28:48 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Gironde Numérique : une fuite massive de 1,7 To revendiquée, des fichiers confidentiels diffusés</title>
+    <link>https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/</link>
+    <description>Cyberattaque.org révèle en exclusivité ce vendredi 4 décembre 2026 une cyberattaque de potentiellement très grande ampleur visant Gironde...
+L’article Gironde Numérique : une fuite massive de 1,7 To revendiquée, des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 15:08:43 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Vibe hacking: AI lowers the bar for tinkerers and attackers</title>
+    <link>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</link>
+    <description>AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 10:00:10 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Texas investigating cyberattack on state environmental agency</title>
+    <link>https://therecord.media/texas-cyberattack-environmental-outage</link>
+    <description>Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
+    <description>A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 09:15:23 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Polish public health institute restricts IT access after cyber incident</title>
+    <link>https://therecord.media/polish-national-public-health-institute-cyber-disruption</link>
+    <description>A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 14:13:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Chrome to ditch widely used cryptography as rumors of ‘break’ circulate</title>
+    <link>https://therecord.media/cryptography-google-chrome-security</link>
+    <description>Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic…</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] OpenEMR healthcare software bugs exploited for credential theft</title>
+    <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
+    <description>Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 08:05:24 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Fuite de données : le champagne piraté avant Noël ?</title>
+    <link>https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/</link>
+    <description>Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 04 Dec 2026 12:45:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur</title>
+    <link>https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/</link>
+    <description>BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 04 Dec 2026 12:28:44 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</title>
+    <link>https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html</link>
+    <description>A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 17:32:04 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] FC Nantes : une fuite de données menace les utilisateurs de son application officielle</title>
+    <link>https://www.cyberattaque.org/fc-nantes-une-fuite-de-donnees-menace-les-utilisateurs-de-son-application-officielle/</link>
+    <description>Le FC Nantes informe des utilisateurs de son application mobile officielle d&amp;#8217;une potentielle fuite de données personnelles survenue...
+L’article FC Nantes : une fuite de données menace les utilisateurs de son…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Thule : une cyberattaque expose les commandes de ses clients</title>
+    <link>https://www.cyberattaque.org/thule-une-cyberattaque-expose-les-commandes-de-ses-clients/</link>
+    <description>Thule, célèbre fabricant suédois de coffres de toit, porte-vélos et équipements de transport, confirme une violation de données...
+L’article Thule : une cyberattaque expose les commandes de ses clients est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 11:50:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] L’UE sanctionne NoName057(16) et la Social Design Agency</title>
+    <link>https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/</link>
+    <description>L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 04 Dec 2026 11:50:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Toyota France : un hacker menace de diffuser 15 000 enregistrements commerciaux liés à son réseau</title>
+    <link>https://www.cyberattaque.org/toyota-cyberattaque/</link>
+    <description>Toyota France apparaît dans une nouvelle revendication de fuite de données publiée le 3 décembre 2026 par le...
+L’article Toyota France : un hacker menace de diffuser 15 000 enregistrements commerciaux liés à son réseau…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 11:42:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
+    <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
+    <description>Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 17:06:14 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</title>
+    <link>https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</link>
+    <description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 16:31:47 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers now exploiting critical Veeam flaws patched in August</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
+    <description>Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 05:50:25 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
+    <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
+    <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
+
+From that…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 04 Dec 2026 15:26:39 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Meta faces massive EU fine over Facebook, Instagram scam ads</title>
+    <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
+    <description>The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 04:44:22 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Woolworths discloses data breach affecting up to 14 million Australians</title>
+    <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
+    <description>Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 03:38:40 -0500</pubDate>
+  </item>
+  <item>
     <title>[Moyen] Hackers exploit new Acronis Backup vulnerability in the wild</title>
     <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
     <description>Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]</description>
@@ -99,187 +290,6 @@ L’article LovSuit : les conversations intimes de 25 000 utilisateurs dont des 
 The bug, tracked as…</description>
     <source>The Hacker News</source>
     <pubDate>Thu, 03 Dec 2026 23:53:43 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
-    <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
-    <description>It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 23:15:35 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Port of Rotterdam investigating theft of employee data</title>
-    <link>https://therecord.media/rotterdam-port-cyberattack-data</link>
-    <description>The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 03 Dec 2026 17:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
-    <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
-    <description>A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 23:13:10 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] 8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</title>
-    <link>https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html</link>
-    <description>An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 22:54:41 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-    <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-    <description>Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.
-
-The servers pose as tools for the…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 22:34:49 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattack on French bank BRED exposes customer data, disrupts transactions</title>
-    <link>https://therecord.media/france-cyberattack-bred-breach</link>
-    <description>French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 03 Dec 2026 16:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une rançon exigée</title>
-    <link>https://www.cyberattaque.org/cormeilles-en-parisis-une-cyberattaque-frappe-la-mairie-une-rancon-exigee/</link>
-    <description>La ville de Cormeilles-en-Parisis, dans le Val-d&amp;#8217;Oise, fait face à une importante cyberattaque accompagnée d&amp;#8217;une demande de rançon....
-L’article Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 15:40:11 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] UK cyber agency confirms new encryption threat, separate from Anthropic research</title>
-    <link>https://therecord.media/uk-cryptography-cyber-encryption</link>
-    <description>Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about…</description>
-    <source>The Record</source>
-    <pubDate>Thu, 03 Dec 2026 15:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Primagaz confirme une fuite de données de ses clients après la cyberattaque de Maileva</title>
-    <link>https://www.cyberattaque.org/primagaz-confirme-une-fuite-de-donnees-de-ses-clients-apres-la-cyberattaque-de-maileva/</link>
-    <description>Primagaz, l&amp;#8217;un des principaux fournisseurs de gaz propane en France, confirme en exclusivité auprès de Cyberattaque.org être concerné...
-L’article Primagaz confirme une fuite de données de ses clients après la…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 15:06:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
-    <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
-    <description>ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 10:01:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Lodgify : une cyberattaque frappe un acteur majeur des logiciels de réservation touristique</title>
-    <link>https://www.cyberattaque.org/lodgify-une-cyberattaque-frappe-un-acteur-majeur-des-logiciels-de-reservation-touristique/</link>
-    <description>En exclusivité pour Cyberattaque.org, Lodgify, l&amp;#8217;un des principaux éditeurs de logiciels de gestion de locations saisonnières, confirme auprès...
-L’article Lodgify : une cyberattaque frappe un acteur majeur des…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 14:30:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
-    <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
-    <description>Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 09:14:17 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</title>
-    <link>https://thehackernews.com/2026/12/lunex-stealer-targets-european.html</link>
-    <description>Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 19:43:09 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] UK moves forward on ransomware ban, waters down reporting requirements</title>
-    <link>https://therecord.media/ransomware-united-kingdom-ban</link>
-    <description>Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 03 Dec 2026 13:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
-    <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
-    <description>Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 08:30:00 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</title>
-    <link>https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html</link>
-    <description>Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.
-
-Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 18:04:55 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Patches Take Weeks, Here's What to Do Until Then</title>
-    <link>https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html</link>
-    <description>When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.
-
-Today, that waiting time matters more and more, because attackers…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 17:33:32 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] UK announces ransomware payment ban for public sector orgs</title>
-    <link>https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</link>
-    <description>The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 06:33:14 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Socram Banque : une cyberattaque expose les données bancaires et financières de ses clients</title>
-    <link>https://www.cyberattaque.org/socram-banque-une-cyberattaque-expose-les-donnees-bancaires-et-financieres-de-ses-clients/</link>
-    <description>Socram Banque, établissement bancaire français spécialisé dans le crédit et partenaire de la Macif, de la Maif et...
-L’article Socram Banque : une cyberattaque expose les données bancaires et financières de ses clients…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 11:25:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] IONOS victime d’une cyberattaque : ses infrastructures françaises perturbées</title>
-    <link>https://www.cyberattaque.org/ionos-victime-dune-cyberattaque-ses-infrastructures-francaises-perturbees/</link>
-    <description>IONOS, l’un des principaux fournisseurs européens de services d’hébergement et de cloud computing, a confirmé le 2 décembre...
-L’article IONOS victime d’une cyberattaque : ses infrastructures françaises perturbées est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 03 Dec 2026 11:07:04 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Microsoft: November Windows updates break Autodesk cloud sync</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</link>
-    <description>Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 05:20:08 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</title>
-    <link>https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</link>
-    <description>A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.
-
-The flaw, tracked as CVE-2026-137330 and…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 15:03:45 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Port of Rotterdam Authority discloses data breach after cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</link>
-    <description>The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 04:08:34 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies</title>
-    <link>https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</link>
-    <description>Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 14:26:46 +0530</pubDate>
   </item>
 </channel>
 </rss>
