@@ -6,6 +6,78 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] La Boîte à Pizza : 21 000 commandes diffusées par un hacker</title>
+    <link>https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/</link>
+    <description>La Boîte à Pizza, enseigne française de restauration spécialisée dans la livraison de pizzas, fait l&amp;#8217;objet d&amp;#8217;une importante...
+L’article La Boîte à Pizza : 21 000 commandes diffusées par un hacker est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 05 Dec 2026 17:05:07 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GL.iNet admits using reverse shells on routers during breach response</title>
+    <link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
+    <description>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 05 Dec 2026 10:05:15 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Xerox : les QR codes de ses imprimantes renvoient vers du porno</title>
+    <link>https://www.cyberattaque.org/xerox-les-qr-codes-de-ses-imprimantes-renvoient-vers-du-porno/</link>
+    <description>Il suffisait de scanner le QR code d&amp;#8217;une imprimante pour obtenir une assistance technique. Désormais, celui-ci peut conduire...
+L’article Xerox : les QR codes de ses imprimantes renvoient vers du porno est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] CTM360: Fake Google Play and App Store pages push casino scams</title>
+    <link>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</link>
+    <description>[...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 05 Dec 2026 09:10:19 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Opération Lotus, anatomie d’une fausse fuite de données</title>
+    <link>https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/</link>
+    <description>Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.</description>
+    <source>ZATAZ</source>
+    <pubDate>Sat, 05 Dec 2026 12:28:06 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] The State of Cybersecurity in the Age of AI</title>
+    <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
+    <description>Insights and innovations from the companies shaping what comes next
+
+Featuring:
+
+Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 16:46:48 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
+    <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
+
+The vulnerabilities, which were patched by…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 16:34:59 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] « Une cyberattaque majeure chaque semaine » : Bill Gates annonce des années noires pour la cybersécurité</title>
+    <link>https://www.cyberattaque.org/une-cyberattaque-majeure-chaque-semaine-bill-gates-annonce-des-annees-noires-pour-la-cybersecurite/</link>
+    <description>Une cyberattaque majeure chaque semaine, et ce pendant plusieurs années. C&amp;#8217;est le scénario particulièrement inquiétant évoqué par Bill...
+L’article « Une cyberattaque majeure chaque semaine » : Bill Gates annonce…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 05 Dec 2026 09:00:47 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] BrixHub, trois mises en examen pour des données volées</title>
+    <link>https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/</link>
+    <description>Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.</description>
+    <source>ZATAZ</source>
+    <pubDate>Sat, 05 Dec 2026 08:56:13 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Acronis alerte sur une nouvelle faille de sécurité exploitée par des hackers</title>
     <link>https://www.cyberattaque.org/acronis-faille-cve-2026-87887/</link>
     <description>Acronis, acteur majeur des solutions de sauvegarde et de protection des données, alerte sur une faille de sécurité...
@@ -78,190 +150,6 @@ L’article BrixHub : quatre personnes interpellées dans l’enquête sur le lo
     <description>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.…</description>
     <source>BleepingComputer</source>
     <pubDate>Fri, 04 Dec 2026 13:09:49 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment</title>
-    <link>https://therecord.media/artificial-intelligence-doj-regulation</link>
-    <description>The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI…</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 17:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Opaline Santé : 203 562 professionnels de santé en fuite</title>
-    <link>https://www.cyberattaque.org/opaline-sante-203-562-professionnels-de-sante-en-fuite/</link>
-    <description>Opaline Santé, plateforme française de mise en relation entre patients et professionnels de santé, fait l&amp;#8217;objet d&amp;#8217;une importante...
-L’article Opaline Santé : 203 562 professionnels de santé en fuite est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 16:52:50 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] DoorDash says AI tools used to steal user data</title>
-    <link>https://therecord.media/doordash-data-breach-used-ai-tools</link>
-    <description>DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 16:47:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
-    <link>https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html</link>
-    <description>Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
-
-The…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 21:46:11 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyber actualités ZATAZ de la semaine</title>
-    <link>https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/</link>
-    <description>Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 04 Dec 2026 15:55:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Chiffrement post-quantique : pourquoi accélérer ?</title>
-    <link>https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/</link>
-    <description>Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a…</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 04 Dec 2026 15:28:48 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Gironde Numérique : une fuite massive de 1,7 To revendiquée, des fichiers confidentiels diffusés</title>
-    <link>https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/</link>
-    <description>Cyberattaque.org révèle en exclusivité ce vendredi 4 décembre 2026 une cyberattaque de potentiellement très grande ampleur visant Gironde...
-L’article Gironde Numérique : une fuite massive de 1,7 To revendiquée, des…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 15:08:43 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Vibe hacking: AI lowers the bar for tinkerers and attackers</title>
-    <link>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</link>
-    <description>AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 10:00:10 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Texas investigating cyberattack on state environmental agency</title>
-    <link>https://therecord.media/texas-cyberattack-environmental-outage</link>
-    <description>Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
-    <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
-    <description>A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 09:15:23 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Polish public health institute restricts IT access after cyber incident</title>
-    <link>https://therecord.media/polish-national-public-health-institute-cyber-disruption</link>
-    <description>A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 14:13:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Chrome to ditch widely used cryptography as rumors of ‘break’ circulate</title>
-    <link>https://therecord.media/cryptography-google-chrome-security</link>
-    <description>Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic…</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] OpenEMR healthcare software bugs exploited for credential theft</title>
-    <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
-    <description>Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 08:05:24 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Fuite de données : le champagne piraté avant Noël ?</title>
-    <link>https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/</link>
-    <description>Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 04 Dec 2026 12:45:03 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur</title>
-    <link>https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/</link>
-    <description>BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 04 Dec 2026 12:28:44 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</title>
-    <link>https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html</link>
-    <description>A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 17:32:04 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] FC Nantes : une fuite de données menace les utilisateurs de son application officielle</title>
-    <link>https://www.cyberattaque.org/fc-nantes-une-fuite-de-donnees-menace-les-utilisateurs-de-son-application-officielle/</link>
-    <description>Le FC Nantes informe des utilisateurs de son application mobile officielle d&amp;#8217;une potentielle fuite de données personnelles survenue...
-L’article FC Nantes : une fuite de données menace les utilisateurs de son…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 12:01:26 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Thule : une cyberattaque expose les commandes de ses clients</title>
-    <link>https://www.cyberattaque.org/thule-une-cyberattaque-expose-les-commandes-de-ses-clients/</link>
-    <description>Thule, célèbre fabricant suédois de coffres de toit, porte-vélos et équipements de transport, confirme une violation de données...
-L’article Thule : une cyberattaque expose les commandes de ses clients est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 11:50:45 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] L’UE sanctionne NoName057(16) et la Social Design Agency</title>
-    <link>https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/</link>
-    <description>L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 04 Dec 2026 11:50:03 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Toyota France : un hacker menace de diffuser 15 000 enregistrements commerciaux liés à son réseau</title>
-    <link>https://www.cyberattaque.org/toyota-cyberattaque/</link>
-    <description>Toyota France apparaît dans une nouvelle revendication de fuite de données publiée le 3 décembre 2026 par le...
-L’article Toyota France : un hacker menace de diffuser 15 000 enregistrements commerciaux liés à son réseau…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 11:42:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
-    <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-    <description>Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 17:06:14 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</title>
-    <link>https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</link>
-    <description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 16:31:47 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers now exploiting critical Veeam flaws patched in August</title>
-    <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
-    <description>Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 05:50:25 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
-    <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
-    <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
-
-From that…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 15:26:39 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Meta faces massive EU fine over Facebook, Instagram scam ads</title>
-    <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
-    <description>The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 04:44:22 -0500</pubDate>
   </item>
 </channel>
 </rss>
