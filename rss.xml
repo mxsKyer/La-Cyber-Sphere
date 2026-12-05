@@ -6,6 +6,28 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Acronis alerte sur une nouvelle faille de sécurité exploitée par des hackers</title>
+    <link>https://www.cyberattaque.org/acronis-faille-cve-2026-87887/</link>
+    <description>Acronis, acteur majeur des solutions de sauvegarde et de protection des données, alerte sur une faille de sécurité...
+L’article Acronis alerte sur une nouvelle faille de sécurité exploitée par des hackers est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 05 Dec 2026 06:52:27 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
+    <link>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</link>
+    <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 11:25:22 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+    <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 11:21:09 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] G.SKILL website hacked to distribute malware in software downloads</title>
     <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
     <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
@@ -240,64 +262,6 @@ From that…</description>
     <description>The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with…</description>
     <source>BleepingComputer</source>
     <pubDate>Fri, 04 Dec 2026 04:44:22 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Woolworths discloses data breach affecting up to 14 million Australians</title>
-    <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
-    <description>Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 03:38:40 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers exploit new Acronis Backup vulnerability in the wild</title>
-    <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
-    <description>Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 02:37:14 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-    <link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
-    <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 12:56:58 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
-    <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
-    <description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 12:38:57 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] PLC2SHELL : une faille critique menace les automates industriels à travers le monde</title>
-    <link>https://www.cyberattaque.org/plc2shell-faille-codesys-automates-industriels-cve-2026-127148/</link>
-    <description>Escalators, feux de circulation, chaînes de production automobile, tapis à bagages des aéroports ou encore stations de traitement...
-L’article PLC2SHELL : une faille critique menace les automates industriels à travers…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 05:40:46 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] LovSuit : les conversations intimes de 25 000 utilisateurs dont des mineurs diffusées sur le darkweb</title>
-    <link>https://www.cyberattaque.org/lovsuit-les-conversations-intimes-de-25-000-utilisateurs-dont-des-mineurs-diffusees-sur-le-darkweb/</link>
-    <description>LovSuit, un site de rencontres francophone accessible aux adolescents dès 15 ans, est concerné par une nouvelle diffusion...
-L’article LovSuit : les conversations intimes de 25 000 utilisateurs dont des mineurs…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 04:57:59 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
-    <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
-    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 04 Dec 2026 09:49:14 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] DoorDash discloses data breach caused by AI-powered cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-    <description>DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 20:08:48 -0500</pubDate>
   </item>
 </channel>
 </rss>
