@@ -6,6 +6,34 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Moyen] Mixpanel discloses new security breach impacting customers</title>
+    <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
+    <description>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 05 Dec 2026 15:33:30 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
+    <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
+    <description>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 05 Dec 2026 14:29:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
+    <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
+    <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 23:42:30 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+    <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+    <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI)…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 05 Dec 2026 22:58:53 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] La Boîte à Pizza : 21 000 commandes diffusées par un hacker</title>
     <link>https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/</link>
     <description>La Boîte à Pizza, enseigne française de restauration spécialisée dans la livraison de pizzas, fait l&amp;#8217;objet d&amp;#8217;une importante...
@@ -98,58 +126,6 @@ L’article Acronis alerte sur une nouvelle faille de sécurité exploitée par 
     <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known…</description>
     <source>The Hacker News</source>
     <pubDate>Sat, 05 Dec 2026 11:21:09 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] G.SKILL website hacked to distribute malware in software downloads</title>
-    <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-    <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 16:56:42 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days</title>
-    <link>https://therecord.media/american-bar-extended-website-outage-ai-attacks</link>
-    <description>The ABA said its website has been subject to 'a high volume of AI-powered malicious activity" since November 24, and has no time frame for restoration.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Naolib : les transports nantais victimes d’une fuite de données</title>
-    <link>https://www.cyberattaque.org/naolib-les-transports-nantais-victimes-dune-fuite-de-donnees/</link>
-    <description>Naolib, le réseau de mobilité de Nantes Métropole, confirme une fuite de données personnelles touchant les clients de...
-L’article Naolib : les transports nantais victimes d’une fuite de données est apparu en premier…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 19:31:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
-    <description>Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 14:18:19 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Yazio : une cyberattaque expose le poids et les objectifs alimentaires de ses utilisateurs</title>
-    <link>https://www.cyberattaque.org/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-de-ses-utilisateurs/</link>
-    <description>Yazio, l&amp;#8217;une des applications de nutrition et de suivi des calories les plus populaires au monde, confirme une...
-L’article Yazio : une cyberattaque expose le poids et les objectifs alimentaires de ses…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 19:17:16 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] BrixHub : quatre personnes interpellées dans l’enquête sur le lookup de données personnelles volées</title>
-    <link>https://www.cyberattaque.org/brixhub-quatre-personnes-interpellees-dans-lenquete-sur-le-lookup-de-donnees-personnelles-volees/</link>
-    <description>Quatre personnes ont été interpellées dans le cadre de l&amp;#8217;enquête sur BrixHub, un moteur de recherche spécialisé dans...
-L’article BrixHub : quatre personnes interpellées dans l’enquête sur le lookup de données…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 04 Dec 2026 18:30:29 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
-    <link>https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</link>
-    <description>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 04 Dec 2026 13:09:49 -0500</pubDate>
   </item>
 </channel>
 </rss>
