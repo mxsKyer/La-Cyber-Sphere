@@ -6,6 +6,58 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] G.SKILL website hacked to distribute malware in software downloads</title>
+    <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+    <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 16:56:42 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days</title>
+    <link>https://therecord.media/american-bar-extended-website-outage-ai-attacks</link>
+    <description>The ABA said its website has been subject to 'a high volume of AI-powered malicious activity" since November 24, and has no time frame for restoration.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 04 Dec 2026 21:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Naolib : les transports nantais victimes d’une fuite de données</title>
+    <link>https://www.cyberattaque.org/naolib-les-transports-nantais-victimes-dune-fuite-de-donnees/</link>
+    <description>Naolib, le réseau de mobilité de Nantes Métropole, confirme une fuite de données personnelles touchant les clients de...
+L’article Naolib : les transports nantais victimes d’une fuite de données est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 19:31:54 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
+    <description>Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 14:18:19 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Yazio : une cyberattaque expose le poids et les objectifs alimentaires de ses utilisateurs</title>
+    <link>https://www.cyberattaque.org/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-de-ses-utilisateurs/</link>
+    <description>Yazio, l&amp;#8217;une des applications de nutrition et de suivi des calories les plus populaires au monde, confirme une...
+L’article Yazio : une cyberattaque expose le poids et les objectifs alimentaires de ses…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 19:17:16 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] BrixHub : quatre personnes interpellées dans l’enquête sur le lookup de données personnelles volées</title>
+    <link>https://www.cyberattaque.org/brixhub-quatre-personnes-interpellees-dans-lenquete-sur-le-lookup-de-donnees-personnelles-volees/</link>
+    <description>Quatre personnes ont été interpellées dans le cadre de l&amp;#8217;enquête sur BrixHub, un moteur de recherche spécialisé dans...
+L’article BrixHub : quatre personnes interpellées dans l’enquête sur le lookup de données…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 04 Dec 2026 18:30:29 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
+    <link>https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/</link>
+    <description>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 04 Dec 2026 13:09:49 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment</title>
     <link>https://therecord.media/artificial-intelligence-doj-regulation</link>
     <description>The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI…</description>
@@ -246,50 +298,6 @@ L’article LovSuit : les conversations intimes de 25 000 utilisateurs dont des 
     <description>DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Thu, 03 Dec 2026 20:08:48 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fake Meta Ads Manager apps in App Store stole Facebook accounts</title>
-    <link>https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/</link>
-    <description>Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 17:14:03 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] American Bar Association battles AI-powered cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/</link>
-    <description>The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 16:39:06 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Critical vBulletin flaw lets attackers run commands without logging in</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</link>
-    <description>A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 16:04:26 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] European Commission: Meta likely broke the law by allowing scam ads</title>
-    <link>https://therecord.media/ec-says-meta-likely-broke-law-scam-ads</link>
-    <description>An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 03 Dec 2026 20:18:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
-    <description>A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 03 Dec 2026 14:21:39 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
-    <link>https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</link>
-    <description>A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
-
-The bug, tracked as…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 03 Dec 2026 23:53:43 +0530</pubDate>
   </item>
 </channel>
 </rss>
