@@ -6,6 +6,37 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Monash IVF data breach exposes fertility, patient data</title>
+    <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+    <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 06 Dec 2026 10:13:25 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Avatacar : une cyberattaque expose les données des clients et de leurs véhicules</title>
+    <link>https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/</link>
+    <description>Avatacar, spécialiste français de l&amp;#8217;entretien automobile et de la vente de pneumatiques en ligne, confirme une cyberattaque ayant...
+L’article Avatacar : une cyberattaque expose les données des clients et de leurs…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 06 Dec 2026 12:19:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] 600 millions de fausses identités générées par IA pour saboter le business des hackers</title>
+    <link>https://www.cyberattaque.org/600-millions-de-fausses-identites-generees-par-ia-pour-saboter-le-business-des-hackers/</link>
+    <description>Et si, plutôt que de chercher à empêcher les pirates informatiques de voler nos données personnelles, nous cherchions...
+L’article 600 millions de fausses identités générées par IA pour saboter le business des hackers…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 06 Dec 2026 11:48:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Mixpanel : une cyberattaque menace les données de centaines d’entreprises françaises</title>
+    <link>https://www.cyberattaque.org/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-francaises/</link>
+    <description>Le spécialiste américain de l&amp;#8217;analyse comportementale Mixpanel confirme avoir été victime d&amp;#8217;une nouvelle cyberattaque. Utilisé par plus de...
+L’article Mixpanel : une cyberattaque menace les données de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 06 Dec 2026 09:53:59 +0000</pubDate>
+  </item>
+  <item>
     <title>[Moyen] Mixpanel discloses new security breach impacting customers</title>
     <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
     <description>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]</description>
@@ -40,70 +71,6 @@
 L’article La Boîte à Pizza : 21 000 commandes diffusées par un hacker est apparu…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sat, 05 Dec 2026 17:05:07 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] GL.iNet admits using reverse shells on routers during breach response</title>
-    <link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
-    <description>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 05 Dec 2026 10:05:15 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Xerox : les QR codes de ses imprimantes renvoient vers du porno</title>
-    <link>https://www.cyberattaque.org/xerox-les-qr-codes-de-ses-imprimantes-renvoient-vers-du-porno/</link>
-    <description>Il suffisait de scanner le QR code d&amp;#8217;une imprimante pour obtenir une assistance technique. Désormais, celui-ci peut conduire...
-L’article Xerox : les QR codes de ses imprimantes renvoient vers du porno est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] CTM360: Fake Google Play and App Store pages push casino scams</title>
-    <link>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</link>
-    <description>[...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 05 Dec 2026 09:10:19 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Opération Lotus, anatomie d’une fausse fuite de données</title>
-    <link>https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/</link>
-    <description>Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sat, 05 Dec 2026 12:28:06 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] The State of Cybersecurity in the Age of AI</title>
-    <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
-    <description>Insights and innovations from the companies shaping what comes next
-
-Featuring:
-
-Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 05 Dec 2026 16:46:48 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-    <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
-
-The vulnerabilities, which were patched by…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 05 Dec 2026 16:34:59 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] « Une cyberattaque majeure chaque semaine » : Bill Gates annonce des années noires pour la cybersécurité</title>
-    <link>https://www.cyberattaque.org/une-cyberattaque-majeure-chaque-semaine-bill-gates-annonce-des-annees-noires-pour-la-cybersecurite/</link>
-    <description>Une cyberattaque majeure chaque semaine, et ce pendant plusieurs années. C&amp;#8217;est le scénario particulièrement inquiétant évoqué par Bill...
-L’article « Une cyberattaque majeure chaque semaine » : Bill Gates annonce…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 05 Dec 2026 09:00:47 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] BrixHub, trois mises en examen pour des données volées</title>
-    <link>https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/</link>
-    <description>Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sat, 05 Dec 2026 08:56:13 +0000</pubDate>
   </item>
 </channel>
 </rss>
