@@ -6,6 +6,42 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Educagri : les données de 100 000 personnes en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/</link>
+    <description>Educagri, le portail français consacré à l&amp;#8217;enseignement agricole public, apparaît dans une importante fuite de données revendiquée par...
+L’article Educagri : les données de 100 000 personnes en fuite après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 06 Dec 2026 22:55:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
+    <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
+    <description>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 06 Dec 2026 16:27:55 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Liberty Mutual investigates data breach after hackers email customers</title>
+    <link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</link>
+    <description>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 06 Dec 2026 16:01:30 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Principal Financial Group hit by cyberattack, takes systems offline</title>
+    <link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
+    <description>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 06 Dec 2026 13:36:49 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FBI urges automated defenses against AI-powered cyberattacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+    <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 06 Dec 2026 12:23:14 -0500</pubDate>
+  </item>
+  <item>
     <title>[Élevé] Monash IVF data breach exposes fertility, patient data</title>
     <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
     <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</description>
@@ -35,42 +71,6 @@ L’article 600 millions de fausses identités générées par IA pour saboter l
 L’article Mixpanel : une cyberattaque menace les données de…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sun, 06 Dec 2026 09:53:59 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Mixpanel discloses new security breach impacting customers</title>
-    <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
-    <description>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 05 Dec 2026 15:33:30 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
-    <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
-    <description>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 05 Dec 2026 14:29:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
-    <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
-    <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 05 Dec 2026 23:42:30 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
-    <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-    <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI)…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 05 Dec 2026 22:58:53 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] La Boîte à Pizza : 21 000 commandes diffusées par un hacker</title>
-    <link>https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/</link>
-    <description>La Boîte à Pizza, enseigne française de restauration spécialisée dans la livraison de pizzas, fait l&amp;#8217;objet d&amp;#8217;une importante...
-L’article La Boîte à Pizza : 21 000 commandes diffusées par un hacker est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 05 Dec 2026 17:05:07 +0000</pubDate>
   </item>
 </channel>
 </rss>
