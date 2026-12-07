@@ -6,6 +6,224 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite</title>
+    <link>https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/</link>
+    <description>Cyberattaque.org révèle ce lundi 7 décembre 2026 une nouvelle revendication de cyberattaque visant un acteur majeur de la...
+L’article Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 15:12:14 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</title>
+    <link>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</link>
+    <description>Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 10:00:10 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] DoorDash hack allegedly exposed 274 million email addresses</title>
+    <link>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</link>
+    <description>Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 09:51:42 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cartes cadeaux : révélations exclusives sur une vague mondiale de cyberattaques dopées à l’IA</title>
+    <link>https://www.cyberattaque.org/cartes-cadeaux-revelations-exclusives-sur-une-vague-mondiale-de-cyberattaques-dopees-a-lia/</link>
+    <description>Révélations exclusives. Depuis plusieurs semaines, Cyberattaque.org alerte sur une inquiétante vague de cyberattaques visant l&amp;#8217;industrie mondiale des cartes...
+L’article Cartes cadeaux : révélations exclusives sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 14:42:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Greece takes tax portal offline amid investigation into cyberattack</title>
+    <link>https://therecord.media/greece-tax-portal-myaade-disruption</link>
+    <description>Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 07 Dec 2026 14:32:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Reddit agrees to nearly $19 million fine over alleged UK online child safety violations</title>
+    <link>https://therecord.media/reddit-online-safety-uk-fine</link>
+    <description>The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 07 Dec 2026 14:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It</title>
+    <link>https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</link>
+    <description>Attackers using AI only have to change one thing to beat a single-stage detection.
+
+An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 19:14:30 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Football : une nouvelle fausse billetterie imite la FFF</title>
+    <link>https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/</link>
+    <description>Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 13:27:23 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Battery giant LG Energy Solution restarts some factories after cyberattack halts production</title>
+    <link>https://therecord.media/lg-energy-cyberattack-factories</link>
+    <description>South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Linux corrige une faille de pare-feu vieille de 20 ans</title>
+    <link>https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/</link>
+    <description>CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 12:58:24 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution</title>
+    <link>https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html</link>
+    <description>TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
+
+The vulnerability, tracked as…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 18:26:26 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] DoorDash piraté avec l’aide de l’IA, des données clients dérobées</title>
+    <link>https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/</link>
+    <description>DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à…</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 12:45:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] TeamViewer urges customers to patch max severity RCE chain</title>
+    <link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/</link>
+    <description>Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 07:21:42 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Université de Brest : plus de 30 000 adresses email d’étudiants en fuite</title>
+    <link>https://www.cyberattaque.org/universite-de-brest-plus-de-30-000-adresses-email-detudiants-en-fuite/</link>
+    <description>L’Université de Bretagne Occidentale (UBO) est visée par une revendication de cyberattaque. Ce lundi 7 décembre 2026, un...
+L’article Université de Brest : plus de 30 000 adresses email d’étudiants en fuite est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 12:06:02 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Handala revendique le piratage de prisons américaines</title>
+    <link>https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/</link>
+    <description>Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 11:52:22 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware</title>
+    <link>https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html</link>
+    <description>Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 17:09:40 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] NRG Energy discloses data breach exposing customer information</title>
+    <link>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/</link>
+    <description>Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 06:18:27 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-lg-la-plus-grande-usine-de-batteries-deurope-a-larret/</link>
+    <description>Une cyberattaque survenue en Corée du Sud vient de mettre à l&amp;#8217;arrêt la plus grande usine de batteries...
+L’article Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 11:16:25 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GTA 6 sur PC, des domaines suspects imitent Rockstar</title>
+    <link>https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/</link>
+    <description>GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 11:03:43 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] BIOPATH : les numéros de sécurité sociale de patients exposés après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/</link>
+    <description>BIOPATH Laboratoires, l&amp;#8217;un des principaux réseaux de laboratoires d&amp;#8217;analyses médicales des Hauts-de-France, informe ses patients d&amp;#8217;une compromission de...
+L’article BIOPATH : les numéros de sécurité…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 10:44:49 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] CISA warns of actively exploited Microsoft Azure vulnerability</title>
+    <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link>
+    <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 04:34:17 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing</title>
+    <link>https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/</link>
+    <description>Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 09:27:57 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Un pirate revendique 29 publications de données « made in France » !</title>
+    <link>https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/</link>
+    <description>Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 07 Dec 2026 08:57:04 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Microsoft warns of Exchange Server zero-day exploited in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/</link>
+    <description>On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 03:30:41 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor</title>
+    <link>https://thehackernews.com/2026/12/patchwork-hackers-target-123.html</link>
+    <description>Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 13:58:10 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Oxatis : le leader européen du e-commerce victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/oxatis-le-leader-europeen-du-e-commerce-victime-dune-cyberattaque/</link>
+    <description>Exclusivité Cyberattaque.org – Après avoir identifié plusieurs fuites de données touchant des boutiques en ligne françaises, notre rédaction...
+L’article Oxatis : le leader européen du e-commerce victime d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</title>
+    <link>https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</link>
+    <description>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+
+A specially crafted email can run malicious…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 11:46:21 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Microsoft Outlook : une faille critique permet d’accéder à vos emails</title>
+    <link>https://www.cyberattaque.org/microsoft-outlook-faille-critique-cve-2026-145693/</link>
+    <description>Microsoft a confirmé, ce dimanche 6 décembre 2026, l&amp;#8217;exploitation active d&amp;#8217;une nouvelle faille critique affectant Exchange Server, sa...
+L’article Microsoft Outlook : une faille critique permet d’accéder à…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 06:04:02 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned</title>
+    <link>https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html</link>
+    <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
+
+The vulnerability, tracked as…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 11:12:14 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] Nestlé : un groupe ransomware réclame 80 millions de dollars et menace de diffuser des données internes</title>
     <link>https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/</link>
     <description>Le géant suisse de l’agroalimentaire Nestlé est visé par une revendication de cyberattaque d’une ampleur potentiellement considérable. Ce...
@@ -56,37 +274,6 @@ L’article Educagri : les données de 100 000 personnes en fuite après une…<
     <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…</description>
     <source>BleepingComputer</source>
     <pubDate>Sun, 06 Dec 2026 12:23:14 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Monash IVF data breach exposes fertility, patient data</title>
-    <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
-    <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 06 Dec 2026 10:13:25 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Avatacar : une cyberattaque expose les données des clients et de leurs véhicules</title>
-    <link>https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/</link>
-    <description>Avatacar, spécialiste français de l&amp;#8217;entretien automobile et de la vente de pneumatiques en ligne, confirme une cyberattaque ayant...
-L’article Avatacar : une cyberattaque expose les données des clients et de leurs…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 12:19:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] 600 millions de fausses identités générées par IA pour saboter le business des hackers</title>
-    <link>https://www.cyberattaque.org/600-millions-de-fausses-identites-generees-par-ia-pour-saboter-le-business-des-hackers/</link>
-    <description>Et si, plutôt que de chercher à empêcher les pirates informatiques de voler nos données personnelles, nous cherchions...
-L’article 600 millions de fausses identités générées par IA pour saboter le business des hackers…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 11:48:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mixpanel : une cyberattaque menace les données de centaines d’entreprises françaises</title>
-    <link>https://www.cyberattaque.org/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-francaises/</link>
-    <description>Le spécialiste américain de l&amp;#8217;analyse comportementale Mixpanel confirme avoir été victime d&amp;#8217;une nouvelle cyberattaque. Utilisé par plus de...
-L’article Mixpanel : une cyberattaque menace les données de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 09:53:59 +0000</pubDate>
   </item>
 </channel>
 </rss>

@@ -506,7 +506,7 @@
   <div class="wrap">
     <span id="fulldate">Lundi 6 juillet 2026</span>
     <div style="display:flex;align-items:center;gap:18px;">
-      <span class="status-tag"><span class="pulse"></span>DERNIÈRE COLLECTE : <span id="lastSyncText" data-sync="2026-12-07T04:29:24.292166+00:00">—</span></span>
+      <span class="status-tag"><span class="pulse"></span>DERNIÈRE COLLECTE : <span id="lastSyncText" data-sync="2026-12-07T16:07:27.744343+00:00">—</span></span>
       <button class="theme-toggle" id="prefsToggle" aria-label="Ouvrir les préférences">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.34 1.87l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.7 1.7 0 00-1.87-.34 1.7 1.7 0 00-1.04 1.56V21a2 2 0 11-4 0v-.09A1.7 1.7 0 008.4 19.4a1.7 1.7 0 00-1.87.34l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.7 1.7 0 00.34-1.87 1.7 1.7 0 00-1.56-1.04H2a2 2 0 110-4h.09A1.7 1.7 0 003.6 8.4a1.7 1.7 0 00-.34-1.87l-.06-.06a2 2 0 112.83-2.83l.06.06a1.7 1.7 0 001.87.34H8a1.7 1.7 0 001.04-1.56V2a2 2 0 114 0v.09A1.7 1.7 0 0014.6 3.6a1.7 1.7 0 001.87-.34l.06-.06a2 2 0 112.83 2.83l-.06.06a1.7 1.7 0 00-.34 1.87V8a1.7 1.7 0 001.56 1.04H21a2 2 0 110 4h-.09a1.7 1.7 0 00-1.56 1.04z"/></svg>
         <span>Préférences</span>
@@ -545,8 +545,8 @@
 </header>
 <div class="ticker-strip">
   <a href="#signaux-france" class="ticker-track" id="tickerTrack" style="text-decoration:none;">
-    <span id="attackCount" class="accent-num">6</span>&nbsp;cyberattaques françaises recensées ces dernières 24h — voir le détail →
-    <span style="margin-left:64px;" id="attackCount2" class="accent-num">6</span>&nbsp;cyberattaques françaises recensées ces dernières 24h — voir le détail →
+    <span id="attackCount" class="accent-num">20</span>&nbsp;cyberattaques françaises recensées ces dernières 24h — voir le détail →
+    <span style="margin-left:64px;" id="attackCount2" class="accent-num">20</span>&nbsp;cyberattaques françaises recensées ces dernières 24h — voir le détail →
   </a>
 </div>
 
@@ -569,25 +569,23 @@
       
       <div class="sev-critical" style="display:flex;align-items:center;gap:14px;margin-bottom:2px;">
         <div class="story-icon corner-frame lead-icon" style="width:52px;height:52px;">
-          <svg viewBox="0 0 48 48"><rect x="12" y="22" width="24" height="18" rx="2"/><path d="M18 22v-6a6 6 0 0112 0v2"/><path d="M24 30l-2 4h4l-2 4"/></svg>
+          <svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg>
         </div>
         <div class="dateline" style="margin-bottom:0;">À la une — niveau critique</div>
       </div>
-      <h2>Nestlé : un groupe ransomware réclame 80 millions de dollars et menace de diffuser des données internes</h2>
-      <p class="dek">Le géant suisse de l’agroalimentaire Nestlé est visé par une revendication de cyberattaque d’une ampleur potentiellement considérable. Ce...
-L’article Nestlé : un groupe ransomware réclame 80 millions de dollars et…</p>
-      <div class="byline">Source : <a href="https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/" target="_blank" rel="noopener">Cyberattaque.org</a> · il y a 4 h</div>
+      <h2>Battery giant LG Energy Solution restarts some factories after cyberattack halts production</h2>
+      <p class="dek">South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.</p>
+      <div class="byline">Source : <a href="https://therecord.media/lg-energy-cyberattack-factories" target="_blank" rel="noopener">The Record</a> · il y a 3 h</div>
       
     </div>
     <div class="index-card corner-frame">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;">
         <div class="smallcaps">Indice de tension cyber</div>
-        <div class="sig-tag"><span class="pulse"></span>SIG · 015</div>
+        <div class="sig-tag"><span class="pulse"></span>SIG · 100</div>
       </div>
-      <div class="index-value">15<span style="font-size:16px;color:var(--ink-dim);font-weight:500;">/100</span></div>
-      <div class="index-delta" style="color:var(--sev-low);">
-        ▼ 85 points sur 7 jours
-        
+      <div class="index-value">100<span style="font-size:16px;color:var(--ink-dim);font-weight:500;">/100</span></div>
+      <div class="index-delta" style="color:var(--ink-dim);">
+        → stable sur 7 jours
       </div>
       <canvas id="riskline"></canvas>
       <div class="index-foot">Calculé à partir du volume et de la sévérité des signaux détectés sur la semaine glissante.</div>
@@ -611,89 +609,89 @@ L’article Nestlé : un groupe ransomware réclame 80 millions de dollars et…
 
       
       
-      <article class="story sev-high" id="story-1">
-        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+      <article class="story sev-low" id="story-1">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
-            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
             <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 5 h</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 55 min</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données</h3>
-          <p>Ma Cave à Vin, spécialiste français de la vente de caves à vin et d&#8217;équipements de conservation, est...
-L’article Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données est…</p>
-          <a href="https://www.cyberattaque.org/ma-cave-a-vin-les-donnees-et-les-achats-de-88-000-clients-exposes-dans-une-fuite-de-donnees/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite</h3>
+          <p>Cyberattaque.org révèle ce lundi 7 décembre 2026 une nouvelle revendication de cyberattaque visant un acteur majeur de la...
+L’article Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite…</p>
+          <a href="https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-1">Copier le lien</button>
         </div>
       </article>
 
       <article class="story sev-high" id="story-2">
-        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
-        <div>
-          <div class="story-meta">
-            <span class="sev-dot"></span>
-            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
-            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 5 h</span><span class="dot-sep">·</span>
-            <span class="confidence conf-single">Source unique</span>
-          </div>
-          <h3>Educagri : les données de 100 000 personnes en fuite après une cyberattaque</h3>
-          <p>Educagri, le portail français consacré à l&#8217;enseignement agricole public, apparaît dans une importante fuite de données revendiquée par...
-L’article Educagri : les données de 100 000 personnes en fuite après une…</p>
-          <a href="https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
-          <button class="copy-link-btn" data-copy-target="#story-2">Copier le lien</button>
-        </div>
-      </article>
-
-      <article class="story sev-critical" id="story-3">
         <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
-            <span class="story-label">Critique</span><span class="dot-sep">·</span>
-            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 7 h</span><span class="dot-sep">·</span>
-            <span class="confidence conf-single">Source unique</span>
-          </div>
-          <h3>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</h3>
-          <p>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]</p>
-          <a href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
-          <button class="copy-link-btn" data-copy-target="#story-3">Copier le lien</button>
-        </div>
-      </article>
-
-      <article class="story sev-high" id="story-4">
-        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
-        <div>
-          <div class="story-meta">
-            <span class="sev-dot"></span>
             <span class="story-label">Élevé</span><span class="dot-sep">·</span>
             <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 7 h</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 1 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Liberty Mutual investigates data breach after hackers email customers</h3>
-          <p>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…</p>
-          <a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
-          <button class="copy-link-btn" data-copy-target="#story-4">Copier le lien</button>
+          <h3>Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</h3>
+          <p>Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how…</p>
+          <a href="https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-2">Copier le lien</button>
         </div>
       </article>
 
-      <article class="story sev-low" id="story-5">
+      <article class="story sev-low" id="story-3">
         <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
             <span class="story-label">Faible</span><span class="dot-sep">·</span>
             <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 9 h</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 1 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Principal Financial Group hit by cyberattack, takes systems offline</h3>
-          <p>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</p>
-          <a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>DoorDash hack allegedly exposed 274 million email addresses</h3>
+          <p>Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-3">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-4">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 1 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Cartes cadeaux : révélations exclusives sur une vague mondiale de cyberattaques dopées à l’IA</h3>
+          <p>Révélations exclusives. Depuis plusieurs semaines, Cyberattaque.org alerte sur une inquiétante vague de cyberattaques visant l&#8217;industrie mondiale des cartes...
+L’article Cartes cadeaux : révélations exclusives sur…</p>
+          <a href="https://www.cyberattaque.org/cartes-cadeaux-revelations-exclusives-sur-une-vague-mondiale-de-cyberattaques-dopees-a-lia/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-4">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-5">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">The Record</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 1 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Greece takes tax portal offline amid investigation into cyberattack</h3>
+          <p>Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.</p>
+          <a href="https://therecord.media/greece-tax-portal-myaade-disruption" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-5">Copier le lien</button>
         </div>
       </article>
@@ -704,30 +702,32 @@ L’article Educagri : les données de 100 000 personnes en fuite après une…<
           <div class="story-meta">
             <span class="sev-dot"></span>
             <span class="story-label">Faible</span><span class="dot-sep">·</span>
-            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 11 h</span><span class="dot-sep">·</span>
+            <span class="story-source">The Record</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 1 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>FBI urges automated defenses against AI-powered cyberattacks</h3>
-          <p>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…</p>
-          <a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>Reddit agrees to nearly $19 million fine over alleged UK online child safety violations</h3>
+          <p>The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.</p>
+          <a href="https://therecord.media/reddit-online-safety-uk-fine" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-6">Copier le lien</button>
         </div>
       </article>
 
-      <article class="story sev-high" id="story-7">
-        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+      <article class="story sev-low" id="story-7">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
-            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
-            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 13 h</span><span class="dot-sep">·</span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 2 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Monash IVF data breach exposes fertility, patient data</h3>
-          <p>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</p>
-          <a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It</h3>
+          <p>Attackers using AI only have to change one thing to beat a single-stage detection.
+
+An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change…</p>
+          <a href="https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-7">Copier le lien</button>
         </div>
       </article>
@@ -738,51 +738,487 @@ L’article Educagri : les données de 100 000 personnes en fuite après une…<
           <div class="story-meta">
             <span class="sev-dot"></span>
             <span class="story-label">Faible</span><span class="dot-sep">·</span>
-            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 16 h</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 2 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Avatacar : une cyberattaque expose les données des clients et de leurs véhicules</h3>
-          <p>Avatacar, spécialiste français de l&#8217;entretien automobile et de la vente de pneumatiques en ligne, confirme une cyberattaque ayant...
-L’article Avatacar : une cyberattaque expose les données des clients et de leurs…</p>
-          <a href="https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>Football : une nouvelle fausse billetterie imite la FFF</h3>
+          <p>Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.</p>
+          <a href="https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-8">Copier le lien</button>
         </div>
       </article>
 
       <article class="story sev-low" id="story-9">
-        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
             <span class="story-label">Faible</span><span class="dot-sep">·</span>
-            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
-            <span class="story-time">il y a 16 h</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 3 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>600 millions de fausses identités générées par IA pour saboter le business des hackers</h3>
-          <p>Et si, plutôt que de chercher à empêcher les pirates informatiques de voler nos données personnelles, nous cherchions...
-L’article 600 millions de fausses identités générées par IA pour saboter le business des hackers…</p>
-          <a href="https://www.cyberattaque.org/600-millions-de-fausses-identites-generees-par-ia-pour-saboter-le-business-des-hackers/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <h3>Linux corrige une faille de pare-feu vieille de 20 ans</h3>
+          <p>CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.</p>
+          <a href="https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
           <button class="copy-link-btn" data-copy-target="#story-9">Copier le lien</button>
         </div>
       </article>
 
-      <article class="story sev-low" id="story-10">
+      <article class="story sev-critical" id="story-10">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 3 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution</h3>
+          <p>TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
+
+The vulnerability, tracked as…</p>
+          <a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-10">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-11">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 3 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>DoorDash piraté avec l’aide de l’IA, des données clients dérobées</h3>
+          <p>DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à…</p>
+          <a href="https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-11">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-12">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 3 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>TeamViewer urges customers to patch max severity RCE chain</h3>
+          <p>Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-12">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-13">
         <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
         <div>
           <div class="story-meta">
             <span class="sev-dot"></span>
             <span class="story-label">Faible</span><span class="dot-sep">·</span>
             <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 4 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Université de Brest : plus de 30 000 adresses email d’étudiants en fuite</h3>
+          <p>L’Université de Bretagne Occidentale (UBO) est visée par une revendication de cyberattaque. Ce lundi 7 décembre 2026, un...
+L’article Université de Brest : plus de 30 000 adresses email d’étudiants en fuite est apparu…</p>
+          <a href="https://www.cyberattaque.org/universite-de-brest-plus-de-30-000-adresses-email-detudiants-en-fuite/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-13">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-14">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 4 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Handala revendique le piratage de prisons américaines</h3>
+          <p>Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.</p>
+          <a href="https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-14">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-15">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 4 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware</h3>
+          <p>Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on…</p>
+          <a href="https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-15">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-16">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 4 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>NRG Energy discloses data breach exposing customer information</h3>
+          <p>Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-16">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-17">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 4 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt</h3>
+          <p>Une cyberattaque survenue en Corée du Sud vient de mettre à l&#8217;arrêt la plus grande usine de batteries...
+L’article Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt est apparu en premier…</p>
+          <a href="https://www.cyberattaque.org/cyberattaque-chez-lg-la-plus-grande-usine-de-batteries-deurope-a-larret/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-17">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-18">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 5 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>GTA 6 sur PC, des domaines suspects imitent Rockstar</h3>
+          <p>GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.</p>
+          <a href="https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-18">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-19">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 5 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>BIOPATH : les numéros de sécurité sociale de patients exposés après une cyberattaque</h3>
+          <p>BIOPATH Laboratoires, l&#8217;un des principaux réseaux de laboratoires d&#8217;analyses médicales des Hauts-de-France, informe ses patients d&#8217;une compromission de...
+L’article BIOPATH : les numéros de sécurité…</p>
+          <a href="https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-19">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-medium" id="story-20">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Moyen</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 6 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>CISA warns of actively exploited Microsoft Azure vulnerability</h3>
+          <p>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…</p>
+          <a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-20">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-21">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="6" y="12" width="36" height="24" rx="2"/><path d="M6 14l18 14L42 14"/><path d="M30 30q4 2 4 6t-4 4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 6 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing</h3>
+          <p>Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.</p>
+          <a href="https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-21">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-22">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">ZATAZ</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 7 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Un pirate revendique 29 publications de données « made in France » !</h3>
+          <p>Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.</p>
+          <a href="https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-22">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-23">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 7 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Microsoft warns of Exchange Server zero-day exploited in attacks</h3>
+          <p>On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-23">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-medium" id="story-24">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Moyen</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 7 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor</h3>
+          <p>Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and…</p>
+          <a href="https://thehackernews.com/2026/12/patchwork-hackers-target-123.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-24">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-25">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 8 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Oxatis : le leader européen du e-commerce victime d’une cyberattaque</h3>
+          <p>Exclusivité Cyberattaque.org – Après avoir identifié plusieurs fuites de données touchant des boutiques en ligne françaises, notre rédaction...
+L’article Oxatis : le leader européen du e-commerce victime d’une…</p>
+          <a href="https://www.cyberattaque.org/oxatis-le-leader-europeen-du-e-commerce-victime-dune-cyberattaque/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-25">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-26">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 9 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</h3>
+          <p>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+
+A specially crafted email can run malicious…</p>
+          <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-26">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-27">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 10 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Microsoft Outlook : une faille critique permet d’accéder à vos emails</h3>
+          <p>Microsoft a confirmé, ce dimanche 6 décembre 2026, l&#8217;exploitation active d&#8217;une nouvelle faille critique affectant Exchange Server, sa...
+L’article Microsoft Outlook : une faille critique permet d’accéder à…</p>
+          <a href="https://www.cyberattaque.org/microsoft-outlook-faille-critique-cve-2026-145693/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-27">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-medium" id="story-28">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M24 5l15 5v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V10z"/><circle cx="24" cy="24" r="5"/><path d="M24 16v3M24 29v3M17 24h3M28 24h3M19 19l2 2M27 19l-2 2M19 29l2-2M27 29l-2-2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Moyen</span><span class="dot-sep">·</span>
+            <span class="story-source">The Hacker News</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 10 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned</h3>
+          <p>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
+
+The vulnerability, tracked as…</p>
+          <a href="https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-28">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-29">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="12" y="22" width="24" height="18" rx="2"/><path d="M18 22v-6a6 6 0 0112 0v2"/><path d="M24 30l-2 4h4l-2 4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 16 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Nestlé : un groupe ransomware réclame 80 millions de dollars et menace de diffuser des données internes</h3>
+          <p>Le géant suisse de l’agroalimentaire Nestlé est visé par une revendication de cyberattaque d’une ampleur potentiellement considérable. Ce...
+L’article Nestlé : un groupe ransomware réclame 80 millions de dollars et…</p>
+          <a href="https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-29">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-30">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 16 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données</h3>
+          <p>Ma Cave à Vin, spécialiste français de la vente de caves à vin et d&#8217;équipements de conservation, est...
+L’article Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données est…</p>
+          <a href="https://www.cyberattaque.org/ma-cave-a-vin-les-donnees-et-les-achats-de-88-000-clients-exposes-dans-une-fuite-de-donnees/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-30">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-31">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">Cyberattaque.org</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 17 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Educagri : les données de 100 000 personnes en fuite après une cyberattaque</h3>
+          <p>Educagri, le portail français consacré à l&#8217;enseignement agricole public, apparaît dans une importante fuite de données revendiquée par...
+L’article Educagri : les données de 100 000 personnes en fuite après une…</p>
+          <a href="https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-31">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-critical" id="story-32">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Critique</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
             <span class="story-time">il y a 18 h</span><span class="dot-sep">·</span>
             <span class="confidence conf-single">Source unique</span>
           </div>
-          <h3>Mixpanel : une cyberattaque menace les données de centaines d’entreprises françaises</h3>
-          <p>Le spécialiste américain de l&#8217;analyse comportementale Mixpanel confirme avoir été victime d&#8217;une nouvelle cyberattaque. Utilisé par plus de...
-L’article Mixpanel : une cyberattaque menace les données de…</p>
-          <a href="https://www.cyberattaque.org/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-francaises/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
-          <button class="copy-link-btn" data-copy-target="#story-10">Copier le lien</button>
+          <h3>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</h3>
+          <p>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-32">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-high" id="story-33">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Élevé</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 19 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Liberty Mutual investigates data breach after hackers email customers</h3>
+          <p>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…</p>
+          <a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-33">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-34">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><path d="M6 16V11a2 2 0 012-2h10l4 4h18a2 2 0 012 2v3"/><path d="M6 16h36l-4 18a3 3 0 01-3 2.4H13a3 3 0 01-3-2.4z"/><path d="M24 24v6M22 33h4"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 21 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>Principal Financial Group hit by cyberattack, takes systems offline</h3>
+          <p>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</p>
+          <a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-34">Copier le lien</button>
+        </div>
+      </article>
+
+      <article class="story sev-low" id="story-35">
+        <div class="story-icon corner-frame"><svg viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="14" rx="2"/><circle cx="15" cy="25" r="1.6"/><circle cx="21" cy="25" r="1.6"/><path d="M28 25h8"/><path d="M24 6l6 10h-12z"/><path d="M24 11v2"/></svg></div>
+        <div>
+          <div class="story-meta">
+            <span class="sev-dot"></span>
+            <span class="story-label">Faible</span><span class="dot-sep">·</span>
+            <span class="story-source">BleepingComputer</span><span class="dot-sep">·</span>
+            <span class="story-time">il y a 22 h</span><span class="dot-sep">·</span>
+            <span class="confidence conf-single">Source unique</span>
+          </div>
+          <h3>FBI urges automated defenses against AI-powered cyberattacks</h3>
+          <p>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…</p>
+          <a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/" class="read-link" target="_blank" rel="noopener">Lire la source d'origine</a>
+          <button class="copy-link-btn" data-copy-target="#story-35">Copier le lien</button>
         </div>
       </article>
 
@@ -798,22 +1234,22 @@ L’article Mixpanel : une cyberattaque menace les données de…</p>
         <div class="side-title">CVE mentionnées récemment</div>
         
           
+        <div class="cve-line"><span class="cve-id">CVE-2026-139281</span><span class="cve-product">Linux corrige une faille de pare-feu…</span><span class="cve-score high">Faible</span></div>
+          
+        <div class="cve-line"><span class="cve-id">CVE-2026-139934</span><span class="cve-product">CISA warns of actively exploited…</span><span class="cve-score high">Moyen</span></div>
+          
+        <div class="cve-line"><span class="cve-id">CVE-2026-145693</span><span class="cve-product">New Microsoft Exchange Zero-Day…</span><span class="cve-score crit">Critique</span></div>
+          
         <div class="cve-line"><span class="cve-id">CVE-2026-80326</span><span class="cve-product">CVE-2026-80326 — Ping Identity PingIDM…</span><span class="cve-score crit">Critique</span></div>
-          
-        <div class="cve-line"><span class="cve-id">CVE-2026-80325</span><span class="cve-product">CVE-2026-80325 — Ping Identity PingIDM…</span><span class="cve-score crit">Critique</span></div>
-          
-        <div class="cve-line"><span class="cve-id">CVE-2026-139934</span><span class="cve-product">CVE-2026-139934 — Microsoft Azure API…</span><span class="cve-score crit">Critique</span></div>
-          
-        <div class="cve-line"><span class="cve-id">CVE-2026-136858</span><span class="cve-product">Critical JetBrains TeamCity flaw…</span><span class="cve-score crit">Critique</span></div>
           
         
       </div>
 
       <div class="side-block">
         <div class="side-title">La semaine en chiffres</div>
-        <div class="stat-line"><span>Signaux traités</span><span class="num">232</span></div>
-        <div class="stat-line"><span>Alertes critiques</span><span class="num">31</span></div>
-        <div class="stat-line"><span>CVE nouvellement suivies</span><span class="num">9</span></div>
+        <div class="stat-line"><span>Signaux traités</span><span class="num">255</span></div>
+        <div class="stat-line"><span>Alertes critiques</span><span class="num">37</span></div>
+        <div class="stat-line"><span>CVE nouvellement suivies</span><span class="num">11</span></div>
         <div class="stat-line"><span>Délai moyen de détection</span><span class="num">1535 min</span></div>
       </div>
 
@@ -837,6 +1273,90 @@ L’article Mixpanel : une cyberattaque menace les données de…</p>
     <p class="france-signals-sub">Le détail exact des signaux comptés dans le bandeau ci-dessus : source française reconnue (CERT-FR, ANSSI, ZATAZ), domaine en <code>.fr</code>, ou mention explicite de la France dans le texte.</p>
     <div class="france-list">
       
+        
+        <div class="france-row">
+          <span class="fsev sev-critical">Critique</span>
+          <span class="ftitle">Microsoft Outlook : une faille critique permet d’accéder à vos emails</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/microsoft-outlook-faille-critique-cve-2026-145693/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-critical">Critique</span>
+          <span class="ftitle">Oxatis : le leader européen du e-commerce victime d’une cyberattaque</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/oxatis-le-leader-europeen-du-e-commerce-victime-dune-cyberattaque/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-high">Élevé</span>
+          <span class="ftitle">BIOPATH : les numéros de sécurité sociale de patients exposés après une cyberattaque</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/cyberattaque-chez-lg-la-plus-grande-usine-de-batteries-deurope-a-larret/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Université de Brest : plus de 30 000 adresses email d’étudiants en fuite</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/universite-de-brest-plus-de-30-000-adresses-email-detudiants-en-fuite/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Cartes cadeaux : révélations exclusives sur une vague mondiale de cyberattaques dopées à l’IA</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/cartes-cadeaux-revelations-exclusives-sur-une-vague-mondiale-de-cyberattaques-dopees-a-lia/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite</span>
+          <span class="fsource"><a href="https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/" target="_blank" rel="noopener">Cyberattaque.org →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Un pirate revendique 29 publications de données « made in France » !</span>
+          <span class="fsource"><a href="https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing</span>
+          <span class="fsource"><a href="https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">GTA 6 sur PC, des domaines suspects imitent Rockstar</span>
+          <span class="fsource"><a href="https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Handala revendique le piratage de prisons américaines</span>
+          <span class="fsource"><a href="https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-high">Élevé</span>
+          <span class="ftitle">DoorDash piraté avec l’aide de l’IA, des données clients dérobées</span>
+          <span class="fsource"><a href="https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Linux corrige une faille de pare-feu vieille de 20 ans</span>
+          <span class="fsource"><a href="https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
+        
+        <div class="france-row">
+          <span class="fsev sev-low">Faible</span>
+          <span class="ftitle">Football : une nouvelle fausse billetterie imite la FFF</span>
+          <span class="fsource"><a href="https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/" target="_blank" rel="noopener">ZATAZ →</a></span>
+        </div>
         
         <div class="france-row">
           <span class="fsev sev-high">Élevé</span>
@@ -1172,7 +1692,7 @@ L’article Mixpanel : une cyberattaque menace les données de…</p>
       ctx.stroke();
     }
 
-    const points = [100, 100, 100, 15, 11, 100, 34, 69, 100, 100, 82, 30, 15];
+    const points = [100, 100, 100, 15, 11, 100, 34, 69, 100, 100, 82, 30, 100];
     const max = 100, min = 0;
     const coords = points.map((p,i)=>({
       x: (i/(points.length-1))*w,
