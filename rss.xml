@@ -6,6 +6,111 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] AARP takes systems offline over AI-related security concerns</title>
+    <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
+    <description>AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 20:25:53 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers flood GitHub with fake Windows apps to spread infostealers</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link>
+    <description>Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 17:32:02 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</link>
+    <description>Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 17:15:18 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts</title>
+    <link>https://therecord.media/australia-under-16-social-media-ban-meta</link>
+    <description>A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 07 Dec 2026 20:44:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] LG Energy Solution cyberattack disrupts global production</title>
+    <link>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</link>
+    <description>LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 15:30:40 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] SOS Oxygène confirme une cyberattaque : 710 000 patients revendiqués</title>
+    <link>https://www.cyberattaque.org/sos-oxygene-confirme-une-cyberattaque-710-000-patients-revendiques/</link>
+    <description>Près d&amp;#8217;un mois après la première alerte lancée par cyberattaque.org, SOS Oxygène confirme avoir été victime d&amp;#8217;une cyberattaque...
+L’article SOS Oxygène confirme une cyberattaque : 710 000 patients…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 19:17:26 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] HashiCorp GitHub breach exposes keys used to publish software</title>
+    <link>https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</link>
+    <description>Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 13:25:28 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le FC Lorient alerte à son tour ses supporters d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/le-fc-lorient-alerte-a-son-tour-ses-supporters-dune-cyberattaque/</link>
+    <description>Après le FC Nantes et l&amp;#8217;Olympique Lyonnais, le FC Lorient informe à son tour ses supporters d&amp;#8217;un incident...
+L’article Le FC Lorient alerte à son tour ses supporters d’une cyberattaque est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 17:59:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
+    <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
+    <description>An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
+
+According to…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 23:20:04 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] La clinique Bizet annule toutes ses opérations pendant deux jours après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/</link>
+    <description>Située dans le 16ᵉ arrondissement de Paris, la clinique Bizet est un établissement médico-chirurgical privé appartenant au groupe...
+L’article La clinique Bizet annule toutes ses opérations pendant deux jours après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 17:24:43 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Change Vivienne : une cyberattaque menace les données et la sécurité des acheteurs d’or</title>
+    <link>https://www.cyberattaque.org/change-vivienne-une-cyberattaque-menace-les-donnees-et-la-securite-des-acheteurs-dor/</link>
+    <description>Change Vivienne, spécialiste parisien de l’achat et de la vente d’or, d’argent et de métaux précieux, informe ses...
+L’article Change Vivienne : une cyberattaque menace les données et la sécurité des acheteurs d’or est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 16:32:42 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] UN Refugee Agency says 660,000 impacted by data breach</title>
+    <link>https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees</link>
+    <description>A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”</description>
+    <source>The Record</source>
+    <pubDate>Mon, 07 Dec 2026 16:22:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
+    <link>https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</link>
+    <description>How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 07 Dec 2026 21:42:42 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Olympique Lyonnais : les données personnelles des supporters menacées après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/olympique-lyonnais-les-donnees-personnelles-des-supporters-exposees-apres-une-cyberattaque/</link>
+    <description>L’Olympique Lyonnais (OL) informe ses supporters d’un incident de cybersécurité survenu chez l’un de ses prestataires techniques chargé...
+L’article Olympique Lyonnais : les données personnelles des supporters menacées…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 07 Dec 2026 16:09:00 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Mégalis Bretagne : 84 340 comptes utilisateurs et des milliers de documents en fuite</title>
     <link>https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/</link>
     <description>Cyberattaque.org révèle ce lundi 7 décembre 2026 une nouvelle revendication de cyberattaque visant un acteur majeur de la...
@@ -155,6 +260,13 @@ L’article BIOPATH : les numéros de sécurité…</description>
     <pubDate>Mon, 07 Dec 2026 10:44:49 +0000</pubDate>
   </item>
   <item>
+    <title>[Moyen] CISA warns of Microsoft Azure vulnerability exploited in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</link>
+    <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 07 Dec 2026 04:34:17 -0500</pubDate>
+  </item>
+  <item>
     <title>[Moyen] CISA warns of actively exploited Microsoft Azure vulnerability</title>
     <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link>
     <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…</description>
@@ -222,58 +334,6 @@ L’article Microsoft Outlook : une faille critique permet d’accéder à…</d
 The vulnerability, tracked as…</description>
     <source>The Hacker News</source>
     <pubDate>Mon, 07 Dec 2026 11:12:14 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Nestlé : un groupe ransomware réclame 80 millions de dollars et menace de diffuser des données internes</title>
-    <link>https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/</link>
-    <description>Le géant suisse de l’agroalimentaire Nestlé est visé par une revendication de cyberattaque d’une ampleur potentiellement considérable. Ce...
-L’article Nestlé : un groupe ransomware réclame 80 millions de dollars et…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 23:35:12 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données</title>
-    <link>https://www.cyberattaque.org/ma-cave-a-vin-les-donnees-et-les-achats-de-88-000-clients-exposes-dans-une-fuite-de-donnees/</link>
-    <description>Ma Cave à Vin, spécialiste français de la vente de caves à vin et d&amp;#8217;équipements de conservation, est...
-L’article Ma Cave à Vin : les données et les achats de 88 000 clients exposés dans une fuite de données est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 23:12:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Educagri : les données de 100 000 personnes en fuite après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/</link>
-    <description>Educagri, le portail français consacré à l&amp;#8217;enseignement agricole public, apparaît dans une importante fuite de données revendiquée par...
-L’article Educagri : les données de 100 000 personnes en fuite après une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 06 Dec 2026 22:55:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
-    <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
-    <description>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 06 Dec 2026 16:27:55 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Liberty Mutual investigates data breach after hackers email customers</title>
-    <link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</link>
-    <description>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 06 Dec 2026 16:01:30 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Principal Financial Group hit by cyberattack, takes systems offline</title>
-    <link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
-    <description>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 06 Dec 2026 13:36:49 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FBI urges automated defenses against AI-powered cyberattacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
-    <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 06 Dec 2026 12:23:14 -0500</pubDate>
   </item>
 </channel>
 </rss>
