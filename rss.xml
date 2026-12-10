@@ -6,6 +6,97 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Cyberattaque chez HashiCorp : la filiale d’IBM suspend Terraform Cloud et fait craindre des compromissions en cascade</title>
+    <link>https://www.cyberattaque.org/cyberattaque-hashicorp-ibm-terraform-cloud/</link>
+    <description>HashiCorp, entreprise américaine spécialisée dans l&amp;#8217;automatisation et la sécurisation des infrastructures informatiques, rachetée par IBM en février 2025...
+L’article Cyberattaque chez HashiCorp : la filiale d’IBM…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 10 Dec 2026 04:58:04 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] HashiCorp confirms Terraform cloud breach, suspends services</title>
+    <link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
+    <description>IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 09 Dec 2026 18:05:10 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] 1988 VHS rental privacy law can apply to online video consumers, high court rules</title>
+    <link>https://therecord.media/supreme-court-1988-vppa-online-video-ruling</link>
+    <description>The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 09 Dec 2026 21:32:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Decántalo : les données des clients du caviste en ligne en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/decantalo-les-donnees-des-clients-du-caviste-en-ligne-en-fuite-apres-une-cyberattaque/</link>
+    <description>Decántalo, spécialiste espagnol de la vente de vin en ligne également implanté sur le marché français, a été...
+L’article Decántalo : les données des clients du caviste en ligne en fuite après une cyberattaque est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 09 Dec 2026 20:58:41 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Bare metal host Latitude.sh breach led to customer server hacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</link>
+    <description>Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 09 Dec 2026 15:57:15 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] NemesIIS : une simple requête suffit à pirater un serveur Microsoft</title>
+    <link>https://www.cyberattaque.org/nemesiis-cve-2026-142748-faille-microsoft-exploitation-massive/</link>
+    <description>Il suffit d&amp;#8217;une simple requête envoyée depuis Internet, sans identifiant, sans mot de passe et sans aucune intervention...
+L’article NemesIIS : une simple requête suffit à pirater un serveur Microsoft est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 09 Dec 2026 20:31:42 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] ClickFix attacks install OpenCode AI agent to steal victim’s data</title>
+    <link>https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/</link>
+    <description>A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 09 Dec 2026 15:11:08 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record</title>
+    <link>https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record</link>
+    <description>A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 09 Dec 2026 19:51:56 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque : MSI suspecte une nouvelle intrusion dans ses systèmes</title>
+    <link>https://www.cyberattaque.org/cyberattaque-msi-suspecte-une-nouvelle-intrusion-dans-ses-systemes/</link>
+    <description>MSI, l&amp;#8217;un des principaux fabricants mondiaux de cartes mères, de cartes graphiques et d&amp;#8217;ordinateurs dédiés au gaming, fait...
+L’article Cyberattaque : MSI suspecte une nouvelle intrusion dans ses systèmes…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 09 Dec 2026 18:39:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] International Bank of Commerce says hackers stole customer data before extortion threat</title>
+    <link>https://therecord.media/texas-bank-cyberattack-ransomware</link>
+    <description>The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 09 Dec 2026 17:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign</title>
+    <link>https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</link>
+    <description>Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
+
+The activity, tracked by Check…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 09 Dec 2026 22:58:54 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cloudflare : la fausse cyberattaque qui affole Internet</title>
+    <link>https://www.cyberattaque.org/cloudflare-la-fausse-cyberattaque-affole-internet/</link>
+    <description>Il aura suffi de quelques publications sur X pour faire croire à une cyberattaque susceptible de compromettre une...
+L’article Cloudflare : la fausse cyberattaque qui affole Internet est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 09 Dec 2026 16:21:36 +0000</pubDate>
+  </item>
+  <item>
     <title>[Critique] Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
     <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
     <description>A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…</description>
@@ -26,6 +117,22 @@ L’article La cyberattaque d’Intersolve paralyse Lendahand et expose les IBAN
     <description>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how…</description>
     <source>BleepingComputer</source>
     <pubDate>Wed, 09 Dec 2026 10:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</title>
+    <link>https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</link>
+    <description>A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.
+
+glibc ships with…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 09 Dec 2026 20:24:01 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs</title>
+    <link>https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</link>
+    <description>Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 09 Dec 2026 19:57:04 +0530</pubDate>
   </item>
   <item>
     <title>[Faible] Cyberattaque : des documents d’identité et des RIB dérobés chez Imodirect, spécialiste de la gestion locative</title>
@@ -71,6 +178,13 @@ L’article Soulet : les données clients du spécialiste des jeux pour enfants 
     <description>Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability…</description>
     <source>The Hacker News</source>
     <pubDate>Wed, 09 Dec 2026 18:10:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
+    <link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
+    <description>The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.</description>
+    <source>NCSC UK</source>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
   </item>
   <item>
     <title>[Moyen] Microsoft resolves SQL Server issues caused by Windows updates</title>
@@ -160,177 +274,6 @@ Researchers at the security companies HWG Sababa and Equixly…</description>
     <description>A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET…</description>
     <source>The Hacker News</source>
     <pubDate>Wed, 09 Dec 2026 12:12:54 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them</title>
-    <link>https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html</link>
-    <description>Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.
-
-Of these vulnerabilities, 811…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 09 Dec 2026 11:52:36 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</title>
-    <link>https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</link>
-    <description>Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.
-
-The most…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 09 Dec 2026 11:52:09 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</title>
-    <link>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</link>
-    <description>Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 09 Dec 2026 10:22:38 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le Five et 4PADEL : un hacker met en vente une base de 192 000 joueurs après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/</link>
-    <description>Le Five, réseau français de centres sportifs spécialisé dans le football à cinq, est visé par une importante...
-L’article Le Five et 4PADEL : un hacker met en vente une base de 192 000 joueurs après une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 09 Dec 2026 04:39:05 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque du Printemps : près de 24 000 fiches clients liées au service mariage en fuite</title>
-    <link>https://www.cyberattaque.org/cyberattaque-du-printemps-pres-de-24-000-fiches-clients-liees-au-service-mariage-en-fuite/</link>
-    <description>Le Printemps, célèbre enseigne française spécialisée dans la mode, la beauté et le luxe, est visé par une...
-L’article Cyberattaque du Printemps : près de 24 000 fiches clients liées au service mariage en fuite est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 09 Dec 2026 04:22:57 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
-    <link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
-    <description>Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a…</description>
-    <source>Krebs on Security</source>
-    <pubDate>Wed, 09 Dec 2026 00:42:14 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] UK launches long-delayed National Cyber Action Plan</title>
-    <link>https://therecord.media/uk-national-cyber-action-plan</link>
-    <description>The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
-    <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
-    <description>Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 17:56:57 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
-    <description>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 17:26:09 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AGCO cyberattack disrupts manufacturing, delays customer orders</title>
-    <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
-    <description>AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 16:55:55 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] UK unveils rules to ban children under 16 from social media starting in May</title>
-    <link>https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media</link>
-    <description>The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 08 Dec 2026 21:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ExtendThemes supply chain attack creates rogue WordPress admins</title>
-    <link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
-    <description>A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 15:55:48 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Microsoft publie le plus important Patch Tuesday de son histoire, corrigeant 1 541 failles</title>
-    <link>https://www.cyberattaque.org/microsoft-corrige-plus-de-1-300-failles-de-securite-un-record-historique/</link>
-    <description>Microsoft déploie ce mardi 8 décembre 2026 une vague massive de mises à jour de sécurité, concernant plus...
-L’article Microsoft publie le plus important Patch Tuesday de son histoire, corrigeant 1 541 failles est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 08 Dec 2026 20:39:18 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] FamilyWall : 14,3 millions de parents et leurs enfants menacés par un ransomware</title>
-    <link>https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/</link>
-    <description>L&amp;#8217;application française FamilyWall, spécialisée dans l&amp;#8217;organisation de la vie familiale, est visée par une revendication de cyberattaque ce...
-L’article FamilyWall : 14,3 millions de parents et leurs enfants…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 08 Dec 2026 20:00:07 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Microsoft releases Windows 10 KB5134642 extended security update</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/</link>
-    <description>Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 14:55:16 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Texas Workforce Commission down for days amid account hijack reports</title>
-    <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
-    <description>The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 14:34:56 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Major cyber info-sharing law would get a brief reprieve under House spending bill</title>
-    <link>https://therecord.media/cisa-2015-info-sharing-renewal-house-cr</link>
-    <description>CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 08 Dec 2026 19:23:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
-    <description>Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 14:03:53 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New macOS malware hides remote access behind virtual display</title>
-    <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
-    <description>A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 13:55:03 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</link>
-    <description>Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 13:41:02 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Australian postal service hack impacts 5 million, exposes employee salary and investment data</title>
-    <link>https://therecord.media/australia-post-hacked-employee-customer-data-breached</link>
-    <description>Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 08 Dec 2026 18:08:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Nestlé investigates cyberattack claimed by two hacking groups</title>
-    <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
-    <description>Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 08 Dec 2026 11:41:24 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
-    <link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
-    <description>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.
-
-The campaign…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 08 Dec 2026 22:11:03 +0530</pubDate>
   </item>
 </channel>
 </rss>
