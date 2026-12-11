@@ -6,6 +6,131 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] MonClub : les données personnelles des adhérents de clubs sportifs en fuite</title>
+    <link>https://www.cyberattaque.org/cyberattaque-monclub-les-donnees-personnelles-des-adherents-de-clubs-sportifs-en-fuite/</link>
+    <description>Utilisé par plus de 2 000 associations sportives en Europe, dont plus de 1 500 en France, le...
+L’article MonClub : les données personnelles des adhérents de clubs sportifs en fuite est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 11 Dec 2026 11:49:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GitHub says hackers breached 4,300 internal repos in May incident</title>
+    <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
+    <description>In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 11 Dec 2026 05:58:58 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Caméras, alarmes, serrures connectées : Home Assistant lance une alerte de sécurité urgente</title>
+    <link>https://www.cyberattaque.org/home-assistant-faille-securite-critique-domotique-orjson/</link>
+    <description>Home Assistant, l’une des plateformes de domotique les plus populaires au monde, appelle ses utilisateurs à mettre à...
+L’article Caméras, alarmes, serrures connectées : Home Assistant lance une alerte de sécurité…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 11 Dec 2026 10:30:26 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Stuart victime d’une cyberattaque : les données personnelles des livreurs dérobées</title>
+    <link>https://www.cyberattaque.org/stuart-victime-dune-cyberattaque-les-donnees-personnelles-des-livreurs-derobees/</link>
+    <description>Stuart, spécialiste de la livraison du dernier kilomètre, a été victime d’une cyberattaque les 6 et 7 décembre...
+L’article Stuart victime d’une cyberattaque : les données personnelles des livreurs dérobées est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 11 Dec 2026 09:57:23 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
+    <description>F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 11 Dec 2026 04:34:17 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</title>
+    <link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
+    <description>A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 14:49:37 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft confirms Windows Hello issues after December updates</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/</link>
+    <description>Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 11 Dec 2026 03:23:15 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
+    <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
+    <description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
+
+The hidden block ships in the product itself, and one of…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 13:43:21 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] ENGIE : un commercial soupçonné d’avoir utilisé ChatGPT pour siphonner massivement les données clients</title>
+    <link>https://www.cyberattaque.org/engie-vol-massif-donnees-clients-chatgpt-swapp/</link>
+    <description>Le fournisseur français d’électricité et de gaz ENGIE, qui figure parmi les principaux acteurs mondiaux du secteur de...
+L’article ENGIE : un commercial soupçonné d’avoir utilisé ChatGPT pour siphonner massivement les…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 11 Dec 2026 07:41:38 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
+    <link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
+    <description>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 12:49:57 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+    <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+    <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
+
+"As part of our commitment to continuously improving…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 12:36:30 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers reportedly breach US Cyber Command, target Pentagon</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
+    <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 11 Dec 2026 02:04:46 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
+    <link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
+    <description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.
+
+The kit, which the company calls…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 12:05:13 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Microsoft face à une vague de piratages mondiale : les failles s’accumulent</title>
+    <link>https://www.cyberattaque.org/microsoft-face-a-une-vague-de-piratages-mondiale-les-failles-saccumulent/</link>
+    <description>La situation s’aggrave autour des serveurs Microsoft. Alors que la vulnérabilité critique NemesIIS fait l’objet d’une exploitation massive...
+L’article Microsoft face à une vague de piratages mondiale : les failles…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 11 Dec 2026 05:46:12 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</title>
+    <link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
+    <description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.
+
+The vulnerability, CVE-2026-105519 (CVSS score:…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 11 Dec 2026 10:33:54 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattack on Czech Interior Ministry disrupts public services nationwide</title>
+    <link>https://therecord.media/cyberattack-hits-czech-interior-ministry</link>
+    <description>The Czech Republic suspended a range of government services on Friday, including the issuance of passports, identity cards and driver’s licenses, following a cyberattack on the country’s Interior Ministry.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>[Critique] Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
     <link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
     <description>An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…</description>
@@ -216,151 +341,6 @@ The vulnerability, tracked as…</description>
     <description>ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Thu, 10 Dec 2026 07:15:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It</title>
-    <link>https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html</link>
-    <description>Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.
-
-But this time, it could be an attacker.
-
-How would your team tell the difference?
-
-In…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 16:49:29 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Electro Dépôt : données clients, informations bancaires et cartes cadeaux dérobées après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/electro-depot-donnees-clients-informations-bancaires-et-cartes-cadeaux-derobees-apres-une-cyberattaque/</link>
-    <description>Electro Dépôt, enseigne française spécialisée dans la distribution de produits électroménagers et multimédias à bas prix, est victime...
-L’article Electro Dépôt : données clients, informations bancaires et cartes…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 10 Dec 2026 11:16:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque de la DGFiP : la CNIL révèle les graves défaillances du fisc</title>
-    <link>https://www.cyberattaque.org/cyberattaque-dgfip-cnil-mise-en-demeure-defaillances-securite/</link>
-    <description>Des données conservées sans limitation de durée, des droits d&amp;#8217;accès excessifs, des ordinateurs personnels infectés par des logiciels...
-L’article Cyberattaque de la DGFiP : la CNIL révèle les graves défaillances…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 10 Dec 2026 10:55:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft fixes printing issues triggered by security updates</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</link>
-    <description>Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 10 Dec 2026 05:52:26 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
-    <link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
-    <description>Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.
-
-"The campaign uses a fake…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 16:15:54 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</link>
-    <description>Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 10 Dec 2026 04:44:22 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft confirms Bluetooth issues after December Windows updates</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</link>
-    <description>Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 10 Dec 2026 03:40:20 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
-    <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
-    <description>The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 10 Dec 2026 03:01:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Critical NemesIIS Microsoft flaw now widely exploited in attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
-    <description>Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 10 Dec 2026 02:35:31 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
-    <link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link>
-    <description>A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.
-
-Only servers that have…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 12:57:01 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
-    <link>https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</link>
-    <description>Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.
-
-The threat intelligence firm said it observed an…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 12:11:22 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-    <link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
-    <description>Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
-
-The first of the two flaws is CVE-2026-144435 (CVSS…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 11:55:53 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</link>
-    <description>Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.
-
-The vulnerability, tracked as CVE-2026-131530 (CVSS score:…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 10 Dec 2026 11:50:08 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque chez HashiCorp : la filiale d’IBM suspend Terraform Cloud et fait craindre des compromissions en cascade</title>
-    <link>https://www.cyberattaque.org/cyberattaque-hashicorp-ibm-terraform-cloud/</link>
-    <description>HashiCorp, entreprise américaine spécialisée dans l&amp;#8217;automatisation et la sécurisation des infrastructures informatiques, rachetée par IBM en février 2025...
-L’article Cyberattaque chez HashiCorp : la filiale d’IBM…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 10 Dec 2026 04:58:04 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519</link>
-    <description>Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-10</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342</link>
-    <description>Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-10</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577</link>
-    <description>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-10</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858</link>
-    <description>JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-10</pubDate>
   </item>
 </channel>
 </rss>
