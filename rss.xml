@@ -6,300 +6,123 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
-    <title>[Faible] CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says</title>
-    <link>https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies</link>
-    <description>The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal…</description>
-    <source>The Record</source>
-    <pubDate>Fri, 11 Dec 2026 21:22:00 GMT</pubDate>
+    <title>[Élevé] EVE Online data breach exposes players' real-world identities</title>
+    <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
+    <description>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 12 Dec 2026 12:50:56 -0500</pubDate>
   </item>
   <item>
-    <title>[Faible] Cyberattack on investment giant Principal bars millions from accessing retirement accounts</title>
-    <link>https://therecord.media/principal-investments-cyberattack-disruption-for-customers</link>
-    <description>After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 11 Dec 2026 21:02:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Ryanair confirme une fuite massive des données de 500 000 passagers</title>
-    <link>https://www.cyberattaque.org/ryanair-confirme-une-fuite-massive-des-donnees-de-500-000-passagers/</link>
-    <description>À quelques jours des vacances de Noël, Ryanair confirme une fuite de données personnelles touchant environ 500 000...
-L’article Ryanair confirme une fuite massive des données de 500 000 passagers est apparu en premier…</description>
+    <title>[Faible] Les données des adhérents du Cercle du Marais en fuite</title>
+    <link>https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/</link>
+    <description>Les conséquences de la cyberattaque visant MonClub continuent de se préciser. Après le Paris Université Club et La...
+L’article Les données des adhérents du Cercle du Marais en fuite est apparu en premier sur…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 20:56:46 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 16:24:28 +0000</pubDate>
   </item>
   <item>
-    <title>[Élevé] Ryanair data breach at payment provider impacts 500,000 passengers</title>
-    <link>https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/</link>
-    <description>Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]</description>
+    <title>[Critique] AI-powered cyberattacks can be disrupted by Tetris, Breakout</title>
+    <link>https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/</link>
+    <description>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…</description>
     <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 15:16:48 -0500</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:16:54 -0500</pubDate>
   </item>
   <item>
-    <title>[Critique] Think tank rejects idea of Cyber Force, saying it would ‘create new seams’</title>
-    <link>https://therecord.media/nasem-report-rejects-idea-cyber-force</link>
-    <description>The National Academies of Sciences, Engineering, and Medicine (NASEM) said it "recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service."</description>
-    <source>The Record</source>
-    <pubDate>Fri, 11 Dec 2026 19:44:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
-    <link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
-    <description>Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]</description>
+    <title>[Faible] Mobile Apps Are on the Front Line of Financial Cybercrime</title>
+    <link>https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</link>
+    <description>AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…</description>
     <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 14:28:28 -0500</pubDate>
+    <pubDate>Sat, 12 Dec 2026 09:10:19 -0500</pubDate>
   </item>
   <item>
-    <title>[Faible] US Labor Department coordinating with states after cyberattacks on unemployment systems</title>
-    <link>https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident</link>
-    <description>The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 11 Dec 2026 18:55:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Czech government shuts down IT systems to contain cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</link>
-    <description>The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 13:20:25 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Unpatched critical orjson Python library flaws allow code execution</title>
-    <link>https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</link>
-    <description>Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 12:48:35 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FL Studio tells users 'please update' to fix code execution flaw</title>
-    <link>https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</link>
-    <description>Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 12:30:58 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Point.P alerte ses clients par SMS après une cyberattaque sur son service de réservation</title>
-    <link>https://www.cyberattaque.org/point-p-alerte-ses-clients-par-sms-apres-une-cyberattaque-sur-son-service-de-reservation/</link>
-    <description>Le réseau français de distribution de matériaux de construction Point.P, appartenant au groupe Saint-Gobain, fait face à un...
-L’article Point.P alerte ses clients par SMS après une cyberattaque sur son service de…</description>
+    <title>[Faible] Cyberattaque à Bercy : des hackers infiltrent la direction générale du Trésor en exploitant une faille Microsoft</title>
+    <link>https://www.cyberattaque.org/cyberattaque-a-bercy-des-pirates-infiltrent-la-direction-generale-du-tresor-en-exploitant-une-faille-microsoft/</link>
+    <description>Au cœur de la politique économique et financière de la France, la direction générale du Trésor est victime...
+L’article Cyberattaque à Bercy : des hackers infiltrent la direction générale du Trésor en exploitant une…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 17:29:44 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 13:34:00 +0000</pubDate>
   </item>
   <item>
-    <title>[Critique] Police seize Chaos ransomware sites, confirm link to BlackSuit</title>
-    <link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
-    <description>In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 12:09:20 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] La Malle Postale alerte ses clients après la découverte d’une cyberattaque</title>
-    <link>https://www.cyberattaque.org/la-malle-postale-alerte-ses-clients-apres-la-decouverte-dune-cyberattaque/</link>
-    <description>La Malle Postale, spécialiste français du transport de bagages et des services aux randonneurs, a été victime d&amp;#8217;une...
-L’article La Malle Postale alerte ses clients après la découverte d’une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 17:05:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</link>
-    <description>Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2)…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 22:11:37 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Vulnerabilities in six countries’ immigration systems allow broad access to passports</title>
-    <link>https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare</link>
-    <description>Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 11 Dec 2026 16:28:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?</title>
-    <link>https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/</link>
-    <description>Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France.
-Cet article Printemps et Le Five : des données personnelles en vente, par un pirate…</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 11 Dec 2026 16:24:22 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] RuView détecte les mouvements par Wi-Fi, sans caméra</title>
-    <link>https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/</link>
-    <description>RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler.
-Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 11 Dec 2026 15:43:34 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaques assistées par l’IA : la piste Artex</title>
-    <link>https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/</link>
-    <description>De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex.
-Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 11 Dec 2026 15:18:45 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
-    <link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
-    <description>Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 10:01:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Vestiaire Collective victime d’une cyberattaque : les données personnelles de ses clients compromises</title>
-    <link>https://www.cyberattaque.org/vestiaire-collective-victime-dune-cyberattaque-les-donnees-personnelles-de-ses-clients-compromises/</link>
-    <description>Vestiaire Collective, l&amp;#8217;un des principaux acteurs internationaux de la revente d&amp;#8217;articles de luxe de seconde main, informe ses...
-L’article Vestiaire Collective victime d’une cyberattaque : les données…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 14:49:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fuites à la DGFiP : six mois pour répondre à la CNIL</title>
-    <link>https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/</link>
-    <description>Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités.
-Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 11 Dec 2026 14:46:32 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers</title>
-    <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
-    <description>Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
+    <title>[Faible] Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
+    <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
+    <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
 
-The threat intelligence firm said it detected activity targeting CVE-2026-145705…</description>
+It affects Taproot accounts that sent bitcoin using a…</description>
     <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 19:07:18 +0530</pubDate>
+    <pubDate>Sat, 12 Dec 2026 17:18:35 +0530</pubDate>
   </item>
   <item>
-    <title>[Faible] Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</title>
-    <link>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</link>
-    <description>Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…</description>
-    <source>Krebs on Security</source>
-    <pubDate>Fri, 11 Dec 2026 13:07:34 +0000</pubDate>
+    <title>[Faible] HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+    <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+    <description>A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+
+HCP Terraform is the company's hosted…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 12 Dec 2026 16:23:27 +0530</pubDate>
   </item>
   <item>
-    <title>[Faible] Vshell, des serveurs pirates exposent leurs cibles</title>
-    <link>https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/</link>
-    <description>Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine.
-Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM.</description>
+    <title>[Moyen] NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+    <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+    <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
+
+On one…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 12 Dec 2026 15:40:06 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Agence de communication piratée, journalistes ciblés</title>
+    <link>https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/</link>
+    <description>Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes.
+Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur…</description>
     <source>ZATAZ</source>
-    <pubDate>Fri, 11 Dec 2026 12:50:36 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 09:50:51 +0000</pubDate>
   </item>
   <item>
-    <title>[Faible] Inside Pentera Apps: How an AI Agent Reasons Through an Attack</title>
-    <link>https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</link>
-    <description>Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.
-
-But an AI agent testing the retail site challenged whether checkout would…</description>
+    <title>[Critique] Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+    <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+    <description>Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…</description>
     <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 18:10:00 +0530</pubDate>
+    <pubDate>Sat, 12 Dec 2026 15:14:28 +0530</pubDate>
   </item>
   <item>
-    <title>[Faible] GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</title>
-    <link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
-    <description>The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 17:30:03 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] MonClub : les données personnelles des adhérents de clubs sportifs en fuite</title>
-    <link>https://www.cyberattaque.org/cyberattaque-monclub-les-donnees-personnelles-des-adherents-de-clubs-sportifs-en-fuite/</link>
-    <description>Utilisé par plus de 2 000 associations sportives en Europe, dont plus de 1 500 en France, le...
-L’article MonClub : les données personnelles des adhérents de clubs sportifs en fuite est apparu en premier sur…</description>
+    <title>[Critique] Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en France</title>
+    <link>https://www.cyberattaque.org/une-fuite-de-donnees-chez-une-filiale-de-dhl-touche-plusieurs-enseignes-presentes-en-france/</link>
+    <description>En pleine période d&amp;#8217;achats de Noël, plusieurs enseignes de commerce en ligne alertent leurs clients après une fuite...
+L’article Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 11:49:00 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 08:17:09 +0000</pubDate>
   </item>
   <item>
-    <title>[Faible] GitHub says hackers breached 4,300 internal repos in May incident</title>
-    <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
-    <description>In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 05:58:58 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Caméras, alarmes, serrures connectées : Home Assistant lance une alerte de sécurité urgente</title>
-    <link>https://www.cyberattaque.org/home-assistant-faille-securite-critique-domotique-orjson/</link>
-    <description>Home Assistant, l’une des plateformes de domotique les plus populaires au monde, appelle ses utilisateurs à mettre à...
-L’article Caméras, alarmes, serrures connectées : Home Assistant lance une alerte de sécurité…</description>
+    <title>[Faible] Le ministère du Travail et de la Santé active une cellule de crise après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/le-ministere-du-travail-et-de-la-sante-active-une-cellule-de-crise-apres-une-cyberattaque/</link>
+    <description>Une cyberattaque a été détectée dimanche 6 décembre 2026 sur une plateforme informatique hébergeant plusieurs applications des ministères...
+L’article Le ministère du Travail et de la Santé active une cellule de crise…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 10:30:26 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 08:06:44 +0000</pubDate>
   </item>
   <item>
-    <title>[Faible] Stuart victime d’une cyberattaque : les données personnelles des livreurs dérobées</title>
-    <link>https://www.cyberattaque.org/stuart-victime-dune-cyberattaque-les-donnees-personnelles-des-livreurs-derobees/</link>
-    <description>Stuart, spécialiste de la livraison du dernier kilomètre, a été victime d’une cyberattaque les 6 et 7 décembre...
-L’article Stuart victime d’une cyberattaque : les données personnelles des livreurs dérobées est apparu…</description>
+    <title>[Faible] Mother’s Earth confirme le vol de données de ses clients après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/mothers-earth-confirme-le-vol-de-donnees-de-ses-clients-apres-une-cyberattaque/</link>
+    <description>Les clients de Mother&amp;#8217;s Earth sont invités à redoubler de vigilance face aux faux messages de livraison. La...
+L’article Mother’s Earth confirme le vol de données de ses clients après une cyberattaque est apparu…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 09:57:23 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 08:01:13 +0000</pubDate>
   </item>
   <item>
-    <title>[Critique] F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
-    <description>F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 04:34:17 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</title>
-    <link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
-    <description>A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 14:49:37 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft confirms Windows Hello issues after December updates</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/</link>
-    <description>Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 03:23:15 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
-    <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
-    <description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
-
-The hidden block ships in the product itself, and one of…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 13:43:21 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ENGIE : un commercial soupçonné d’avoir utilisé ChatGPT pour siphonner massivement les données clients</title>
-    <link>https://www.cyberattaque.org/engie-vol-massif-donnees-clients-chatgpt-swapp/</link>
-    <description>Le fournisseur français d’électricité et de gaz ENGIE, qui figure parmi les principaux acteurs mondiaux du secteur de...
-L’article ENGIE : un commercial soupçonné d’avoir utilisé ChatGPT pour siphonner massivement les…</description>
+    <title>[Critique] Les hackers du CHU de Bordeaux s’attaquent à Cegedim et menacent les données médicales</title>
+    <link>https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/</link>
+    <description>Moins de trois semaines après la cyberattaque contre le CHU de Bordeaux, Cegedim, l&amp;#8217;un des principaux acteurs français...
+L’article Les hackers du CHU de Bordeaux s’attaquent à Cegedim et menacent les données…</description>
     <source>Cyberattaque.org</source>
-    <pubDate>Fri, 11 Dec 2026 07:41:38 +0000</pubDate>
+    <pubDate>Sat, 12 Dec 2026 07:05:12 +0000</pubDate>
   </item>
   <item>
-    <title>[Faible] Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
-    <link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
-    <description>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 12:49:57 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
-    <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
-    <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
-
-"As part of our commitment to continuously improving…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 12:36:30 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers reportedly breach US Cyber Command, target Pentagon</title>
-    <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
-    <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 11 Dec 2026 02:04:46 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
-    <link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
-    <description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.
-
-The kit, which the company calls…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 11 Dec 2026 12:05:13 +0530</pubDate>
+    <title>[Faible] Le principal distributeur d’eau potable de Charente-Maritime piraté</title>
+    <link>https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/</link>
+    <description>Le principal distributeur d&amp;#8217;eau potable de Charente-Maritime est confronté à une cyberattaque majeure. La RESE, régie publique du...
+L’article Le principal distributeur d’eau potable de Charente-Maritime piraté…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 12 Dec 2026 06:41:10 +0000</pubDate>
   </item>
 </channel>
 </rss>
