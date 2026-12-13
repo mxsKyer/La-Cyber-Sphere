@@ -6,6 +6,31 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions</title>
+    <link>https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/</link>
+    <description>Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.
+Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…</description>
+    <source>ZATAZ</source>
+    <pubDate>Sun, 13 Dec 2026 07:32:24 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Pôle Éco-conception : un hacker menace de diffuser les données de 5 600 utilisateurs</title>
+    <link>https://www.cyberattaque.org/pole-eco-conception-un-hacker-menace-de-diffuser-les-donnees-de-5-600-utilisateurs/</link>
+    <description>Le Pôle Éco-conception, centre national de référence dans l&amp;#8217;accompagnement des entreprises vers des pratiques plus respectueuses de l&amp;#8217;environnement,...
+L’article Pôle Éco-conception : un hacker menace de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 13 Dec 2026 07:03:41 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+    <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
+    <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&amp;nbsp; Tibetan organizations with an aim to deliver the Sliver implant.
+
+The targeted spear-phishing…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sun, 13 Dec 2026 11:44:43 +0530</pubDate>
+  </item>
+  <item>
     <title>[Élevé] EVE Online data breach exposes players' real-world identities</title>
     <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
     <description>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</description>
@@ -68,61 +93,6 @@ HCP Terraform is the company's hosted…</description>
 On one…</description>
     <source>The Hacker News</source>
     <pubDate>Sat, 12 Dec 2026 15:40:06 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Agence de communication piratée, journalistes ciblés</title>
-    <link>https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/</link>
-    <description>Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes.
-Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Sat, 12 Dec 2026 09:50:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
-    <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
-    <description>Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 12 Dec 2026 15:14:28 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en France</title>
-    <link>https://www.cyberattaque.org/une-fuite-de-donnees-chez-une-filiale-de-dhl-touche-plusieurs-enseignes-presentes-en-france/</link>
-    <description>En pleine période d&amp;#8217;achats de Noël, plusieurs enseignes de commerce en ligne alertent leurs clients après une fuite...
-L’article Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 08:17:09 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le ministère du Travail et de la Santé active une cellule de crise après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/le-ministere-du-travail-et-de-la-sante-active-une-cellule-de-crise-apres-une-cyberattaque/</link>
-    <description>Une cyberattaque a été détectée dimanche 6 décembre 2026 sur une plateforme informatique hébergeant plusieurs applications des ministères...
-L’article Le ministère du Travail et de la Santé active une cellule de crise…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 08:06:44 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mother’s Earth confirme le vol de données de ses clients après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/mothers-earth-confirme-le-vol-de-donnees-de-ses-clients-apres-une-cyberattaque/</link>
-    <description>Les clients de Mother&amp;#8217;s Earth sont invités à redoubler de vigilance face aux faux messages de livraison. La...
-L’article Mother’s Earth confirme le vol de données de ses clients après une cyberattaque est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 08:01:13 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Les hackers du CHU de Bordeaux s’attaquent à Cegedim et menacent les données médicales</title>
-    <link>https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/</link>
-    <description>Moins de trois semaines après la cyberattaque contre le CHU de Bordeaux, Cegedim, l&amp;#8217;un des principaux acteurs français...
-L’article Les hackers du CHU de Bordeaux s’attaquent à Cegedim et menacent les données…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 07:05:12 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le principal distributeur d’eau potable de Charente-Maritime piraté</title>
-    <link>https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/</link>
-    <description>Le principal distributeur d&amp;#8217;eau potable de Charente-Maritime est confronté à une cyberattaque majeure. La RESE, régie publique du...
-L’article Le principal distributeur d’eau potable de Charente-Maritime piraté…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 06:41:10 +0000</pubDate>
   </item>
 </channel>
 </rss>
