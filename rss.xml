@@ -6,6 +6,45 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-gites-de-france-des-vacanciers-cibles-par-de-faux-messages-sur-whatsapp/</link>
+    <description>Un faux message WhatsApp vous demande de confirmer votre séjour Gîtes de France et de régler le solde...
+L’article Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 13 Dec 2026 18:06:29 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/</link>
+    <description>Les pirates n&amp;#8217;ont pas attendu pour exploiter les données dérobées. Dans l&amp;#8217;Yonne, l&amp;#8217;Office de tourisme de l&amp;#8217;Auxerrois a...
+L’article L’office de tourisme d’Auxerre alerte 30 000 personnes après…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 13 Dec 2026 16:58:08 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite</title>
+    <link>https://www.cyberattaque.org/youvape-victime-dune-cyberattaque-les-coordonnees-de-ses-clients-en-fuite/</link>
+    <description>YouVape, enseigne française spécialisée dans la vente de cigarettes électroniques et de produits de vapotage, informe ses clients...
+L’article YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 13 Dec 2026 16:27:31 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Super U : les achats des clients exposés après une cyberattaque mondiale</title>
+    <link>https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/</link>
+    <description>Coopérative U, l&amp;#8217;un des principaux acteurs de la grande distribution française, informe ses clients d&amp;#8217;une possible fuite de...
+L’article Super U : les achats des clients exposés après une cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 13 Dec 2026 16:22:24 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2</title>
+    <link>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</link>
+    <description>Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 13 Dec 2026 10:26:13 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions</title>
     <link>https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/</link>
     <description>Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.
@@ -29,70 +68,6 @@ L’article Pôle Éco-conception : un hacker menace de…</description>
 The targeted spear-phishing…</description>
     <source>The Hacker News</source>
     <pubDate>Sun, 13 Dec 2026 11:44:43 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] EVE Online data breach exposes players' real-world identities</title>
-    <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
-    <description>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 12 Dec 2026 12:50:56 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Les données des adhérents du Cercle du Marais en fuite</title>
-    <link>https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/</link>
-    <description>Les conséquences de la cyberattaque visant MonClub continuent de se préciser. Après le Paris Université Club et La...
-L’article Les données des adhérents du Cercle du Marais en fuite est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 16:24:28 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] AI-powered cyberattacks can be disrupted by Tetris, Breakout</title>
-    <link>https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/</link>
-    <description>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 12 Dec 2026 10:16:54 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mobile Apps Are on the Front Line of Financial Cybercrime</title>
-    <link>https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</link>
-    <description>AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 12 Dec 2026 09:10:19 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque à Bercy : des hackers infiltrent la direction générale du Trésor en exploitant une faille Microsoft</title>
-    <link>https://www.cyberattaque.org/cyberattaque-a-bercy-des-pirates-infiltrent-la-direction-generale-du-tresor-en-exploitant-une-faille-microsoft/</link>
-    <description>Au cœur de la politique économique et financière de la France, la direction générale du Trésor est victime...
-L’article Cyberattaque à Bercy : des hackers infiltrent la direction générale du Trésor en exploitant une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 12 Dec 2026 13:34:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
-    <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
-    <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
-
-It affects Taproot accounts that sent bitcoin using a…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 12 Dec 2026 17:18:35 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
-    <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
-    <description>A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
-
-HCP Terraform is the company's hosted…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 12 Dec 2026 16:23:27 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-    <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-    <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
-
-On one…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 12 Dec 2026 15:40:06 +0530</pubDate>
   </item>
 </channel>
 </rss>
