@@ -6,68 +6,252 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/ordre-de-malte-les-dossiers-de-recrutement-en-fuite-apres-une-cyberattaque/</link>
+    <description>L&amp;#8217;Ordre de Malte France alerte les personnes ayant postulé auprès de l&amp;#8217;association ou de ses établissements après une...
+L’article Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 17:05:15 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Akira ransomware disrupted in global takedown of 300 servers, domains</title>
+    <link>https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</link>
+    <description>An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 11:36:17 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque des ministères sociaux : les données des Français les plus précaires compromises sur DomiFa</title>
+    <link>https://www.cyberattaque.org/cyberattaque-des-ministeres-sociaux-les-donnees-des-francais-les-plus-precaires-compromises-sur-domifa/</link>
+    <description>Situation professionnelle, instabilité du logement, difficultés sociales, documents justificatifs : des informations particulièrement sensibles concernant des personnes sans...
+L’article Cyberattaque des ministères…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 15:18:57 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Backup is now a security control: Building the 2027 MSP stack</title>
+    <link>https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/</link>
+    <description>Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention,…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 10:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Moscow film school suspends instructor after hackers expose sexual harassment allegations</title>
+    <link>https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment</link>
+    <description>The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year…</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 14:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] EU sanctions Iranian cyber unit over fridge sabotage attacks in France</title>
+    <link>https://therecord.media/iran-cyberattacks-france-eu</link>
+    <description>The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 14:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Social Security Administration cuts links to state systems</title>
+    <link>https://therecord.media/social-security-cuts-links-to-state-systems-unemployment</link>
+    <description>The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 14:24:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur</title>
+    <link>https://www.cyberattaque.org/alltricks-les-achats-des-sportifs-exposes-apres-une-cyberattaque-chez-son-fournisseur/</link>
+    <description>Vélos, équipements de cyclisme, chaussures de running : les informations relatives aux achats des clients d&amp;#8217;Alltricks sont désormais...
+L’article Alltricks : les achats des sportifs exposés après une cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 14:07:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails</title>
+    <link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
+    <description>Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 09:04:56 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Main Square d’Arras, gare aux arnaques</title>
+    <link>https://www.zataz.com/main-square-darras-gare-aux-arnaques/</link>
+    <description>Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets.
+Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 14:01:04 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Réseaux sociaux avant 15 ans : le projet français relancé</title>
+    <link>https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/</link>
+    <description>Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans.
+Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 13:18:49 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</title>
+    <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
+    <description>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 18:46:33 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
+    <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+    <description>Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 18:46:08 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Poland’s national airline confirms data theft as cyberattacks hit European aviation</title>
+    <link>https://therecord.media/poland-airline-cyberattack-europe</link>
+    <description>LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 13:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft: Windows Server 2016 reaches end of support next month</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</link>
+    <description>Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 07:53:26 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Etherscan confirme une cyberattaque contre ses serveurs après l’exploitation de failles Microsoft</title>
+    <link>https://www.cyberattaque.org/etherscan-confirme-une-cyberattaque-contre-ses-serveurs-apres-lexploitation-de-failles-microsoft/</link>
+    <description>La vague de cyberattaques exploitant les récentes failles de sécurité de Microsoft s&amp;#8217;étend désormais au secteur des cryptomonnaies....
+L’article Etherscan confirme une cyberattaque contre ses serveurs après…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 12:07:39 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft says December security updates may fail on some PCs</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
+    <description>Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 06:46:23 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] iLovePDF piraté : les données personnelles de ses utilisateurs dérobées</title>
+    <link>https://www.cyberattaque.org/ilovepdf-pirate-les-donnees-personnelles-de-ses-utilisateurs-derobees/</link>
+    <description>iLovePDF, le célèbre service en ligne permettant de fusionner, de compresser ou de convertir des fichiers PDF, alerte...
+L’article iLovePDF piraté : les données personnelles de ses utilisateurs dérobées est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 11:42:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
+    <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
+    <description>CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 17:10:03 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Des jeux vidéo pour ralentir les cyberattaques par agent IA</title>
+    <link>https://www.zataz.com/agent-ia-jeu-video/</link>
+    <description>Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin.
+Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 11:14:17 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows</title>
+    <link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
+    <description>Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
+
+The malware gave a potential…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 16:29:08 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Deloitte discloses data breach affecting employee payroll info</title>
+    <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
+    <description>Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 05:40:07 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
+    <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
+    <description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 15:33:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</title>
+    <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
+    <description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.
+
+"Effective 1 January 2027, the app…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 14:58:23 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Piratage de l’OM et du RN : le pirate était déjà en prison !</title>
+    <link>https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/</link>
+    <description>Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées.
+Cet article Piratage de l&amp;rsquo;OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 09:27:11 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] France / Algérie : un pirate revendique des vols de données</title>
+    <link>https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/</link>
+    <description>Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud.
+Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 08:47:54 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft releases emergency fix for Windows Bluetooth issues</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/</link>
+    <description>Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 03:44:29 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
+    <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+    <description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 13:27:25 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
+    <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
+    <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 13:18:35 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft alerte sur le risque d’une cyberattaque contre des infrastructures vitales d’ici 60 jours</title>
+    <link>https://www.cyberattaque.org/microsoft-alerte-sur-le-risque-dune-cyberattaque-contre-des-infrastructures-vitales-dici-60-jours/</link>
+    <description>Le président de Microsoft estime qu’une cyberattaque facilitée par l’intelligence artificielle pourrait perturber l’approvisionnement en eau, en nourriture...
+L’article Microsoft alerte sur le risque d’une cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 05:51:10 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Atlantique Caisses Systèmes : les données de 8 000 clients et prospects en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/atlantique-caisses-systemes-les-donnees-de-8-000-clients-et-prospects-en-fuite-apres-une-cyberattaque/</link>
+    <description>Atlantique Caisses Systèmes (ACS), spécialiste français des solutions d&amp;#8217;encaissement pour les commerçants, est visé par une revendication de...
+L’article Atlantique Caisses Systèmes : les données de 8 000 clients…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 03:48:41 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit</title>
+    <link>https://therecord.media/uk-blames-fsb-for-energy-cyberattack</link>
+    <description>Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>[Faible] Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp</title>
     <link>https://www.cyberattaque.org/cyberattaque-chez-gites-de-france-des-vacanciers-cibles-par-de-faux-messages-sur-whatsapp/</link>
     <description>Un faux message WhatsApp vous demande de confirmer votre séjour Gîtes de France et de régler le solde...
 L’article Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp est apparu…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sun, 13 Dec 2026 18:06:29 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/</link>
-    <description>Les pirates n&amp;#8217;ont pas attendu pour exploiter les données dérobées. Dans l&amp;#8217;Yonne, l&amp;#8217;Office de tourisme de l&amp;#8217;Auxerrois a...
-L’article L’office de tourisme d’Auxerre alerte 30 000 personnes après…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 13 Dec 2026 16:58:08 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite</title>
-    <link>https://www.cyberattaque.org/youvape-victime-dune-cyberattaque-les-coordonnees-de-ses-clients-en-fuite/</link>
-    <description>YouVape, enseigne française spécialisée dans la vente de cigarettes électroniques et de produits de vapotage, informe ses clients...
-L’article YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 13 Dec 2026 16:27:31 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Super U : les achats des clients exposés après une cyberattaque mondiale</title>
-    <link>https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/</link>
-    <description>Coopérative U, l&amp;#8217;un des principaux acteurs de la grande distribution française, informe ses clients d&amp;#8217;une possible fuite de...
-L’article Super U : les achats des clients exposés après une cyberattaque…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 13 Dec 2026 16:22:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2</title>
-    <link>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</link>
-    <description>Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 13 Dec 2026 10:26:13 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions</title>
-    <link>https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/</link>
-    <description>Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS.
-Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…</description>
-    <source>ZATAZ</source>
-    <pubDate>Sun, 13 Dec 2026 07:32:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Pôle Éco-conception : un hacker menace de diffuser les données de 5 600 utilisateurs</title>
-    <link>https://www.cyberattaque.org/pole-eco-conception-un-hacker-menace-de-diffuser-les-donnees-de-5-600-utilisateurs/</link>
-    <description>Le Pôle Éco-conception, centre national de référence dans l&amp;#8217;accompagnement des entreprises vers des pratiques plus respectueuses de l&amp;#8217;environnement,...
-L’article Pôle Éco-conception : un hacker menace de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 13 Dec 2026 07:03:41 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
-    <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
-    <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&amp;nbsp; Tibetan organizations with an aim to deliver the Sliver implant.
-
-The targeted spear-phishing…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sun, 13 Dec 2026 11:44:43 +0530</pubDate>
   </item>
 </channel>
 </rss>
