@@ -6,6 +6,225 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
+    <link>https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html</link>
+    <description>By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 15 Dec 2026 18:10:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
+    <link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
+    <description>An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.
+
+The vulnerability in question is CVE-2026-141110 (CVSS…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 15 Dec 2026 18:05:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/</link>
+    <description>Après la BRED Banque Populaire, Socram Banque et la Banque Delubac, c&amp;#8217;est au tour de FLOA, spécialiste du...
+L’article FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 15 Dec 2026 12:33:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Woolworths reports $180 million sales loss after cyberattacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
+    <description>Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 15 Dec 2026 06:14:19 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
+    <link>https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</link>
+    <description>TL;DR:
+
+
+  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
+ …</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 15 Dec 2026 16:30:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] NIS2 et fuites de données : ce que change le texte</title>
+    <link>https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/</link>
+    <description>Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données.
+Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur…</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 15 Dec 2026 10:41:15 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars</title>
+    <link>https://www.cyberattaque.org/gucci-et-prada-vises-par-une-cyberattaque-les-pirates-reclament-pres-dun-million-de-dollars/</link>
+    <description>Deux des plus grandes maisons de luxe italiennes sont visées par des revendications de cyberattaques ce mardi 15...
+L’article Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 15 Dec 2026 10:37:56 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Une vidéo pornographique publiée sur l’ENT d’un collège</title>
+    <link>https://www.zataz.com/ecole-outil-video/</link>
+    <description>Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants !
+Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 15 Dec 2026 10:16:54 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft warns of freezes, performance issues on PCs without TPM</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
+    <description>Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 15 Dec 2026 04:54:27 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</title>
+    <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
+    <description>Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
+
+The worm, according to ESET, exploits…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 15 Dec 2026 14:57:30 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers automate NemesIIS exploitation with self-spreading malware</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link>
+    <description>New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 15 Dec 2026 03:55:30 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Microsoft pushes emergency hotpatch for Windows startup issues</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/</link>
+    <description>Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 15 Dec 2026 03:47:51 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes</title>
+    <link>https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html</link>
+    <description>Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.
+
+The add-ons, available on the official…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 15 Dec 2026 14:16:42 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Barnes &amp; Noble discloses data breach exposing customer info</title>
+    <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+    <description>US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 15 Dec 2026 02:29:12 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft 365 : des millions d’emails frauduleux authentifiés par Microsoft</title>
+    <link>https://www.cyberattaque.org/microsoft-365-des-millions-demails-frauduleux-authentifies-par-microsoft/</link>
+    <description>Pendant près de deux mois, des cybercriminels ont exploité une faille de Microsoft 365 pour envoyer des emails...
+L’article Microsoft 365 : des millions d’emails frauduleux authentifiés par Microsoft est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 15 Dec 2026 05:40:13 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
+    <description>Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 16:56:54 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Official Windows Mailbird installer compromised to push malware</title>
+    <link>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</link>
+    <description>An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 15:59:49 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] HAIX : le fournisseur de chaussures des forces de l’ordre victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/haix-le-fournisseur-de-chaussures-des-forces-de-lordre-victime-dune-cyberattaque/</link>
+    <description>HAIX, fabricant allemand de chaussures professionnelles notamment destinées aux pompiers, aux policiers et aux militaires, confirme une intrusion...
+L’article HAIX : le fournisseur de chaussures des forces de l’ordre…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:54:07 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque</title>
+    <link>https://www.cyberattaque.org/cos-mediterranee-meme-les-anciens-beneficiaires-rattrapes-par-une-cyberattaque/</link>
+    <description>Le COS Méditerranée, organisme d&amp;#8217;action sociale accompagnant des centaines d&amp;#8217;entreprises et de collectivités du sud de la France,...
+L’article COS Méditerranée : même les anciens bénéficiaires rattrapés par…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:46:04 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc</title>
+    <link>https://www.cyberattaque.org/chamonix-deux-cyberattaques-menacent-les-donnees-des-skieurs-du-mont-blanc/</link>
+    <description>À quelques jours des vacances de Noël, Mont-Blanc Natural Resort alerte ses clients après deux incidents de cybersécurité...
+L’article Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:37:20 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Sushi Shop : un an de données de livraison dérobées lors d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/sushi-shop-un-an-de-donnees-de-livraison-derobees-lors-dune-cyberattaque/</link>
+    <description>Après les livreurs de Stuart, ce sont désormais les clients de Sushi Shop qui découvrent que leurs données...
+L’article Sushi Shop : un an de données de livraison dérobées lors d’une cyberattaque est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:31:41 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur logiciel de notes de frais</title>
+    <link>https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/</link>
+    <description>La SNCF alerte ses salariés après une cyberattaque visant Medius, son prestataire informatique chargé de la gestion des...
+L’article SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:18:40 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne</title>
+    <link>https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/</link>
+    <description>Il n&amp;#8217;était même pas nécessaire d&amp;#8217;avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections...
+L’article Le fabricant de protections auditives Alpine victime d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 20:10:16 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure</title>
+    <link>https://therecord.media/ransomware-kazu-morocco-arrest</link>
+    <description>An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical Python fastcore flaw unpatched 5 months after disclosure</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</link>
+    <description>A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 14 Dec 2026 14:32:22 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Rançongiciel Akira, une opération vise ses hébergeurs</title>
+    <link>https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/</link>
+    <description>L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis.
+Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 14 Dec 2026 17:44:50 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients</title>
+    <link>https://www.cyberattaque.org/trezor-les-commandes-de-2021-refont-surface-dans-une-fuite-qui-touche-114-133-clients/</link>
+    <description>Le nom de l’acheteur, son adresse de livraison et le modèle de portefeuille crypto qu’il a commandé. Ces...
+L’article Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 14 Dec 2026 17:40:34 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] International law enforcement maneuver takes down Akira ransomware gang</title>
+    <link>https://therecord.media/akira-ransomware-takedown</link>
+    <description>A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 14 Dec 2026 17:09:00 GMT</pubDate>
+  </item>
+  <item>
     <title>[Faible] Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque</title>
     <link>https://www.cyberattaque.org/ordre-de-malte-les-dossiers-de-recrutement-en-fuite-apres-une-cyberattaque/</link>
     <description>L&amp;#8217;Ordre de Malte France alerte les personnes ayant postulé auprès de l&amp;#8217;association ou de ses établissements après une...
@@ -14,11 +233,34 @@ L’article Ordre de Malte : les dossiers de recrutement en fuite après une cyb
     <pubDate>Mon, 14 Dec 2026 17:05:15 +0000</pubDate>
   </item>
   <item>
+    <title>[Faible] Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</title>
+    <link>https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html</link>
+    <description>Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 22:31:55 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</title>
+    <link>https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html</link>
+    <description>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 22:22:05 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] Akira ransomware disrupted in global takedown of 300 servers, domains</title>
     <link>https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</link>
     <description>An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…</description>
     <source>BleepingComputer</source>
     <pubDate>Mon, 14 Dec 2026 11:36:17 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+    <link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
+    <description>A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.
+
+Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 14 Dec 2026 21:07:39 +0530</pubDate>
   </item>
   <item>
     <title>[Élevé] Cyberattaque des ministères sociaux : les données des Français les plus précaires compromises sur DomiFa</title>
@@ -78,180 +320,6 @@ L’article Alltricks : les achats des sportifs exposés après une cyberattaque
 Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM.</description>
     <source>ZATAZ</source>
     <pubDate>Mon, 14 Dec 2026 14:01:04 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Réseaux sociaux avant 15 ans : le projet français relancé</title>
-    <link>https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/</link>
-    <description>Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans.
-Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 14 Dec 2026 13:18:49 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</title>
-    <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
-    <description>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 18:46:33 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
-    <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
-    <description>Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 18:46:08 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Poland’s national airline confirms data theft as cyberattacks hit European aviation</title>
-    <link>https://therecord.media/poland-airline-cyberattack-europe</link>
-    <description>LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 14 Dec 2026 13:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft: Windows Server 2016 reaches end of support next month</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</link>
-    <description>Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 14 Dec 2026 07:53:26 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Etherscan confirme une cyberattaque contre ses serveurs après l’exploitation de failles Microsoft</title>
-    <link>https://www.cyberattaque.org/etherscan-confirme-une-cyberattaque-contre-ses-serveurs-apres-lexploitation-de-failles-microsoft/</link>
-    <description>La vague de cyberattaques exploitant les récentes failles de sécurité de Microsoft s&amp;#8217;étend désormais au secteur des cryptomonnaies....
-L’article Etherscan confirme une cyberattaque contre ses serveurs après…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 14 Dec 2026 12:07:39 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft says December security updates may fail on some PCs</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
-    <description>Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 14 Dec 2026 06:46:23 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] iLovePDF piraté : les données personnelles de ses utilisateurs dérobées</title>
-    <link>https://www.cyberattaque.org/ilovepdf-pirate-les-donnees-personnelles-de-ses-utilisateurs-derobees/</link>
-    <description>iLovePDF, le célèbre service en ligne permettant de fusionner, de compresser ou de convertir des fichiers PDF, alerte...
-L’article iLovePDF piraté : les données personnelles de ses utilisateurs dérobées est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 14 Dec 2026 11:42:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
-    <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
-    <description>CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 17:10:03 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Des jeux vidéo pour ralentir les cyberattaques par agent IA</title>
-    <link>https://www.zataz.com/agent-ia-jeu-video/</link>
-    <description>Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin.
-Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 14 Dec 2026 11:14:17 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows</title>
-    <link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
-    <description>Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
-
-The malware gave a potential…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 16:29:08 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Deloitte discloses data breach affecting employee payroll info</title>
-    <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
-    <description>Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 14 Dec 2026 05:40:07 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
-    <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
-    <description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 15:33:00 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</title>
-    <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
-    <description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.
-
-"Effective 1 January 2027, the app…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 14:58:23 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Piratage de l’OM et du RN : le pirate était déjà en prison !</title>
-    <link>https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/</link>
-    <description>Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées.
-Cet article Piratage de l&amp;rsquo;OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 14 Dec 2026 09:27:11 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] France / Algérie : un pirate revendique des vols de données</title>
-    <link>https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/</link>
-    <description>Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud.
-Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 14 Dec 2026 08:47:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft releases emergency fix for Windows Bluetooth issues</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/</link>
-    <description>Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 14 Dec 2026 03:44:29 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
-    <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-    <description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 13:27:25 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
-    <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
-    <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 14 Dec 2026 13:18:35 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft alerte sur le risque d’une cyberattaque contre des infrastructures vitales d’ici 60 jours</title>
-    <link>https://www.cyberattaque.org/microsoft-alerte-sur-le-risque-dune-cyberattaque-contre-des-infrastructures-vitales-dici-60-jours/</link>
-    <description>Le président de Microsoft estime qu’une cyberattaque facilitée par l’intelligence artificielle pourrait perturber l’approvisionnement en eau, en nourriture...
-L’article Microsoft alerte sur le risque d’une cyberattaque…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 14 Dec 2026 05:51:10 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Atlantique Caisses Systèmes : les données de 8 000 clients et prospects en fuite après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/atlantique-caisses-systemes-les-donnees-de-8-000-clients-et-prospects-en-fuite-apres-une-cyberattaque/</link>
-    <description>Atlantique Caisses Systèmes (ACS), spécialiste français des solutions d&amp;#8217;encaissement pour les commerçants, est visé par une revendication de...
-L’article Atlantique Caisses Systèmes : les données de 8 000 clients…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 14 Dec 2026 03:48:41 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit</title>
-    <link>https://therecord.media/uk-blames-fsb-for-energy-cyberattack</link>
-    <description>Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-gites-de-france-des-vacanciers-cibles-par-de-faux-messages-sur-whatsapp/</link>
-    <description>Un faux message WhatsApp vous demande de confirmer votre séjour Gîtes de France et de régler le solde...
-L’article Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 13 Dec 2026 18:06:29 +0000</pubDate>
   </item>
 </channel>
 </rss>
