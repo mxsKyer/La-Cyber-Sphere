@@ -6,6 +6,51 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Booking.com warns of third-party breach exposing ID verification data</title>
+    <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
+    <description>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 15:19:23 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Les commandes des clients de Bonsoirs exposées dans une fuite de données</title>
+    <link>https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/</link>
+    <description>La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans...
+L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 20:08:06 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
+    <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
+    <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
+
+One privately reported exploit, reproduced by the Node.js…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 01:18:21 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
+    <link>https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat</link>
+    <description>The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than…</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 19:33:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Redis suffers security breach exposing customer database backups</title>
+    <link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
+    <description>Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 14:24:00 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
+    <link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
+    <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 00:25:47 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Canada’s Alberta province says citizen data stolen during cyberattack</title>
     <link>https://therecord.media/canada-alberta-cyberattack-data</link>
     <description>More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.</description>
@@ -339,6 +384,13 @@ The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a pat
     <pubDate>Wed, 16 Dec 2026 20:34:34 -0500</pubDate>
   </item>
   <item>
+    <title>[Critique] CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146</link>
+    <description>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-17</pubDate>
+  </item>
+  <item>
     <title>[Critique] CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability</title>
     <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269</link>
     <description>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</description>
@@ -373,110 +425,6 @@ L’article Asnières-sur-Seine : la mairie coupe son site internet après une c
     <description>Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Wed, 16 Dec 2026 17:32:21 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] PHP lance une nouvelle alerte : des failles critiques seront dévoilées ce jeudi</title>
-    <link>https://www.cyberattaque.org/php-lance-une-nouvelle-alerte-des-failles-critiques-seront-devoilees-ce-jeudi/</link>
-    <description>Les hébergeurs web et les administrateurs systèmes sont prévenus : PHP s&amp;#8217;apprête à dévoiler de nouvelles vulnérabilités critiques....
-L’article PHP lance une nouvelle alerte : des failles critiques seront…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 21:52:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Hostelworld data breach exposes guest bookings, contact details</title>
-    <link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
-    <description>Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 16:37:40 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ardian : des dossiers d’investissement et des documents financiers confidentiels en fuite</title>
-    <link>https://www.cyberattaque.org/ardian-des-dossiers-dinvestissement-et-des-documents-financiers-confidentiels-en-fuite/</link>
-    <description>Le groupe de cybercriminels WhiteArmor a revendiqué, ce mercredi 16 décembre 2026, une cyberattaque contre Ardian, l’une des...
-L’article Ardian : des dossiers d’investissement et des documents financiers confidentiels…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 21:25:44 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de 39 000 fichiers en fuite</title>
-    <link>https://www.cyberattaque.org/thomas-brioche-le-fabricant-vendeen-vise-par-une-cyberattaque-pres-de-39-000-fichiers-en-fuite/</link>
-    <description>Thomas Brioche, fabricant historique de brioches vendéennes, est visé par une cyberattaque revendiquée ce mercredi 16 décembre 2026...
-L’article Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 21:03:10 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Warner plans AI focus as Senate Intel Committee chair</title>
-    <link>https://therecord.media/warner-senate-intelligence-ai</link>
-    <description>The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
-    <link>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</link>
-    <description>Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 20:52:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Simba Sleep a quitté la France, mais les données de ses anciens clients français sont en fuite</title>
-    <link>https://www.cyberattaque.org/simba-sleep-a-quitte-la-france-mais-les-donnees-de-ses-anciens-clients-francais-sont-en-fuite/</link>
-    <description>Le spécialiste britannique de la literie Simba Sleep alerte ses clients après une cyberattaque visant Yotpo, son prestataire...
-L’article Simba Sleep a quitté la France, mais les données de ses anciens clients français…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 20:49:26 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Resy dining reservation service taken offline after security incident</title>
-    <link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
-    <description>Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 15:46:03 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Australia grapples with dozens of cyberattacks as PM blames AI</title>
-    <link>https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai</link>
-    <description>A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 20:43:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers exploit critical FortiWeb flaw to create rogue admin accounts</title>
-    <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
-    <description>Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 15:42:34 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
-    <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
-    <description>A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 17 Dec 2026 00:56:51 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</link>
-    <description>Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 14:04:36 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] States sue AI giants to halt development of new models</title>
-    <link>https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models</link>
-    <description>The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 18:54:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
-    <link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
-    <description>A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.
-
-Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 17 Dec 2026 00:19:03 +0530</pubDate>
   </item>
 </channel>
 </rss>
