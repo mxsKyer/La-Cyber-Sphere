@@ -6,6 +6,203 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Canada’s Alberta province says citizen data stolen during cyberattack</title>
+    <link>https://therecord.media/canada-alberta-cyberattack-data</link>
+    <description>More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 17:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français</title>
+    <link>https://www.cyberattaque.org/alpha-tango-aviation-civile-un-pirate-revendique-la-fuite-de-17-million-de-donnees-liees-aux-drones-francais/</link>
+    <description>Des identités, des coordonnées, des dates de naissance, des numéros de série d’aéronefs et plus de 110 000...
+L’article AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 17:40:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ledger : les commandes de ses clients en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/</link>
+    <description>À seulement trois jours d&amp;#8217;intervalle, deux des plus grands fabricants de portefeuilles matériels pour cryptomonnaies confirment une fuite...
+L’article Ledger : les commandes de ses clients en fuite après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 17:33:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Germany sends Android device alerts to Keenadu malware victims</title>
+    <link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
+    <description>Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 12:32:37 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics</title>
+    <link>https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/</link>
+    <description>Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises.
+Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Thu, 17 Dec 2026 17:08:28 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Genève : les données des clients des SIG, fournisseur d’eau et d’électricité du canton, en fuite</title>
+    <link>https://www.cyberattaque.org/geneve-les-donnees-des-clients-des-sig-fournisseur-deau-et-delectricite-du-canton-en-fuite/</link>
+    <description>Les Services industriels de Genève (SIG), entreprise publique suisse chargée notamment de la distribution d’eau potable, de gaz...
+L’article Genève : les données des clients des SIG, fournisseur d’eau et d’électricité…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 16:39:02 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] PHP fixes two critical RCE flaws in Apache mod_php</title>
+    <link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
+    <description>The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 11:38:25 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback</title>
+    <link>https://www.zataz.com/nis2-victimes-cyberattaques/</link>
+    <description>NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ.
+Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…</description>
+    <source>ZATAZ</source>
+    <pubDate>Thu, 17 Dec 2026 16:28:19 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
+    <link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
+    <description>The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 10:29:51 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois</title>
+    <link>https://www.cyberattaque.org/ultra-premium-direct-deuxieme-fuite-de-donnees-clients-en-moins-de-quatre-mois/</link>
+    <description>Moins de quatre mois après une première fuite de données liée à l’un de ses prestataires, Ultra Premium...
+L’article Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 15:17:40 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] NemesIIS exploitation: From reconnaissance to ransomware</title>
+    <link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
+    <description>NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 10:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ce que l’IA change dans le métier d’expert en cybersécurité</title>
+    <link>https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/</link>
+    <description>L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.
+Cet article Ce que l&amp;rsquo;IA change dans le métier d&amp;rsquo;expert en cybersécurité est apparu en…</description>
+    <source>ZATAZ</source>
+    <pubDate>Thu, 17 Dec 2026 15:00:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
+    <link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
+    <description>The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 14:59:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
+    <link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
+    <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 20:25:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
+    <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
+    <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 20:19:19 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google agrees to $1 billion fine for requiring AI search for children</title>
+    <link>https://therecord.media/google-ai-overview-ftc</link>
+    <description>Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 14:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Suspected Chinese hackers use Telegram to target organization in Belarus</title>
+    <link>https://therecord.media/belarus-silver-fox-china-malware</link>
+    <description>Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 14:28:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
+    <description>Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 09:27:54 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
+    <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
+    <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
+
+Its author says it is mostly the work of an AI, and that no…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 19:54:20 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] PHP corrige 15 failles de sécurité, dont 5 critiques : toutes les versions maintenues sont concernées</title>
+    <link>https://www.cyberattaque.org/php-corrige-15-failles-de-securite-dont-5-critiques-toutes-les-versions-maintenues-sont-concernees/</link>
+    <description>Exécution de code à distance, injection de commandes, injection SQL et corruption de la mémoire : PHP vient...
+L’article PHP corrige 15 failles de sécurité, dont 5 critiques : toutes les versions maintenues sont…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 17 Dec 2026 14:23:17 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Italian luxury fashion houses investigating suspected ransomware attacks</title>
+    <link>https://therecord.media/italy-fashion-ransomware-cyberattacks</link>
+    <description>Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined…</description>
+    <source>The Record</source>
+    <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
+    <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
+    <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
+
+Researchers at the University of…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 19:21:19 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Vestiaire Collective : fuite de données d’anciens clients</title>
+    <link>https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/</link>
+    <description>Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs.
+Cet article Vestiaire Collective : fuite de données d&amp;rsquo;anciens clients est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Thu, 17 Dec 2026 13:34:28 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] TikTok fined $2 bilion in Europe over addictive design</title>
+    <link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
+    <description>The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 17 Dec 2026 08:24:48 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers</title>
+    <link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
+    <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
+
+"It serves malicious JavaScript from the genuine jsDelivr CDN,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 18:27:41 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
+    <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
+    <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 18:10:00 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Microsoft: Users may need to reinstall Windows to fix update failures</title>
     <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
     <description>Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]</description>
@@ -19,6 +216,15 @@
 L’article Adecco : les données bancaires de salariés français exposées après une cyberattaque est apparu en…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Thu, 17 Dec 2026 11:35:55 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations</title>
+    <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
+    <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 17 Dec 2026 17:00:39 +0530</pubDate>
   </item>
   <item>
     <title>[Moyen] Microsoft: Windows IIS2Bleed flaw now exploited in attacks</title>
@@ -131,6 +337,20 @@ The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a pat
     <description>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Wed, 16 Dec 2026 20:34:34 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269</link>
+    <description>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-17</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754</link>
+    <description>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-17</pubDate>
   </item>
   <item>
     <title>[Faible] Switzerland warns of surge in cyberattacks on its critical infrastructure</title>
@@ -257,134 +477,6 @@ L’article Simba Sleep a quitté la France, mais les données de ses anciens cl
 Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…</description>
     <source>The Hacker News</source>
     <pubDate>Thu, 17 Dec 2026 00:19:03 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] 24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
-    <link>https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/</link>
-    <description>A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 13:15:05 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] City of Omaha and surrounding county government offices closed after cyberattack</title>
-    <link>https://therecord.media/omaha-and-county-offices-closed-cyberattack</link>
-    <description>On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 17:24:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Atida Santédiscount : le géant français de la parapharmacie en ligne confirme une cyberattaque</title>
-    <link>https://www.cyberattaque.org/atida-santediscount-le-geant-francais-de-la-parapharmacie-en-ligne-confirme-une-cyberattaque/</link>
-    <description>La vague de fuites de données qui touche actuellement le commerce en ligne français atteint désormais l&amp;#8217;un des...
-L’article Atida Santédiscount : le géant français de la parapharmacie en ligne confirme une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 17:10:35 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
-    <link>https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</link>
-    <description>Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 16 Dec 2026 22:30:55 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Quad Lock : les achats de ses clients en fuite après une cyberattaque chez Yotpo</title>
-    <link>https://www.cyberattaque.org/quad-lock-les-achats-de-ses-clients-en-fuite-apres-une-cyberattaque-chez-yotpo/</link>
-    <description>La cyberattaque visant Yotpo continue de faire de nouvelles victimes à travers le monde. Cette fois, c&amp;#8217;est Quad...
-L’article Quad Lock : les achats de ses clients en fuite après une cyberattaque chez Yotpo est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 16:56:58 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
-    <link>https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</link>
-    <description>Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 16 Dec 2026 22:26:17 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives</title>
-    <link>https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/</link>
-    <description>A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 11:46:07 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque chez Linxo : les soldes et transactions bancaires des utilisateurs en fuite</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/</link>
-    <description>Ce n&amp;#8217;est plus seulement l&amp;#8217;identité des titulaires de comptes bancaires qui est compromise, mais une partie de leur...
-L’article Cyberattaque chez Linxo : les soldes et transactions bancaires des utilisateurs…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 16:45:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</link>
-    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 10:28:51 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
-    <link>https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html</link>
-    <description>Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.
-
-The backdoor, according to Bitdefender, has been detected in two…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 16 Dec 2026 20:46:11 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure</title>
-    <link>https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/</link>
-    <description>As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 10:00:10 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Czech PM blames years of security failures for Interior Ministry cyberattack</title>
-    <link>https://therecord.media/czech-republic-cyberattack-babis</link>
-    <description>Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 14:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : le spécialiste des cadeaux CadoMaestro alerte ses clients</title>
-    <link>https://www.cyberattaque.org/cyberattaque-le-specialiste-des-cadeaux-cadomaestro-alerte-ses-clients/</link>
-    <description>En pleine période d&amp;#8217;achats de Noël, le spécialiste français des cadeaux originaux CadoMaestro alerte ses clients sur une...
-L’article Cyberattaque : le spécialiste des cadeaux CadoMaestro alerte ses clients est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 13:36:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Scottish health board warned twice before hackers stole two decades of patient data</title>
-    <link>https://therecord.media/nhs-cyberattack-scotland-ransomware</link>
-    <description>Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records,…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Redis victime d’une cyberattaque : les chercheurs recommandent de suspendre les mises à jour automatiques</title>
-    <link>https://www.cyberattaque.org/redis-victime-dune-cyberattaque-les-chercheurs-recommandent-de-suspendre-les-mises-a-jour-automatiques/</link>
-    <description>Après HashiCorp, c&amp;#8217;est au tour de Redis, l&amp;#8217;un des systèmes de gestion de données les plus utilisés au...
-L’article Redis victime d’une cyberattaque : les chercheurs recommandent de suspendre les mises à jour…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 13:19:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Webinar: How browser-based attacks bypass traditional security defenses</title>
-    <link>https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/</link>
-    <description>Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials.…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 08:01:09 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
-    <link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link>
-    <description>An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.
-
-Two of those workflows reached for the part of…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 16 Dec 2026 18:24:08 +0530</pubDate>
   </item>
 </channel>
 </rss>
