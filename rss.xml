@@ -376,55 +376,5 @@ The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a pat
     <source>The Hacker News</source>
     <pubDate>Thu, 17 Dec 2026 10:46:22 +0530</pubDate>
   </item>
-  <item>
-    <title>[Élevé] US Justice Department confirms cyberattack amid AI hacking wave</title>
-    <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
-    <description>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 20:34:34 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146</link>
-    <description>Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-17</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269</link>
-    <description>Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-17</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754</link>
-    <description>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-17</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Switzerland warns of surge in cyberattacks on its critical infrastructure</title>
-    <link>https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</link>
-    <description>Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using…</description>
-    <source>The Record</source>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/asnieres-sur-seine-la-mairie-coupe-son-site-internet-apres-une-cyberattaque/</link>
-    <description>Le site internet officiel d’Asnières-sur-Seine, commune des Hauts-de-Seine comptant près de 94 000 habitants, a été mis hors...
-L’article Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 16 Dec 2026 22:38:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Luxury watchmaker OMEGA discloses data breach impacting customers</title>
-    <link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
-    <description>Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 16 Dec 2026 17:32:21 -0500</pubDate>
-  </item>
 </channel>
 </rss>
