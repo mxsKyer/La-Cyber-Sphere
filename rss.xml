@@ -6,6 +6,34 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Quest Diagnostics breach exposes health data of 2.45 million patients</title>
+    <link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
+    <description>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 18 Dec 2026 17:41:27 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FreshBooks takes accounting platform offline after security threat</title>
+    <link>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</link>
+    <description>Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 18 Dec 2026 16:11:31 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Polish energy giants hit by cyberattacks disrupting gas station sales</title>
+    <link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
+    <description>Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 18 Dec 2026 15:12:09 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Side-channel attack could leak 1Password vault data to any site</title>
+    <link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
+    <description>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 18 Dec 2026 14:54:51 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Italy passes social media bill for young teens, joining wave of countries banning access</title>
     <link>https://therecord.media/italy-social-media-ban-children</link>
     <description>Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.</description>
@@ -300,28 +328,74 @@ L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite ap
     <pubDate>Fri, 18 Dec 2026 05:01:38 +0000</pubDate>
   </item>
   <item>
-    <title>[Élevé] Booking.com warns of third-party breach exposing ID verification data</title>
-    <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
-    <description>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 15:19:23 -0500</pubDate>
+    <title>[Critique] CVE-2026-155112 — Mitel MiCollab OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112</link>
+    <description>Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
   </item>
   <item>
-    <title>[Élevé] Les commandes des clients de Bonsoirs exposées dans une fuite de données</title>
-    <link>https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/</link>
-    <description>La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans...
-L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 20:08:06 +0000</pubDate>
+    <title>[Critique] CVE-2026-155111 — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111</link>
+    <description>Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
   </item>
   <item>
-    <title>[Critique] Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
-    <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
-    <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
-
-One privately reported exploit, reproduced by the Node.js…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 18 Dec 2026 01:18:21 +0530</pubDate>
+    <title>[Critique] CVE-2026-155117 — Mitel MiCollab Untrusted Search Path Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117</link>
+    <description>Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-146857 — Mitel MiCollab SQL Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857</link>
+    <description>Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859</link>
+    <description>Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868</link>
+    <description>Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879</link>
+    <description>Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888</link>
+    <description>Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079</link>
+    <description>Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070</link>
+    <description>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-18</pubDate>
   </item>
 </channel>
 </rss>
