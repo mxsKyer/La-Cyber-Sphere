@@ -6,6 +6,82 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Italy passes social media bill for young teens, joining wave of countries banning access</title>
+    <link>https://therecord.media/italy-social-media-ban-children</link>
+    <description>Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 18 Dec 2026 18:32:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Belgique : le fisc victime d’une nouvelle cyberattaque, des données personnelles et bancaires dérobées</title>
+    <link>https://www.cyberattaque.org/belgique-le-fisc-victime-dune-nouvelle-cyberattaque-des-donnees-personnelles-et-bancaires-derobees/</link>
+    <description>Moins de deux mois après une première cyberattaque, l&amp;#8217;administration fiscale belge est de nouveau victime d&amp;#8217;un piratage informatique....
+L’article Belgique : le fisc victime d&amp;rsquo;une nouvelle…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 18 Dec 2026 18:08:50 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Bitstack : les IBAN et soldes de comptes de ses clients menacés après un incident chez Xpollens</title>
+    <link>https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/</link>
+    <description>Les utilisateurs de Bitstack, l&amp;#8217;application française spécialisée dans l&amp;#8217;épargne et l&amp;#8217;investissement en bitcoin, sont concernés par un incident...
+L’article Bitstack : les IBAN et soldes de comptes de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 18 Dec 2026 17:59:23 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+    <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
+    <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+
+"SUOMIRAT is…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 23:15:31 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+    <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 23:14:35 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Booking.com : alerte sur les données d’identité</title>
+    <link>https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/</link>
+    <description>Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?
+Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 18 Dec 2026 15:25:28 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] British tax agency was hacked and never told 8.5 million people their data was stolen</title>
+    <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
+    <description>The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in…</description>
+    <source>The Record</source>
+    <pubDate>Fri, 18 Dec 2026 15:22:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
+    <link>https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions</link>
+    <description>Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.</description>
+    <source>The Record</source>
+    <pubDate>Fri, 18 Dec 2026 15:21:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Alerte ZATAZ : attention à la fausse mise à jour Ledger</title>
+    <link>https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/</link>
+    <description>ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.
+Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 18 Dec 2026 15:10:38 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Chatbots Are Your Frontline and Your Biggest Risk</title>
+    <link>https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/</link>
+    <description>AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 18 Dec 2026 10:00:10 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque</title>
     <link>https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/</link>
     <description>La cyberattaque mondiale qui frappe actuellement de nombreuses enseignes prend une dimension particulièrement préoccupante pour les clients de...
@@ -19,6 +95,14 @@ L’article Passage du Désir : les achats intimes de ses clients exposés…</d
     <description>In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously…</description>
     <source>The Record</source>
     <pubDate>Fri, 18 Dec 2026 14:20:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Paiement en ligne : cloisonner pour mieux se protéger</title>
+    <link>https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/</link>
+    <description>Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude.
+Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Fri, 18 Dec 2026 13:31:00 +0000</pubDate>
   </item>
   <item>
     <title>[Critique] Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
@@ -238,132 +322,6 @@ L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…
 One privately reported exploit, reproduced by the Node.js…</description>
     <source>The Hacker News</source>
     <pubDate>Fri, 18 Dec 2026 01:18:21 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
-    <link>https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat</link>
-    <description>The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than…</description>
-    <source>The Record</source>
-    <pubDate>Thu, 17 Dec 2026 19:33:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Redis suffers security breach exposing customer database backups</title>
-    <link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
-    <description>Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 14:24:00 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
-    <link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
-    <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 18 Dec 2026 00:25:47 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Canada’s Alberta province says citizen data stolen during cyberattack</title>
-    <link>https://therecord.media/canada-alberta-cyberattack-data</link>
-    <description>More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 17 Dec 2026 17:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français</title>
-    <link>https://www.cyberattaque.org/alpha-tango-aviation-civile-un-pirate-revendique-la-fuite-de-17-million-de-donnees-liees-aux-drones-francais/</link>
-    <description>Des identités, des coordonnées, des dates de naissance, des numéros de série d’aéronefs et plus de 110 000...
-L’article AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 17:40:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ledger : les commandes de ses clients en fuite après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/</link>
-    <description>À seulement trois jours d&amp;#8217;intervalle, deux des plus grands fabricants de portefeuilles matériels pour cryptomonnaies confirment une fuite...
-L’article Ledger : les commandes de ses clients en fuite après une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 17:33:03 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Germany sends Android device alerts to Keenadu malware victims</title>
-    <link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
-    <description>Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 12:32:37 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics</title>
-    <link>https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/</link>
-    <description>Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises.
-Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 17 Dec 2026 17:08:28 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Genève : les données des clients des SIG, fournisseur d’eau et d’électricité du canton, en fuite</title>
-    <link>https://www.cyberattaque.org/geneve-les-donnees-des-clients-des-sig-fournisseur-deau-et-delectricite-du-canton-en-fuite/</link>
-    <description>Les Services industriels de Genève (SIG), entreprise publique suisse chargée notamment de la distribution d’eau potable, de gaz...
-L’article Genève : les données des clients des SIG, fournisseur d’eau et d’électricité…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 16:39:02 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] PHP fixes two critical RCE flaws in Apache mod_php</title>
-    <link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
-    <description>The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 11:38:25 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback</title>
-    <link>https://www.zataz.com/nis2-victimes-cyberattaques/</link>
-    <description>NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ.
-Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 17 Dec 2026 16:28:19 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
-    <link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
-    <description>The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 10:29:51 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois</title>
-    <link>https://www.cyberattaque.org/ultra-premium-direct-deuxieme-fuite-de-donnees-clients-en-moins-de-quatre-mois/</link>
-    <description>Moins de quatre mois après une première fuite de données liée à l’un de ses prestataires, Ultra Premium...
-L’article Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois est apparu en premier…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 15:17:40 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] NemesIIS exploitation: From reconnaissance to ransomware</title>
-    <link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
-    <description>NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 17 Dec 2026 10:01:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ce que l’IA change dans le métier d’expert en cybersécurité</title>
-    <link>https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/</link>
-    <description>L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.
-Cet article Ce que l&amp;rsquo;IA change dans le métier d&amp;rsquo;expert en cybersécurité est apparu en…</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 17 Dec 2026 15:00:09 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
-    <link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
-    <description>The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 17 Dec 2026 14:59:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
-    <link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
-    <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 17 Dec 2026 20:25:00 +0530</pubDate>
   </item>
 </channel>
 </rss>
