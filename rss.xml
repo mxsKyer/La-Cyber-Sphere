@@ -6,6 +6,47 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
+    <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+    <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 11:34:58 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
+    <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
+
+Both are high-severity privilege…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 11:30:54 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+    <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+    <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+
+Tracked as CVE-2026-138442…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 10:51:43 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</title>
+    <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
+    <description>SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+
+The vulnerability, tracked as…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 10:51:26 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
+    <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
+    <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 18 Dec 2026 10:48:19 +0530</pubDate>
+  </item>
+  <item>
     <title>[Élevé] Booking.com warns of third-party breach exposing ID verification data</title>
     <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
     <description>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
@@ -333,48 +374,6 @@ The appliances…</description>
 Files copied from the system's databases…</description>
     <source>The Hacker News</source>
     <pubDate>Thu, 17 Dec 2026 13:31:26 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Omega piraté : des années d’historique d’achats de montres de luxe exposées</title>
-    <link>https://www.cyberattaque.org/omega-pirate-des-annees-dhistorique-dachats-de-montres-de-luxe-exposees/</link>
-    <description>Même les clients des plus prestigieuses maisons horlogères ne sont plus à l&amp;#8217;abri des fuites de données. Omega,...
-L’article Omega piraté : des années d’historique d’achats de montres de luxe exposées est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 07:21:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
-    <link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
-    <description>Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
-
-The module gives applications a web interface to site…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 17 Dec 2026 12:44:15 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo</title>
-    <link>https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/</link>
-    <description>La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les marques françaises. Cette fois, c’est Coucou...
-L’article La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 05:41:35 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Booking.com : une cyberattaque expose les pièces d’identité de ses utilisateurs</title>
-    <link>https://www.cyberattaque.org/booking-com-une-cyberattaque-expose-les-pieces-didentite-de-ses-utilisateurs/</link>
-    <description>Après les données de réservation, ce sont désormais les informations figurant sur les pièces d’identité des utilisateurs de...
-L’article Booking.com : une cyberattaque expose les pièces d’identité de ses utilisateurs…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 17 Dec 2026 05:36:16 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
-    <description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.
-
-The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 17 Dec 2026 10:46:22 +0530</pubDate>
   </item>
 </channel>
 </rss>
