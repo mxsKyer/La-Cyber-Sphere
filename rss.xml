@@ -6,6 +6,20 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+    <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
+    <description>Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 19 Dec 2026 10:26:32 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+    <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+    <description>Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 19 Dec 2026 10:17:34 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque</title>
     <link>https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/</link>
     <description>Plus de 60 000 comptes clients, 78 000 adresses email et près de deux décennies de données commerciales...
@@ -153,75 +167,6 @@ L’article Patagonia : les achats de ses clients entre les mains de hackers est
     <description>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Fri, 18 Dec 2026 14:54:51 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Italy passes social media bill for young teens, joining wave of countries banning access</title>
-    <link>https://therecord.media/italy-social-media-ban-children</link>
-    <description>Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 18 Dec 2026 18:32:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Belgique : le fisc victime d’une nouvelle cyberattaque, des données personnelles et bancaires dérobées</title>
-    <link>https://www.cyberattaque.org/belgique-le-fisc-victime-dune-nouvelle-cyberattaque-des-donnees-personnelles-et-bancaires-derobees/</link>
-    <description>Moins de deux mois après une première cyberattaque, l&amp;#8217;administration fiscale belge est de nouveau victime d&amp;#8217;un piratage informatique....
-L’article Belgique : le fisc victime d&amp;rsquo;une nouvelle…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 18 Dec 2026 18:08:50 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Bitstack : les IBAN et soldes de comptes de ses clients menacés après un incident chez Xpollens</title>
-    <link>https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/</link>
-    <description>Les utilisateurs de Bitstack, l&amp;#8217;application française spécialisée dans l&amp;#8217;épargne et l&amp;#8217;investissement en bitcoin, sont concernés par un incident...
-L’article Bitstack : les IBAN et soldes de comptes de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 18 Dec 2026 17:59:23 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
-    <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
-    <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
-
-"SUOMIRAT is…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 18 Dec 2026 23:15:31 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
-    <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 18 Dec 2026 23:14:35 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Booking.com : alerte sur les données d’identité</title>
-    <link>https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/</link>
-    <description>Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?
-Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 18 Dec 2026 15:25:28 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] British tax agency was hacked and never told 8.5 million people their data was stolen</title>
-    <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
-    <description>The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in…</description>
-    <source>The Record</source>
-    <pubDate>Fri, 18 Dec 2026 15:22:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
-    <link>https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions</link>
-    <description>Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.</description>
-    <source>The Record</source>
-    <pubDate>Fri, 18 Dec 2026 15:21:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Alerte ZATAZ : attention à la fausse mise à jour Ledger</title>
-    <link>https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/</link>
-    <description>ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.
-Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Fri, 18 Dec 2026 15:10:38 +0000</pubDate>
   </item>
 </channel>
 </rss>
