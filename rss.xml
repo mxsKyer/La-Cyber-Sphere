@@ -6,6 +6,30 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Valais : les données des employés de l’État en fuite après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/</link>
+    <description>Cyberattaque.org révèle que les données personnelles de milliers d&amp;#8217;employés de l&amp;#8217;État du Valais auraient été dérobées dans le...
+L’article Valais : les données des employés de l’État en fuite après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 19 Dec 2026 21:55:27 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/</link>
+    <description>Long de 5,8 kilomètres, le tunnel du Grand-Saint-Bernard constitue un axe routier stratégique entre la Suisse et l’Italie....
+L’article Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 19 Dec 2026 21:48:15 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le Journal du Dimanche confirme avoir été victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/</link>
+    <description>Le Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre...
+L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 19 Dec 2026 21:26:55 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
     <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
     <description>Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…</description>
@@ -146,27 +170,6 @@ L’article Patagonia : les achats de ses clients entre les mains de hackers est
     <description>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Fri, 18 Dec 2026 17:41:27 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FreshBooks takes accounting platform offline after security threat</title>
-    <link>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</link>
-    <description>Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 18 Dec 2026 16:11:31 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Polish energy giants hit by cyberattacks disrupting gas station sales</title>
-    <link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
-    <description>Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 18 Dec 2026 15:12:09 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Side-channel attack could leak 1Password vault data to any site</title>
-    <link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
-    <description>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 18 Dec 2026 14:54:51 -0500</pubDate>
   </item>
 </channel>
 </rss>
