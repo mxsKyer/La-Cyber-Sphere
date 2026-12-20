@@ -6,6 +6,27 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Senate approves FISA renewal, sending it to Trump</title>
+    <link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
+    <description>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</description>
+    <source>The Record</source>
+    <pubDate>Sun, 20 Dec 2026 16:43:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyber czar nominee in jeopardy as lawmakers adjourn for the year</title>
+    <link>https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns</link>
+    <description>Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.</description>
+    <source>The Record</source>
+    <pubDate>Sun, 20 Dec 2026 16:22:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
+    <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
+    <description>A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 20 Dec 2026 10:26:44 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Maison Thiriet : des données RH exposées après une cyberattaque</title>
     <link>https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/</link>
     <description>Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d&amp;#8217;anciens candidats à ses...
@@ -92,36 +113,6 @@ L’article Tunnel du Grand-Saint-Bernard : les données sensibles de la salle d
 L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu en…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sat, 19 Dec 2026 21:26:55 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-    <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-    <description>Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 19 Dec 2026 10:26:32 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
-    <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
-    <description>Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 19 Dec 2026 10:17:34 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/</link>
-    <description>Plus de 60 000 comptes clients, 78 000 adresses email et près de deux décennies de données commerciales...
-L’article Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 19 Dec 2026 14:43:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Leocare piraté : les données d’assurés dérobées</title>
-    <link>https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/</link>
-    <description>Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés.
-Cet article Leocare piraté : les données d&amp;rsquo;assurés dérobées est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sat, 19 Dec 2026 13:38:13 +0000</pubDate>
   </item>
 </channel>
 </rss>
