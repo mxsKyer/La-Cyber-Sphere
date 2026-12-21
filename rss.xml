@@ -6,6 +6,186 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/</link>
+    <description>Les clients d’Helios ne peuvent actuellement plus consulter ni piloter leur compte de paiement. Dans un message obtenu...
+L’article Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 17:00:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa</title>
+    <link>https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/</link>
+    <description>Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto.
+Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 21 Dec 2026 16:25:33 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people</title>
+    <link>https://therecord.media/quest-cyberattack-data-sec</link>
+    <description>Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 21 Dec 2026 16:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] LastPass warns of new phishing attacks targeting master passwords</title>
+    <link>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</link>
+    <description>LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 11:01:21 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Opper au cœur d’une cyberattaque touchant plus de 100 journaux</title>
+    <link>https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/</link>
+    <description>Opper, entreprise française spécialisée dans les logiciels de gestion des abonnements pour les médias, est au cœur d&amp;#8217;une...
+L’article Opper au cœur d’une cyberattaque touchant plus de 100 journaux est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 15:48:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Carte de presse : une fuite menace les journalistes</title>
+    <link>https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/</link>
+    <description>Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.
+Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Mon, 21 Dec 2026 15:45:30 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Charlie Hebdo confirme une fuite de données personnelles de ses lecteurs</title>
+    <link>https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/</link>
+    <description>Charlie Hebdo, l&amp;#8217;hebdomadaire satirique français, confirme que des données personnelles appartenant à ses abonnés ont été dérobées lors...
+L’article Charlie Hebdo confirme une fuite de données personnelles de ses…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 15:36:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Coinbase data breach exposes customer KYC verification information</title>
+    <link>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</link>
+    <description>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 10:26:55 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
+    <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
+    <description>Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.
+
+The newer stuff isn't much more…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 20:40:41 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Why Infostealer-Stolen Passwords Outlive the Infection</title>
+    <link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</link>
+    <description>Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 10:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers target Libyan state-owned telecom provider, disrupting government services</title>
+    <link>https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted</link>
+    <description>Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Rail operator Eurostar discloses data breach involving third-party software provider</title>
+    <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
+    <description>European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 21 Dec 2026 13:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Fnac Darty confirme une cyberattaque : les données de ses clients en fuite</title>
+    <link>https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/</link>
+    <description>Le groupe Fnac Darty est confronté à une cyberattaque ayant entraîné l&amp;#8217;extraction de données personnelles de ses clients....
+L’article Fnac Darty confirme une cyberattaque : les données de ses clients en fuite est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Nestlé data breach exposed information of 1 million accounts</title>
+    <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
+    <description>Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 07:56:24 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
+    <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+    <description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.
+
+The campaign is built to install an information…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 17:59:54 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
+    <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+    <description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
+
+The…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 17:51:36 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] European railway operator Eurostar discloses data breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
+    <description>Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 06:38:02 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps</title>
+    <link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
+    <description>Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
+
+The threat leads to the deployment of…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 17:00:25 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Your Post-Quantum Migration Needs Five Deadlines</title>
+    <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
+    <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.
+
+Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 17:00:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de fidélité exposées</title>
+    <link>https://www.cyberattaque.org/apres-e-leclerc-les-cartes-de-fidelite-de-carrefour-belgique-visees-par-une-cyberattaque/</link>
+    <description>Deux jours après la cyberattaque ayant touché le programme de fidélité d’E.Leclerc en France, c’est au tour de...
+L’article Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 11:25:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Carte de presse : les données personnelles des journalistes français en fuite</title>
+    <link>https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/</link>
+    <description>La Commission de la carte d’identité des journalistes professionnels (CCIJP), l’organisme chargé de délivrer les cartes de presse...
+L’article Carte de presse : les données personnelles des journalistes français en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 10:12:33 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Une cyberattaque chez Shelly menace la confidentialité des maisons connectées</title>
+    <link>https://www.cyberattaque.org/une-cyberattaque-chez-shelly-menace-la-confidentialite-des-maisons-connectees/</link>
+    <description>Le fabricant européen d&amp;#8217;équipements domotiques Shelly a confirmé avoir été victime d&amp;#8217;une cyberattaque visant son infrastructure cloud. Un...
+L’article Une cyberattaque chez Shelly menace la confidentialité…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 08:37:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist</title>
+    <link>https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</link>
+    <description>The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 12:57:23 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés</title>
     <link>https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/</link>
     <description>Trois jours après avoir revendiqué le vol de données de clients de Digitec Galaxus, le groupe de hackers...
@@ -35,91 +215,6 @@ L’article Contrôle technique : 670 000 enregistrements d’automobilistes men
 L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sun, 20 Dec 2026 18:57:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Senate approves FISA renewal, sending it to Trump</title>
-    <link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
-    <description>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</description>
-    <source>The Record</source>
-    <pubDate>Sun, 20 Dec 2026 16:43:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyber czar nominee in jeopardy as lawmakers adjourn for the year</title>
-    <link>https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns</link>
-    <description>Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.</description>
-    <source>The Record</source>
-    <pubDate>Sun, 20 Dec 2026 16:22:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
-    <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
-    <description>A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sun, 20 Dec 2026 10:26:44 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Maison Thiriet : des données RH exposées après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/</link>
-    <description>Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d&amp;#8217;anciens candidats à ses...
-L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 20 Dec 2026 12:51:14 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels</title>
-    <link>https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/</link>
-    <description>Cyberattaque.org révèle qu’un pirate a mis en ligne, dimanche 20 décembre 2026, une archive attribuée à Unis-Cité, l’association...
-L’article Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 20 Dec 2026 11:45:22 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Faux iPhone 18 Pro Max : attention à l’arnaque</title>
-    <link>https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/</link>
-    <description>ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles.
-Cet article Faux iPhone 18 Pro Max : attention à l&amp;rsquo;arnaque est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sun, 20 Dec 2026 09:28:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Toyota France : 15 000 données B2B revendiquées par un pirate</title>
-    <link>https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/</link>
-    <description>Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles.
-Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Sun, 20 Dec 2026 09:19:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Leboncoin : pourquoi changer votre mot de passe ?</title>
-    <link>https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/</link>
-    <description>ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte.
-Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sun, 20 Dec 2026 09:17:55 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fuites de données : la NBA et la LNB dans le viseur</title>
-    <link>https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/</link>
-    <description>NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel.
-Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Sun, 20 Dec 2026 08:54:02 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] La Clusaz : les données des skieurs exposées après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/</link>
-    <description>Alors que les vacances de Noël viennent de débuter, la station de ski de La Clusaz, en Haute-Savoie,...
-L’article La Clusaz : les données des skieurs exposées après une cyberattaque est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 20 Dec 2026 08:49:06 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite</title>
-    <link>https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/</link>
-    <description>Les données personnelles des adhérents et donateurs de l&amp;#8217;association HyperSupers – TDAH France ont été diffusées sur un...
-L’article TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 20 Dec 2026 07:09:07 +0000</pubDate>
   </item>
 </channel>
 </rss>
