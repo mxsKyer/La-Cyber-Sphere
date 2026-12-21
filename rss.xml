@@ -6,6 +6,29 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/</link>
+    <description>Trois jours après avoir revendiqué le vol de données de clients de Digitec Galaxus, le groupe de hackers...
+L’article Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 06:53:33 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Contrôle technique : 670 000 enregistrements d’automobilistes menacés de fuite en Savoie</title>
+    <link>https://www.cyberattaque.org/auto-controle-savoyard-670000-enregistrements-menaces-de-fuite/</link>
+    <description>Auto Contrôle Savoyard, une entreprise spécialisée dans le contrôle technique automobile située à Aix-les-Bains, en Savoie, est visée...
+L’article Contrôle technique : 670 000 enregistrements d’automobilistes menacés de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 05:59:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
+    <description>A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 20 Dec 2026 22:53:54 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Le magazine Pour la Science contraint de réinitialiser tous les mots de passe après une cyberattaque</title>
     <link>https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/</link>
     <description>Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez...
