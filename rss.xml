@@ -6,6 +6,81 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+    <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+    <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…</description>
+    <source>Krebs on Security</source>
+    <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Yazio data breach exposes personal data of 26.5 million users</title>
+    <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
+    <description>Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 18:00:16 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] US unseals indictment of two alleged members of ShinyHunters cybercrime group</title>
+    <link>https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed</link>
+    <description>Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.</description>
+    <source>The Record</source>
+    <pubDate>Mon, 21 Dec 2026 21:20:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] OpenAI pauses experimental AI model after agents plan wedding, go off-task</title>
+    <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
+    <description>OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 16:02:55 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] AI-powered ARTEX attacks target US chipmakers, federal agencies</title>
+    <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
+    <description>An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 14:02:59 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
+    <link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
+    <description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 00:23:31 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
+    <link>https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</link>
+    <description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.
+
+They…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 00:03:29 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
+    <link>https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</link>
+    <description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 23:39:44 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
+    <link>https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</link>
+    <description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.
+
+The activity, observed by Russian…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 21 Dec 2026 23:26:57 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés</title>
+    <link>https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/</link>
+    <description>Le groupe de cybercriminels SafePay a publié ce lundi 21 décembre 2026 une revendication visant Apple. Il affirme...
+L’article Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 21 Dec 2026 17:40:13 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque</title>
     <link>https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/</link>
     <description>Les clients d’Helios ne peuvent actuellement plus consulter ni piloter leur compte de paiement. Dans un message obtenu...
@@ -58,6 +133,13 @@ Cet article Carte de presse : une fuite menace les journalistes est apparu en pr
 L’article Charlie Hebdo confirme une fuite de données personnelles de ses…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Mon, 21 Dec 2026 15:36:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Coinbase discloses vendor data breach exposing KYC verification info</title>
+    <link>https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/</link>
+    <description>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 21 Dec 2026 10:26:55 -0500</pubDate>
   </item>
   <item>
     <title>[Élevé] Coinbase data breach exposes customer KYC verification information</title>
@@ -207,14 +289,6 @@ L’article Contrôle technique : 670 000 enregistrements d’automobilistes men
     <description>A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or…</description>
     <source>BleepingComputer</source>
     <pubDate>Sun, 20 Dec 2026 22:53:54 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le magazine Pour la Science contraint de réinitialiser tous les mots de passe après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/</link>
-    <description>Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez...
-L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 20 Dec 2026 18:57:51 +0000</pubDate>
   </item>
 </channel>
 </rss>
