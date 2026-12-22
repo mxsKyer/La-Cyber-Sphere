@@ -6,6 +6,85 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Critique] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
+    <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
+    <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired,…</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 18:51:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] German police investigate teen behind AI-built Prime Market drug platform</title>
+    <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
+    <description>German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 13:50:58 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] FTC sues Roblox, alleging it failed to protect children from predators</title>
+    <link>https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children</link>
+    <description>At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 18:14:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
+    <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+    <description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 23:12:41 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] UK Labour Party confirms member data ‘accessed’ in cyber incident</title>
+    <link>https://therecord.media/uk-labor-party-data-breach</link>
+    <description>In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 17:39:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
+    <link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
+    <description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 23:01:20 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
+    <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
+    <description>Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 11:32:08 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] UK PM tells ministers to move faster on cyber defense as AI risk accelerates</title>
+    <link>https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development</link>
+    <description>Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] USPS confirms cyberattack after 'The Cabal' claims data theft</title>
+    <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
+    <description>The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 10:36:47 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] USPS says it contained cyberattack after finding suspicious activity on servers</title>
+    <link>https://therecord.media/usps-contained-cyberattack-after-suspicious-activity</link>
+    <description>After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 15:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+    <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+    <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&amp;nbsp;
+
+According to reports from Aikido, Endor Labs,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 20:23:38 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Suspected cyberattack disrupts major Russian pharmacy chains</title>
     <link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
     <description>Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</description>
@@ -186,6 +265,20 @@ Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est a
     <pubDate>Tue, 22 Dec 2026 00:07:00 +0000</pubDate>
   </item>
   <item>
+    <title>[Critique] CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459</link>
+    <description>Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-22</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442</link>
+    <description>ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-22</pubDate>
+  </item>
+  <item>
     <title>[Faible] ShinyHunters : les révélations de la justice néerlandaise</title>
     <link>https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/</link>
     <description>ShinyHunters : un "chef" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir.
@@ -236,144 +329,6 @@ Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu e
     <description>OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Mon, 21 Dec 2026 16:02:55 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AI-powered ARTEX attacks target US chipmakers, federal agencies</title>
-    <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
-    <description>An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 14:02:59 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
-    <link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
-    <description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 00:23:31 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
-    <link>https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</link>
-    <description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.
-
-They…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 00:03:29 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
-    <link>https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</link>
-    <description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 23:39:44 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
-    <link>https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</link>
-    <description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.
-
-The activity, observed by Russian…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 23:26:57 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés</title>
-    <link>https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/</link>
-    <description>Le groupe de cybercriminels SafePay a publié ce lundi 21 décembre 2026 une revendication visant Apple. Il affirme...
-L’article Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 17:40:13 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/</link>
-    <description>Les clients d’Helios ne peuvent actuellement plus consulter ni piloter leur compte de paiement. Dans un message obtenu...
-L’article Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 17:00:18 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa</title>
-    <link>https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/</link>
-    <description>Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto.
-Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 21 Dec 2026 16:25:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people</title>
-    <link>https://therecord.media/quest-cyberattack-data-sec</link>
-    <description>Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 21 Dec 2026 16:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] LastPass warns of new phishing attacks targeting master passwords</title>
-    <link>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</link>
-    <description>LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 11:01:21 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Opper au cœur d’une cyberattaque touchant plus de 100 journaux</title>
-    <link>https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/</link>
-    <description>Opper, entreprise française spécialisée dans les logiciels de gestion des abonnements pour les médias, est au cœur d&amp;#8217;une...
-L’article Opper au cœur d’une cyberattaque touchant plus de 100 journaux est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 15:48:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Carte de presse : une fuite menace les journalistes</title>
-    <link>https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/</link>
-    <description>Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français.
-Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 21 Dec 2026 15:45:30 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Charlie Hebdo confirme une fuite de données personnelles de ses lecteurs</title>
-    <link>https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/</link>
-    <description>Charlie Hebdo, l&amp;#8217;hebdomadaire satirique français, confirme que des données personnelles appartenant à ses abonnés ont été dérobées lors...
-L’article Charlie Hebdo confirme une fuite de données personnelles de ses…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 15:36:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Coinbase discloses vendor data breach exposing KYC verification info</title>
-    <link>https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/</link>
-    <description>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 10:26:55 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Coinbase data breach exposes customer KYC verification information</title>
-    <link>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</link>
-    <description>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 10:26:55 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
-    <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
-    <description>Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.
-
-The newer stuff isn't much more…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 20:40:41 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Why Infostealer-Stolen Passwords Outlive the Infection</title>
-    <link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</link>
-    <description>Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 10:01:11 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers target Libyan state-owned telecom provider, disrupting government services</title>
-    <link>https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted</link>
-    <description>Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
