@@ -6,6 +6,129 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Suspected cyberattack disrupts major Russian pharmacy chains</title>
+    <link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
+    <description>Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 14:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/</link>
+    <description>Clarens Automobiles, filiale du Groupe Dubreuil et premier distributeur exclusif des marques Stellantis en France, confirme avoir été...
+L’article Clarens Automobiles : premier distributeur Stellantis en France victime…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 13:22:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Télépéage : une cyberattaque cible les données bancaires des clients de Fulli</title>
+    <link>https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/</link>
+    <description>Fulli, l&amp;#8217;un des principaux acteurs du télépéage autoroutier en France, informe ses clients d&amp;#8217;une cyberattaque visant une base...
+L’article Télépéage : une cyberattaque cible les données bancaires des clients…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 13:17:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] WordPress : Polylang, leader des extensions multilingues victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/</link>
+    <description>Polylang, l&amp;#8217;une des extensions de traduction les plus utilisées au monde sur WordPress, confirme avoir été victime d&amp;#8217;une...
+L’article WordPress : Polylang, leader des extensions multilingues victime d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 12:42:17 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque chez Interhome : les données de réservation des vacanciers en fuite</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-interhome-les-donnees-de-reservation-des-vacanciers-en-fuite/</link>
+    <description>Interhome, spécialiste de la location de maisons et d&amp;#8217;appartements de vacances appartenant au groupe HomeToGo, informe ses clients...
+L’article Cyberattaque chez Interhome : les données de réservation des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 12:27:32 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] AI agents used in hacking campaign targeting US, European defense industries</title>
+    <link>https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies</link>
+    <description>In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success…</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 12:19:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Archetyp dark web marketplace admin gets nine years in prison</title>
+    <link>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</link>
+    <description>The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 07:17:34 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
+    <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
+    <description>Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
+
+Anthropic, which unveiled…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 17:31:04 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
+    <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+    <description>Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 17:30:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen</title>
+    <link>https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism</link>
+    <description>British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue &amp; Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about…</description>
+    <source>The Record</source>
+    <pubDate>Tue, 22 Dec 2026 11:55:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
+    <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
+    <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 06:11:31 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/</link>
+    <description>Renault Retail Group (RRG), filiale de distribution automobile du groupe Renault, informe ses clients d&amp;#8217;une cyberattaque survenue chez...
+L’article Renault : les plaques d’immatriculation de ses clients exposées…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 10:29:42 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Apple patches MobileBackup zero-day flaw exploited in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</link>
+    <description>Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 05:05:05 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] US charges ShinyHunters members with operating BreachForums hacker forum</title>
+    <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
+    <description>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 04:01:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access</title>
+    <link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
+    <description>OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.
+
+The flaw is in uhttpd, the web server…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 14:21:20 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
+    <link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
+    <description>The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
+
+The indictment, originally returned in December…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 22 Dec 2026 13:03:08 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées</title>
     <link>https://www.cyberattaque.org/apple-corrige-une-faille-zero-day-de-liphone-soupconnee-davoir-ete-exploitee-dans-des-cyberattaques-ciblees/</link>
     <description>Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses...
@@ -251,110 +374,6 @@ The newer stuff isn't much more…</description>
     <description>Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.</description>
     <source>The Record</source>
     <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Rail operator Eurostar discloses data breach involving third-party software provider</title>
-    <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
-    <description>European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 21 Dec 2026 13:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fnac Darty confirme une cyberattaque : les données de ses clients en fuite</title>
-    <link>https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/</link>
-    <description>Le groupe Fnac Darty est confronté à une cyberattaque ayant entraîné l&amp;#8217;extraction de données personnelles de ses clients....
-L’article Fnac Darty confirme une cyberattaque : les données de ses clients en fuite est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Nestlé data breach exposed information of 1 million accounts</title>
-    <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
-    <description>Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 07:56:24 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
-    <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-    <description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.
-
-The campaign is built to install an information…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 17:59:54 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-    <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-    <description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
-
-The…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 17:51:36 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] European railway operator Eurostar discloses data breach</title>
-    <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
-    <description>Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 06:38:02 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps</title>
-    <link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
-    <description>Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
-
-The threat leads to the deployment of…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 17:00:25 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Your Post-Quantum Migration Needs Five Deadlines</title>
-    <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
-    <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.
-
-Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 17:00:00 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de fidélité exposées</title>
-    <link>https://www.cyberattaque.org/apres-e-leclerc-les-cartes-de-fidelite-de-carrefour-belgique-visees-par-une-cyberattaque/</link>
-    <description>Deux jours après la cyberattaque ayant touché le programme de fidélité d’E.Leclerc en France, c’est au tour de...
-L’article Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 11:25:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Carte de presse : les données personnelles des journalistes français en fuite</title>
-    <link>https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/</link>
-    <description>La Commission de la carte d’identité des journalistes professionnels (CCIJP), l’organisme chargé de délivrer les cartes de presse...
-L’article Carte de presse : les données personnelles des journalistes français en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 10:12:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Une cyberattaque chez Shelly menace la confidentialité des maisons connectées</title>
-    <link>https://www.cyberattaque.org/une-cyberattaque-chez-shelly-menace-la-confidentialite-des-maisons-connectees/</link>
-    <description>Le fabricant européen d&amp;#8217;équipements domotiques Shelly a confirmé avoir été victime d&amp;#8217;une cyberattaque visant son infrastructure cloud. Un...
-L’article Une cyberattaque chez Shelly menace la confidentialité…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 08:37:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist</title>
-    <link>https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</link>
-    <description>The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 21 Dec 2026 12:57:23 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/</link>
-    <description>Trois jours après avoir revendiqué le vol de données de clients de Digitec Galaxus, le groupe de hackers...
-L’article Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 21 Dec 2026 06:53:33 +0000</pubDate>
   </item>
 </channel>
 </rss>
