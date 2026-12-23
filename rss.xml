@@ -6,6 +6,119 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Casio says Yotpo breach exposed 1.35 million customer records</title>
+    <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+    <description>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 23 Dec 2026 15:56:29 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Australian agencies pause online services over holidays to thwart hackers</title>
+    <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+    <description>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
+    <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
+    <description>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+    <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+    <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 24 Dec 2026 01:06:16 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] W3C resets all account passwords after hackers breach its systems</title>
+    <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+    <description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 23 Dec 2026 13:33:14 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés</title>
+    <link>https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/</link>
+    <description>Un incident de sécurité survenu chez Extenso, spécialiste français des logiciels de gestion du stationnement, a permis un...
+L’article Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 17:54:48 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
+    <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
+    <description>Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 23 Dec 2026 12:40:49 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Les commandes des clients d’Emma exposées après le piratage de Yotpo</title>
+    <link>https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/</link>
+    <description>Emma, la marque spécialisée dans la literie et les matelas, informe ses clients qu’une partie de leurs données...
+L’article Les commandes des clients d’Emma exposées après le piratage de Yotpo est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 17:35:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] La maison suisse de joaillerie Gübelin touchée par une cyberattaque</title>
+    <link>https://www.cyberattaque.org/la-maison-suisse-de-joaillerie-gubelin-touchee-par-une-cyberattaque/</link>
+    <description>La maison suisse de joaillerie et d’horlogerie Gübelin a confirmé avoir subi une cyberattaque ayant potentiellement compromis les...
+L’article La maison suisse de joaillerie Gübelin touchée par une cyberattaque est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 17:32:07 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
+    <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
+    <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
+
+"Via a single corrupted…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 23 Dec 2026 22:20:51 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque de la CCIJP : un suspect de 19 ans arrêté</title>
+    <link>https://www.cyberattaque.org/cyberattaque-de-la-ccijp-un-suspect-de-19-ans-arrete/</link>
+    <description>L&amp;#8217;enquête sur la cyberattaque ayant frappé la Commission de la carte d’identité des journalistes professionnels (CCIJP) connaît une...
+L’article Cyberattaque de la CCIJP : un suspect de 19 ans arrêté est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 16:50:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Fidelity becomes latest UK investment platform to report data breach</title>
+    <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
+    <description>The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
+    <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
+    <description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.
+
+MongoDB disclosed…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 23 Dec 2026 21:39:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</title>
+    <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
+    <description>Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 23 Dec 2026 21:13:25 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
+    <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+    <description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download…</description>
+    <source>The Hacker News</source>
+    <pubDate>Wed, 23 Dec 2026 20:59:06 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données</title>
     <link>https://www.cyberattaque.org/le-specialiste-francais-de-lequitation-ohlala-sellerie-confirme-une-fuite-de-donnees/</link>
     <description>Le secteur de l’équitation n’échappe pas à la vague de cyberattaques qui touche actuellement le commerce en ligne....
@@ -169,6 +282,34 @@ L’article Ma Garantie Auto visée par une cyberattaque : les données 160 000�
     <pubDate>Wed, 23 Dec 2026 05:40:39 +0000</pubDate>
   </item>
   <item>
+    <title>[Critique] CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980</link>
+    <description>Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-23</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615</link>
+    <description>Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-23</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441</link>
+    <description>Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-23</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-156442 — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442</link>
+    <description>Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-23</pubDate>
+  </item>
+  <item>
     <title>[Faible] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
     <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
     <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
@@ -205,78 +346,6 @@ L’article Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go
     <description>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Tue, 22 Dec 2026 16:25:12 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
-    <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
-    <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired,…</description>
-    <source>The Record</source>
-    <pubDate>Tue, 22 Dec 2026 18:51:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] German police investigate teen behind AI-built Prime Market drug platform</title>
-    <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
-    <description>German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 22 Dec 2026 13:50:58 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] FTC sues Roblox, alleging it failed to protect children from predators</title>
-    <link>https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children</link>
-    <description>At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 22 Dec 2026 18:14:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Le W3C piraté : une faille critique dans le validateur HTML expose les coulisses du Web</title>
-    <link>https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/</link>
-    <description>Le World Wide Web Consortium (W3C), l&amp;#8217;organisation internationale chargée d&amp;#8217;élaborer les standards du Web, confirme avoir été victime...
-L’article Le W3C piraté : une faille critique dans le validateur HTML…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 22 Dec 2026 17:57:27 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
-    <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
-    <description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 23:12:41 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] UK Labour Party confirms member data ‘accessed’ in cyber incident</title>
-    <link>https://therecord.media/uk-labor-party-data-breach</link>
-    <description>In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 22 Dec 2026 17:39:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
-    <link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
-    <description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 23:01:20 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Une cyberattaque chez Cegid perturbe les services bancaires des entreprises</title>
-    <link>https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/</link>
-    <description>Cegid, l&amp;#8217;un des principaux éditeurs français de logiciels de gestion, est confronté à un incident de cybersécurité dont...
-L’article Une cyberattaque chez Cegid perturbe les services bancaires des entreprises est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 22 Dec 2026 16:53:47 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
-    <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
-    <description>Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 22 Dec 2026 11:32:08 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] UK PM tells ministers to move faster on cyber defense as AI risk accelerates</title>
-    <link>https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development</link>
-    <description>Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
