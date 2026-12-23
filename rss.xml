@@ -6,6 +6,22 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Infflux : la cyberattaque se confirme chez le géant français des logiciels logistiques</title>
+    <link>https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/</link>
+    <description>Près d&amp;#8217;un mois après la publication de notre enquête sur la revendication de cyberattaque visant Infflux, les premières...
+L’article Infflux : la cyberattaque se confirme chez le géant français des logiciels…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 07:30:42 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ma Garantie Auto visée par une cyberattaque : les données 160 000 automobilistes exposées</title>
+    <link>https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/</link>
+    <description>Ma Garantie Auto, spécialiste français de l&amp;#8217;assurance couvrant les pannes mécaniques des véhicules d&amp;#8217;occasion, est visée par une...
+L’article Ma Garantie Auto visée par une cyberattaque : les données 160 000…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 23 Dec 2026 05:40:39 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
     <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
     <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
@@ -251,64 +267,6 @@ L’article Renault : les plaques d’immatriculation de ses clients exposées�
 The flaw is in uhttpd, the web server…</description>
     <source>The Hacker News</source>
     <pubDate>Tue, 22 Dec 2026 14:21:20 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
-    <link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
-    <description>The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
-
-The indictment, originally returned in December…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 13:03:08 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées</title>
-    <link>https://www.cyberattaque.org/apple-corrige-une-faille-zero-day-de-liphone-soupconnee-davoir-ete-exploitee-dans-des-cyberattaques-ciblees/</link>
-    <description>Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses...
-L’article Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 22 Dec 2026 03:23:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Google Gemini exposait les titres des conversations privées de ses utilisateurs</title>
-    <link>https://www.cyberattaque.org/google-gemini-exposait-les-titres-des-conversations-privees-de-ses-utilisateurs/</link>
-    <description>Google a corrigé une importante faille de confidentialité affectant Gemini, son assistant d’intelligence artificielle. La vulnérabilité permettait à...
-L’article Google Gemini exposait les titres des conversations…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 22 Dec 2026 02:54:30 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
-    <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-    <description>Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.
-
-The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0),…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 08:09:40 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
-    <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
-    <description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 07:58:11 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
-    <link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
-    <description>Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets.
-
-"As a precautionary measure, we have temporarily taken…</description>
-    <source>The Hacker News</source>
-    <pubDate>Tue, 22 Dec 2026 07:56:28 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque contre CominGaïa : des pièces d’identité et des IBAN mis en vente</title>
-    <link>https://www.cyberattaque.org/cyberattaque-contre-comingaia-des-pieces-didentite-et-des-iban-mis-en-vente/</link>
-    <description>CominGaïa, plateforme française spécialisée dans la mise en relation de particuliers avec des jardiniers et paysagistes professionnels, est...
-L’article Cyberattaque contre CominGaïa : des pièces d’identité et des IBAN…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 22 Dec 2026 02:21:06 +0000</pubDate>
   </item>
 </channel>
 </rss>
