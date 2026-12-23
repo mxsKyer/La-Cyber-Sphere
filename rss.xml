@@ -6,6 +6,44 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
+    <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
+    <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 17:32:06 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque chez Enemat : les données fiscales des bénéficiaires de primes énergie exposées</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-enemat-les-donnees-fiscales-des-beneficiaires-de-primes-energie-exposees/</link>
+    <description>Enemat, entreprise française spécialisée dans le financement des travaux de rénovation énergétique et la gestion des certificats d&amp;#8217;économies...
+L’article Cyberattaque chez Enemat : les données fiscales des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 22:29:27 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Screwfix alerte ses clients après une cyberattaque : les historiques de commandes exposés</title>
+    <link>https://www.cyberattaque.org/screwfix-alerte-ses-clients-apres-une-cyberattaque-les-historiques-de-commandes-exposes/</link>
+    <description>Screwfix, enseigne britannique spécialisée dans la distribution d&amp;#8217;outillage et de matériel de bricolage à destination des professionnels et...
+L’article Screwfix alerte ses clients après une cyberattaque : les…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 22:18:31 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go de données revendiqués</title>
+    <link>https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/</link>
+    <description>Isoskèle, filiale du groupe La Poste spécialisée dans le data marketing, la connaissance client et la communication digitale,...
+L’article Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go de données…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 22:11:47 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers breach Microsoft Cloud Partner environments at Dicker Data</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
+    <description>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 22 Dec 2026 16:25:12 -0500</pubDate>
+  </item>
+  <item>
     <title>[Critique] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
     <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
     <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired,…</description>
@@ -27,6 +65,14 @@
     <pubDate>Tue, 22 Dec 2026 18:14:00 GMT</pubDate>
   </item>
   <item>
+    <title>[Critique] Le W3C piraté : une faille critique dans le validateur HTML expose les coulisses du Web</title>
+    <link>https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/</link>
+    <description>Le World Wide Web Consortium (W3C), l&amp;#8217;organisation internationale chargée d&amp;#8217;élaborer les standards du Web, confirme avoir été victime...
+L’article Le W3C piraté : une faille critique dans le validateur HTML…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 17:57:27 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
     <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
     <description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…</description>
@@ -46,6 +92,14 @@
     <description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…</description>
     <source>The Hacker News</source>
     <pubDate>Tue, 22 Dec 2026 23:01:20 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Une cyberattaque chez Cegid perturbe les services bancaires des entreprises</title>
+    <link>https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/</link>
+    <description>Cegid, l&amp;#8217;un des principaux éditeurs français de logiciels de gestion, est confronté à un incident de cybersécurité dont...
+L’article Une cyberattaque chez Cegid perturbe les services bancaires des entreprises est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 22 Dec 2026 16:53:47 +0000</pubDate>
   </item>
   <item>
     <title>[Critique] Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
@@ -255,80 +309,6 @@ The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0),…</description
 L’article Cyberattaque contre CominGaïa : des pièces d’identité et des IBAN…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Tue, 22 Dec 2026 02:21:06 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Telegram : 7,6 millions de données sur les cadeaux échangés</title>
-    <link>https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/</link>
-    <description>Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs.
-Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 22 Dec 2026 00:07:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459</link>
-    <description>Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-22</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442</link>
-    <description>ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-22</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ShinyHunters : les révélations de la justice néerlandaise</title>
-    <link>https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/</link>
-    <description>ShinyHunters : un "chef" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir.
-Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 21 Dec 2026 23:38:19 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : les données d’AlphaTango dérobées</title>
-    <link>https://www.zataz.com/alphatango/</link>
-    <description>AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées.
-Cet article Cyberattaque : les données d&amp;rsquo;AlphaTango dérobées est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 21 Dec 2026 23:11:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-    <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
-    <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…</description>
-    <source>Krebs on Security</source>
-    <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Yazio data breach exposes personal data of 26.5 million users</title>
-    <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
-    <description>Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 18:00:16 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ShinyHunters : deux Français inculpés aux États-Unis</title>
-    <link>https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/</link>
-    <description>ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums.
-Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 21 Dec 2026 21:46:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] US unseals indictment of two alleged members of ShinyHunters cybercrime group</title>
-    <link>https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed</link>
-    <description>Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 21 Dec 2026 21:20:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] OpenAI pauses experimental AI model after agents plan wedding, go off-task</title>
-    <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
-    <description>OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 21 Dec 2026 16:02:55 -0500</pubDate>
   </item>
 </channel>
 </rss>
