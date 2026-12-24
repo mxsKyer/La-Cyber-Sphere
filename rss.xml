@@ -6,6 +6,46 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Une cyberattaque chez Heymondo expose les numéros de passeport de ses clients</title>
+    <link>https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/</link>
+    <description>Heymondo, courtier international spécialisé dans les assurances voyage, confirme avoir été victime d&amp;#8217;une cyberattaque ayant entraîné le téléchargement...
+L’article Une cyberattaque chez Heymondo expose les numéros…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 24 Dec 2026 07:16:28 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+    <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+    <description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+
+An attacker who can intercept a…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 24 Dec 2026 12:02:03 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 24 Dec 2026 11:18:28 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Basware piraté : une cyberattaque frappe un géant mondial de la facturation électronique</title>
+    <link>https://www.cyberattaque.org/basware-pirate-une-cyberattaque-frappe-un-geant-mondial-de-la-facturation-electronique/</link>
+    <description>Basware, géant finlandais de la facturation électronique et de l&amp;#8217;automatisation des processus comptables, a été victime d&amp;#8217;une cyberattaque...
+L’article Basware piraté : une cyberattaque frappe un géant…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 24 Dec 2026 05:47:50 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises</title>
+    <link>https://www.cyberattaque.org/cyberattaque-contre-la-mgen-les-donnees-sensibles-de-ses-adherents-compromises/</link>
+    <description>La Mutuelle générale de l’Éducation nationale (MGEN), première mutuelle des agents du service public en France, informe ses...
+L’article Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 24 Dec 2026 05:33:33 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Cyberattaque chez Eudonet : les annuaires des grandes écoles ciblés</title>
     <link>https://www.cyberattaque.org/cyberattaque-chez-eudonet-les-annuaires-des-grandes-ecoles-cibles/</link>
     <description>Eudonet, éditeur français de logiciels de gestion de la relation client (CRM) spécialisé dans l&amp;#8217;enseignement supérieur, les associations,...
@@ -256,53 +296,6 @@ L’article MyVariations : les données personnelles des clients de la marque…
     <description>ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Wed, 23 Dec 2026 04:34:17 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Man pleads guilty to laundering crypto stolen in $190 million heist</title>
-    <link>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</link>
-    <description>A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 23 Dec 2026 03:30:49 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
-    <link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
-    <description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
-
-The upgrade pairs the existing encryption with…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 23 Dec 2026 13:51:46 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
-    <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
-    <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 23 Dec 2026 13:36:55 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Yodeck piraté : une cyberattaque mondiale menace les écrans publicitaires et les réseaux des entreprises</title>
-    <link>https://www.cyberattaque.org/yodeck-pirate-une-cyberattaque-mondiale-menace-les-ecrans-publicitaires-et-les-reseaux-des-entreprises/</link>
-    <description>Yodeck, l&amp;#8217;un des principaux fournisseurs mondiaux de solutions d&amp;#8217;affichage numérique, confirme avoir été victime d&amp;#8217;une cyberattaque le 19...
-L’article Yodeck piraté : une cyberattaque mondiale menace…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 07:57:07 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Infflux : la cyberattaque se confirme chez le géant français des logiciels logistiques</title>
-    <link>https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/</link>
-    <description>Près d&amp;#8217;un mois après la publication de notre enquête sur la revendication de cyberattaque visant Infflux, les premières...
-L’article Infflux : la cyberattaque se confirme chez le géant français des logiciels…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 07:30:42 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ma Garantie Auto visée par une cyberattaque : les données 160 000 automobilistes exposées</title>
-    <link>https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/</link>
-    <description>Ma Garantie Auto, spécialiste français de l&amp;#8217;assurance couvrant les pannes mécaniques des véhicules d&amp;#8217;occasion, est visée par une...
-L’article Ma Garantie Auto visée par une cyberattaque : les données 160 000…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 05:40:39 +0000</pubDate>
   </item>
 </channel>
 </rss>
