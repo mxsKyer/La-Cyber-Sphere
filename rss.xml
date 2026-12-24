@@ -6,12 +6,34 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Singapore healthcare data breach impacts 1.1 million people</title>
+    <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+    <description>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 24 Dec 2026 15:35:45 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] MaQuestionMedicale : une fuite de données revendiquée</title>
+    <link>https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/</link>
+    <description>MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies.
+Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Thu, 24 Dec 2026 16:33:58 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Maty : près de deux millions de personnes ciblées par une fuite présumée</title>
     <link>https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/</link>
     <description>Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty.
 Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur…</description>
     <source>ZATAZ</source>
     <pubDate>Thu, 24 Dec 2026 16:12:01 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
+    <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+    <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 24 Dec 2026 21:32:30 +0530</pubDate>
   </item>
   <item>
     <title>[Faible] Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?</title>
@@ -210,96 +232,6 @@ L’article SKEMA Business School : les données des diplômés menacées par un
     <description>New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.</description>
     <source>The Record</source>
     <pubDate>Wed, 23 Dec 2026 21:25:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Casio says Yotpo breach exposed 1.35 million customer records</title>
-    <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
-    <description>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 23 Dec 2026 15:56:29 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Australian agencies pause online services over holidays to thwart hackers</title>
-    <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
-    <description>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
-    <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
-    <description>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-    <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-    <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 01:06:16 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] W3C resets all account passwords after hackers breach its systems</title>
-    <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-    <description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 23 Dec 2026 13:33:14 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés</title>
-    <link>https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/</link>
-    <description>Un incident de sécurité survenu chez Extenso, spécialiste français des logiciels de gestion du stationnement, a permis un...
-L’article Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 17:54:48 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
-    <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
-    <description>Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 23 Dec 2026 12:40:49 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Les commandes des clients d’Emma exposées après le piratage de Yotpo</title>
-    <link>https://www.cyberattaque.org/les-commandes-des-clients-demma-exposees-apres-le-piratage-de-yotpo/</link>
-    <description>Emma, la marque spécialisée dans la literie et les matelas, informe ses clients qu’une partie de leurs données...
-L’article Les commandes des clients d’Emma exposées après le piratage de Yotpo est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 17:35:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] La maison suisse de joaillerie Gübelin touchée par une cyberattaque</title>
-    <link>https://www.cyberattaque.org/la-maison-suisse-de-joaillerie-gubelin-touchee-par-une-cyberattaque/</link>
-    <description>La maison suisse de joaillerie et d’horlogerie Gübelin a confirmé avoir subi une cyberattaque ayant potentiellement compromis les...
-L’article La maison suisse de joaillerie Gübelin touchée par une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 17:32:07 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-    <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
-    <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
-
-"Via a single corrupted…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 23 Dec 2026 22:20:51 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque de la CCIJP : un suspect de 19 ans arrêté</title>
-    <link>https://www.cyberattaque.org/cyberattaque-de-la-ccijp-un-suspect-de-19-ans-arrete/</link>
-    <description>L&amp;#8217;enquête sur la cyberattaque ayant frappé la Commission de la carte d’identité des journalistes professionnels (CCIJP) connaît une...
-L’article Cyberattaque de la CCIJP : un suspect de 19 ans arrêté est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 16:50:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Fidelity becomes latest UK investment platform to report data breach</title>
-    <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
-    <description>The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
