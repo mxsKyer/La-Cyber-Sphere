@@ -6,6 +6,37 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
+    <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
+    <description>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Fri, 25 Dec 2026 10:21:32 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] L’aéroport de Nice confirme une fuite de données après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/laeroport-de-nice-confirme-une-fuite-de-donnees-apres-une-cyberattaque/</link>
+    <description>Les conséquences de la cyberattaque d’Isoskèle, filiale du groupe La Poste, commencent à se préciser. Ce jeudi 24...
+L’article L’aéroport de Nice confirme une fuite de données après une cyberattaque est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 25 Dec 2026 11:35:23 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
+    <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+    <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 25 Dec 2026 15:31:01 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+    <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+    <description>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
+
+The result, disclosed this…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 25 Dec 2026 14:45:38 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Clickeat : les données de près d’un million de clients de restaurants en fuite</title>
     <link>https://www.cyberattaque.org/clickeat-les-donnees-de-pres-dun-million-de-clients-de-restaurants-en-fuite/</link>
     <description>Clickeat, une solution française de commande en ligne destinée aux professionnels de la restauration, est visée par une...
@@ -98,156 +129,6 @@ L’article Dijon : DiviaMobilités confirme le vol de données personnelles des
 Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM.</description>
     <source>ZATAZ</source>
     <pubDate>Thu, 24 Dec 2026 16:33:58 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Maty : près de deux millions de personnes ciblées par une fuite présumée</title>
-    <link>https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/</link>
-    <description>Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty.
-Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 24 Dec 2026 16:12:01 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
-    <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
-    <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 21:32:30 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?</title>
-    <link>https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/</link>
-    <description>Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires.
-Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 24 Dec 2026 15:46:14 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] MATY : près de 2 millions de clients du bijoutier français en fuite</title>
-    <link>https://www.cyberattaque.org/maty-pres-de-2-millions-de-clients-du-bijoutier-francais-en-fuite/</link>
-    <description>MATY, célèbre enseigne française spécialisée dans la bijouterie et l&amp;#8217;horlogerie, est visée par une revendication de cyberattaque ce...
-L’article MATY : près de 2 millions de clients du bijoutier français en fuite…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 15:22:28 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Pentagon turns to private sector to bolster offensive cyber capabilities</title>
-    <link>https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking</link>
-    <description>The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.</description>
-    <source>The Record</source>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Spendesk victime d’une cyberattaque : les données financières des entreprises menacées</title>
-    <link>https://www.cyberattaque.org/spendesk-victime-dune-cyberattaque-les-donnees-bancaires-et-financieres-des-entreprises-menacees/</link>
-    <description>Spendesk, la licorne française spécialisée dans la gestion des dépenses professionnelles, est victime d’une cyberattaque susceptible d’avoir exposé...
-L’article Spendesk victime d’une cyberattaque : les données…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 14:45:32 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ANTAI : 2,7 millions de contraventions diffusées sur le darkweb</title>
-    <link>https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/</link>
-    <description>Le site officiel de paiement des amendes de l’État français, amendes.gouv.fr, est visé par une revendication de cyberattaque...
-L’article ANTAI : 2,7 millions de contraventions diffusées sur le darkweb est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 14:25:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-    <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
-    <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 19:39:37 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-    <link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
-    <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.
-
-The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 19:36:20 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] KFC Japan warns of data breach affecting up to 17.45 million customers</title>
-    <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
-    <description>KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 24 Dec 2026 09:00:43 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
-    <description>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 24 Dec 2026 08:02:50 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : le ministère de l’Intérieur coupe l’accès mobile aux emails de ses agents</title>
-    <link>https://www.cyberattaque.org/cyberattaque-le-ministere-de-linterieur-coupe-lacces-mobile-aux-emails-de-ses-agents/</link>
-    <description>À la veille de Noël, le ministère de l’Intérieur français fait face à un nouvel incident de cybersécurité....
-L’article Cyberattaque : le ministère de l’Intérieur coupe l’accès mobile aux emails de ses agents est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 11:58:01 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] BNP Paribas : des soupçons de cyberattaque contraignent sa filiale Factor à couper son portail financier</title>
-    <link>https://www.cyberattaque.org/bnp-paribas-des-soupcons-de-cyberattaque-contraignent-sa-filiale-factor-a-couper-son-portail-financier/</link>
-    <description>BNP Paribas Factor, filiale du géant bancaire français spécialisée dans l’affacturage et le financement des entreprises, fait face...
-L’article BNP Paribas : des soupçons de cyberattaque contraignent sa filiale Factor à…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 11:10:31 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Microsoft shares mitigations for unpatched Windows SMB flaw</title>
-    <link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
-    <description>Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 24 Dec 2026 05:50:25 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] MongoDB warns of critical flaw enabling admin password resets</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
-    <description>MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 24 Dec 2026 04:49:51 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Ankama : nouvelle fuite de données chez le créateur de Dofus et Wakfu</title>
-    <link>https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/</link>
-    <description>Nouvel incident de cybersécurité chez Ankama. L’éditeur français de jeux vidéo, notamment connu pour ses licences Dofus et...
-L’article Ankama : nouvelle fuite de données chez le créateur de Dofus et Wakfu est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 24 Dec 2026 09:34:34 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington</title>
-    <link>https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits</link>
-    <description>SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…</description>
-    <source>The Record</source>
-    <pubDate>Thu, 24 Dec 2026 09:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
-    <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
-    <description>Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.
-
-According to…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 14:54:19 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
-    <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
-    <description>Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
-
-The three critical-severity security flaws are listed below -
-
-
- …</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 24 Dec 2026 14:54:16 +0530</pubDate>
   </item>
 </channel>
 </rss>
