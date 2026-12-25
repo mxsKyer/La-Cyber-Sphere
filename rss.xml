@@ -6,6 +6,39 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Nexity : les données des acheteurs de logements dérobées lors d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/</link>
+    <description>Nexity, l&amp;#8217;un des principaux groupes immobiliers français, informe ses clients ce vendredi 25 décembre 2026 d&amp;#8217;une violation de...
+L’article Nexity : les données des acheteurs de logements dérobées lors d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 25 Dec 2026 18:31:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+    <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+    <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 25 Dec 2026 23:58:52 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+    <description>Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+
+It called the loss "a small amount" of corporate cash and said the bug has been…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 25 Dec 2026 22:49:21 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+    <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+    <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+
+The attack goes through the database management tool's PostgreSQL…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 25 Dec 2026 21:23:47 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
     <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
     <description>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]</description>
@@ -114,21 +147,6 @@ The modification, which originally occurred in…</description>
 L’article Dijon : DiviaMobilités confirme le vol de données personnelles des…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Fri, 25 Dec 2026 00:46:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Singapore healthcare data breach impacts 1.1 million people</title>
-    <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
-    <description>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 24 Dec 2026 15:35:45 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] MaQuestionMedicale : une fuite de données revendiquée</title>
-    <link>https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/</link>
-    <description>MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies.
-Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Thu, 24 Dec 2026 16:33:58 +0000</pubDate>
   </item>
 </channel>
 </rss>
