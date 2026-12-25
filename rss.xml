@@ -6,6 +6,14 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Dijon : DiviaMobilités confirme le vol de données personnelles des automobilistes</title>
+    <link>https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/</link>
+    <description>La liste des collectivités touchées par la récente cyberattaque contre les services de gestion du stationnement semble s’allonger....
+L’article Dijon : DiviaMobilités confirme le vol de données personnelles des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 25 Dec 2026 00:46:21 +0000</pubDate>
+  </item>
+  <item>
     <title>[Élevé] Singapore healthcare data breach impacts 1.1 million people</title>
     <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
     <description>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
@@ -209,29 +217,6 @@ L’article Basware piraté : une cyberattaque frappe un géant…</description>
 L’article Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Thu, 24 Dec 2026 05:33:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque chez Eudonet : les annuaires des grandes écoles ciblés</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-eudonet-les-annuaires-des-grandes-ecoles-cibles/</link>
-    <description>Eudonet, éditeur français de logiciels de gestion de la relation client (CRM) spécialisé dans l&amp;#8217;enseignement supérieur, les associations,...
-L’article Cyberattaque chez Eudonet : les annuaires des grandes écoles…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 22:28:12 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] SKEMA Business School : les données des diplômés menacées par une cyberattaque</title>
-    <link>https://www.cyberattaque.org/skema-business-school-les-donnees-des-diplomes-menacees-par-une-cyberattaque/</link>
-    <description>SKEMA Business School, l&amp;#8217;une des principales grandes écoles de commerce françaises, alerte ses anciens élèves à la suite...
-L’article SKEMA Business School : les données des diplômés menacées par une cyberattaque…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 23 Dec 2026 22:26:48 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
-    <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
-    <description>New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 23 Dec 2026 21:25:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
