@@ -6,6 +6,39 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Vol de cartes bancaires : des centaines de sites piégés par des hackers</title>
+    <link>https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/</link>
+    <description>Des boutiques en ligne aux plateformes de règlement des amendes, en passant par les services de paiement des...
+L’article Vol de cartes bancaires : des centaines de sites piégés par des hackers est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 26 Dec 2026 07:40:53 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées</title>
+    <link>https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/</link>
+    <description>Le site officiel de la Ville de La Ciotat, laciotat.com, fait l’objet d’une revendication de cyberattaque publiée le...
+L’article Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 26 Dec 2026 07:23:55 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] jedeviensenseignant.fr : une cyberattaque expose les pièces d’identité des futurs enseignants</title>
+    <link>https://www.cyberattaque.org/jedeviensenseignant-fr-une-cyberattaque-expose-les-pieces-didentite-des-futurs-enseignants/</link>
+    <description>L’Enseignement catholique confirme avoir été victime d’une cyberattaque visant son portail de recrutement JeDeviensEnseignant. Dans un email adressé...
+L’article jedeviensenseignant.fr : une cyberattaque expose les…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 26 Dec 2026 06:52:24 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+    <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+    <description>Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
+
+According to…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 26 Dec 2026 12:16:11 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
     <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
     <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
@@ -77,77 +110,6 @@ L’article L’aéroport de Nice confirme une fuite de données après une cybe
 The result, disclosed this…</description>
     <source>The Hacker News</source>
     <pubDate>Fri, 25 Dec 2026 14:45:38 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Clickeat : les données de près d’un million de clients de restaurants en fuite</title>
-    <link>https://www.cyberattaque.org/clickeat-les-donnees-de-pres-dun-million-de-clients-de-restaurants-en-fuite/</link>
-    <description>Clickeat, une solution française de commande en ligne destinée aux professionnels de la restauration, est visée par une...
-L’article Clickeat : les données de près d’un million de clients de restaurants en fuite est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 08:14:39 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Lyon : une cyberattaque expose les données personnelles des automobilistes</title>
-    <link>https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/</link>
-    <description>La liste des collectivités impactées par une cyberattaque visant les services de gestion du stationnement continue de s’allonger....
-L’article Lyon : une cyberattaque expose les données personnelles des automobilistes…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 07:48:27 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] My Little Box ferme son site après une cyberattaque : les mots de passe de ses clientes compromis</title>
-    <link>https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/</link>
-    <description>My Little Box, célèbre marque française spécialisée dans les coffrets de beauté et lifestyle par abonnement, a été...
-L’article My Little Box ferme son site après une cyberattaque : les mots de passe de ses clientes…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 07:36:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Bemove, filiale du groupe Figaro, touchée par une cyberattaque chez son prestataire de facturation électronique</title>
-    <link>https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/</link>
-    <description>Les répercussions de la cyberattaque contre Basware continuent de s’étendre en France. Bemove, filiale du groupe Figaro spécialisée...
-L’article Bemove, filiale du groupe Figaro, touchée par une cyberattaque chez son…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 07:25:48 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque de Suez : les services en ligne paralysés dans de nombreuses villes</title>
-    <link>https://www.cyberattaque.org/cyberattaque-de-suez-les-services-en-ligne-paralyses-dans-de-nombreuses-villes/</link>
-    <description>Suez, géant français de la gestion de l’eau, de l’assainissement et des déchets, confirme avoir été victime d’une...
-L’article Cyberattaque de Suez : les services en ligne paralysés dans de nombreuses villes est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 07:12:49 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque</title>
-    <link>https://www.cyberattaque.org/les-contamines-montjoie-les-donnees-des-skieurs-menacees-par-une-cyberattaque/</link>
-    <description>La liste des stations de ski touchées par la cyberattaque contre e-Liberty continue de s’allonger. En pleines vacances...
-L’article Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 07:01:41 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-    <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
-    <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 12:23:34 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-    <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-    <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 11:39:38 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
-    <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
-    <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
-
-The modification, which originally occurred in…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 11:16:28 +0530</pubDate>
   </item>
 </channel>
 </rss>
