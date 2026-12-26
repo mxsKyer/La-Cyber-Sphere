@@ -6,6 +6,20 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Critique] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
+    <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+    <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 26 Dec 2026 11:49:38 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
+    <link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
+    <description>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sat, 26 Dec 2026 10:32:34 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
     <link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
     <description>Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…</description>
@@ -86,46 +100,6 @@ According to…</description>
 The five-month-long…</description>
     <source>The Hacker News</source>
     <pubDate>Sat, 26 Dec 2026 03:40:54 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Nexity : les données des acheteurs de logements dérobées lors d’une cyberattaque</title>
-    <link>https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/</link>
-    <description>Nexity, l&amp;#8217;un des principaux groupes immobiliers français, informe ses clients ce vendredi 25 décembre 2026 d&amp;#8217;une violation de...
-L’article Nexity : les données des acheteurs de logements dérobées lors d’une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 18:31:09 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-    <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
-    <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 23:58:52 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-    <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
-    <description>Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
-
-It called the loss "a small amount" of corporate cash and said the bug has been…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 22:49:21 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-    <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
-    <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
-
-The attack goes through the database management tool's PostgreSQL…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 25 Dec 2026 21:23:47 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
-    <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
-    <description>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Fri, 25 Dec 2026 10:21:32 -0500</pubDate>
   </item>
 </channel>
 </rss>
