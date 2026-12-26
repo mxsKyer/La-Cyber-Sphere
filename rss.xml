@@ -6,6 +6,15 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Critique] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
+    <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+    <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
+
+The five-month-long…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 26 Dec 2026 03:40:54 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Nexity : les données des acheteurs de logements dérobées lors d’une cyberattaque</title>
     <link>https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/</link>
     <description>Nexity, l&amp;#8217;un des principaux groupes immobiliers français, informe ses clients ce vendredi 25 décembre 2026 d&amp;#8217;une violation de...
@@ -139,14 +148,6 @@ L’article Les Contamines-Montjoie : les données des skieurs menacées par une
 The modification, which originally occurred in…</description>
     <source>The Hacker News</source>
     <pubDate>Fri, 25 Dec 2026 11:16:28 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Dijon : DiviaMobilités confirme le vol de données personnelles des automobilistes</title>
-    <link>https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/</link>
-    <description>La liste des collectivités touchées par la récente cyberattaque contre les services de gestion du stationnement semble s’allonger....
-L’article Dijon : DiviaMobilités confirme le vol de données personnelles des…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 25 Dec 2026 00:46:21 +0000</pubDate>
   </item>
 </channel>
 </rss>
