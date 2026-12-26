@@ -6,6 +6,14 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Sowell : des clients ciblés par des escrocs après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/</link>
+    <description>Les conséquences de la cyberattaque ayant touché le prestataire de réservation hôtelière D-EDGE continuent de se faire sentir....
+L’article Sowell : des clients ciblés par des escrocs après une cyberattaque est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 26 Dec 2026 22:06:09 +0000</pubDate>
+  </item>
+  <item>
     <title>[Critique] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
     <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
     <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</description>
@@ -91,15 +99,6 @@ L’article jedeviensenseignant.fr : une cyberattaque expose les…</description
 According to…</description>
     <source>The Hacker News</source>
     <pubDate>Sat, 26 Dec 2026 12:16:11 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
-    <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
-    <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
-
-The five-month-long…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 26 Dec 2026 03:40:54 +0530</pubDate>
   </item>
 </channel>
 </rss>
