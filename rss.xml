@@ -6,6 +6,28 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Élevé] Vodafone data breach exposes banking details of some UK customers</title>
+    <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
+    <description>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 27 Dec 2026 11:40:59 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Rogers warns of data breach impacting internet and TV customers</title>
+    <link>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</link>
+    <description>Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Sun, 27 Dec 2026 10:37:46 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque : Mistral AI confirme une intrusion dans Vibe</title>
+    <link>https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/</link>
+    <description>Info exclusive Cyberattaque.org. Mistral AI, le fleuron français de l’intelligence artificielle, a commencé à informer certains de ses...
+L’article Cyberattaque : Mistral AI confirme une intrusion dans Vibe est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 27 Dec 2026 11:42:45 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] HelloFresh confirme une cyberattaque : 12 millions de données revendiquées</title>
     <link>https://www.cyberattaque.org/hellofresh-confirme-une-cyberattaque-12-millions-de-donnees-revendiquee/</link>
     <description>Le géant de la livraison de box repas HelloFresh a confirmé, le 24 décembre 2026, avoir été victime...
@@ -36,51 +58,6 @@ L’article La Poste Mobile : les données de ses clients compromises après une
 L’article Sowell : des clients ciblés par des escrocs après une cyberattaque est apparu…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sat, 26 Dec 2026 22:06:09 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-    <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 26 Dec 2026 11:49:38 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
-    <link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
-    <description>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 26 Dec 2026 10:32:34 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
-    <link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
-    <description>Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Sat, 26 Dec 2026 09:31:40 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Campanile : les données de réservation de ses clients compromises lors d’une cyberattaque</title>
-    <link>https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/</link>
-    <description>La chaîne hôtelière française Campanile est touchée par une cyberattaque affectant son service de consultation des réservations. Dans...
-L’article Campanile : les données de réservation de ses clients compromises lors…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 12:14:13 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Dayuse : ses données volées pour piéger les clients d’hôtel sur WhatsApp</title>
-    <link>https://www.cyberattaque.org/dayuse-ses-donnees-volees-pour-pieger-les-clients-dhotel-sur-whatsapp/</link>
-    <description>La plateforme française Dayuse, spécialisée dans la réservation de chambres d’hôtel en journée, est confrontée à une cyberattaque...
-L’article Dayuse : ses données volées pour piéger les clients d’hôtel sur WhatsApp est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 12:07:01 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Agirc-Arrco : le site inaccessible depuis plusieurs jours</title>
-    <link>https://www.cyberattaque.org/agirc-arrco-site-inaccessible-cyberattaque/</link>
-    <description>Depuis plusieurs jours, les services numériques de l’Agirc-Arrco connaissent d’importantes perturbations. Ce samedi 26 décembre 2026, de nombreux...
-L’article Agirc-Arrco : le site inaccessible depuis plusieurs jours…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 11:22:05 +0000</pubDate>
   </item>
 </channel>
 </rss>
