@@ -6,6 +6,30 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] HelloFresh confirme une cyberattaque : 12 millions de données revendiquées</title>
+    <link>https://www.cyberattaque.org/hellofresh-confirme-une-cyberattaque-12-millions-de-donnees-revendiquee/</link>
+    <description>Le géant de la livraison de box repas HelloFresh a confirmé, le 24 décembre 2026, avoir été victime...
+L’article HelloFresh confirme une cyberattaque : 12 millions de données revendiquées est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 27 Dec 2026 07:21:55 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes</title>
+    <link>https://www.cyberattaque.org/yachts-de-luxe-cyberattaque-monaco-cote-azure/</link>
+    <description>Longtemps considérés comme des refuges à l’abri des regards, les yachts de luxe deviennent des cibles privilégiées pour...
+L’article Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes est apparu…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 27 Dec 2026 07:02:07 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] La Poste Mobile : les données de ses clients compromises après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/</link>
+    <description>Les conséquences de la cyberattaque visant l’éditeur français de logiciels logistiques Infflux continuent de se préciser. Après Linvosges,...
+L’article La Poste Mobile : les données de ses clients compromises après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sun, 27 Dec 2026 06:28:20 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Sowell : des clients ciblés par des escrocs après une cyberattaque</title>
     <link>https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/</link>
     <description>Les conséquences de la cyberattaque ayant touché le prestataire de réservation hôtelière D-EDGE continuent de se faire sentir....
@@ -57,48 +81,6 @@ L’article Dayuse : ses données volées pour piéger les clients d’hôtel su
 L’article Agirc-Arrco : le site inaccessible depuis plusieurs jours…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sat, 26 Dec 2026 11:22:05 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
-    <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
-    <description>Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
-
-The incident,…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 26 Dec 2026 14:17:44 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Vol de cartes bancaires : des centaines de sites piégés par des hackers</title>
-    <link>https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/</link>
-    <description>Des boutiques en ligne aux plateformes de règlement des amendes, en passant par les services de paiement des...
-L’article Vol de cartes bancaires : des centaines de sites piégés par des hackers est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 07:40:53 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées</title>
-    <link>https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/</link>
-    <description>Le site officiel de la Ville de La Ciotat, laciotat.com, fait l’objet d’une revendication de cyberattaque publiée le...
-L’article Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 07:23:55 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] jedeviensenseignant.fr : une cyberattaque expose les pièces d’identité des futurs enseignants</title>
-    <link>https://www.cyberattaque.org/jedeviensenseignant-fr-une-cyberattaque-expose-les-pieces-didentite-des-futurs-enseignants/</link>
-    <description>L’Enseignement catholique confirme avoir été victime d’une cyberattaque visant son portail de recrutement JeDeviensEnseignant. Dans un email adressé...
-L’article jedeviensenseignant.fr : une cyberattaque expose les…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sat, 26 Dec 2026 06:52:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
-    <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
-    <description>Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
-
-According to…</description>
-    <source>The Hacker News</source>
-    <pubDate>Sat, 26 Dec 2026 12:16:11 +0530</pubDate>
   </item>
 </channel>
 </rss>
