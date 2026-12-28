@@ -6,6 +6,95 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Critique] Halo2Shell : une faille critique contraint Halo à couper sa plateforme</title>
+    <link>https://www.cyberattaque.org/halo2shell-une-faille-critique-contraint-halo-a-couper-sa-plateforme/</link>
+    <description>En pleine période de fêtes, l&amp;#8217;éditeur britannique Halo Service Solutions a pris la décision radicale de mettre hors...
+L’article Halo2Shell : une faille critique contraint Halo à couper sa plateforme est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 08:51:08 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Suisse : la ville de Lausanne visée par une revendication de cyberattaque</title>
+    <link>https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/</link>
+    <description>Capitale du canton de Vaud et quatrième plus grande ville de Suisse, Lausanne figure désormais parmi les cibles...
+L’article Suisse : la ville de Lausanne visée par une revendication de cyberattaque est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 07:10:01 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de hackers</title>
+    <link>https://www.cyberattaque.org/le-prestataire-informatique-xefi-dans-le-viseur-dun-nouveau-groupe-de-hackers/</link>
+    <description>Spécialisé dans l’infogérance, la cybersécurité et l’hébergement de données des entreprises, le groupe français XEFI est visé par...
+L’article Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 07:04:54 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Dataiku : l’IA française confrontée à une nouvelle cyberattaque</title>
+    <link>https://www.cyberattaque.org/dataiku-lia-francaise-confrontee-a-une-nouvelle-cyberattaque/</link>
+    <description>Quelques jours après Mistral AI, une autre figure majeure de l&amp;#8217;intelligence artificielle française confirme avoir subi une cyberattaque....
+L’article Dataiku : l’IA française confrontée à une nouvelle cyberattaque…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 06:49:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Pexip : une faille critique dans un logiciel de visioconférence utilisé par des banques et administrations françaises</title>
+    <link>https://www.cyberattaque.org/pexip-faille-critique-cve-2026-138599/</link>
+    <description>Spécialisé dans les solutions de visioconférence sécurisée, l&amp;#8217;éditeur norvégien Pexip accompagne de nombreuses entreprises et administrations dans la...
+L’article Pexip : une faille critique dans un logiciel de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 06:24:22 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Twimmo : 1,2 million de données immobilières en fuite</title>
+    <link>https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/</link>
+    <description>Créée en 2008 et installée à Antibes, dans les Alpes-Maritimes, Twimmo développe des logiciels de gestion destinés aux...
+L’article Twimmo : 1,2 million de données immobilières en fuite est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 05:54:45 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
+    <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+    <description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 28 Dec 2026 11:16:55 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+    <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+    <description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
+
+The sandboxes are temporary cloud workspaces where…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 28 Dec 2026 10:04:56 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
+    <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+    <description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
+
+The fixed releases, 5.19.13…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 28 Dec 2026 09:46:20 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
+    <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+    <description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 28 Dec 2026 09:19:24 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+    <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+    <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
+
+The editor's strict…</description>
+    <source>The Hacker News</source>
+    <pubDate>Mon, 28 Dec 2026 08:34:29 +0530</pubDate>
+  </item>
+  <item>
     <title>[Élevé] Vodafone data breach exposes banking details of some UK customers</title>
     <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
     <description>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</description>
@@ -26,30 +115,6 @@
 L’article Cyberattaque : Mistral AI confirme une intrusion dans Vibe est apparu…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Sun, 27 Dec 2026 11:42:45 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] HelloFresh confirme une cyberattaque : 12 millions de données revendiquées</title>
-    <link>https://www.cyberattaque.org/hellofresh-confirme-une-cyberattaque-12-millions-de-donnees-revendiquee/</link>
-    <description>Le géant de la livraison de box repas HelloFresh a confirmé, le 24 décembre 2026, avoir été victime...
-L’article HelloFresh confirme une cyberattaque : 12 millions de données revendiquées est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 27 Dec 2026 07:21:55 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes</title>
-    <link>https://www.cyberattaque.org/yachts-de-luxe-cyberattaque-monaco-cote-azure/</link>
-    <description>Longtemps considérés comme des refuges à l’abri des regards, les yachts de luxe deviennent des cibles privilégiées pour...
-L’article Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 27 Dec 2026 07:02:07 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] La Poste Mobile : les données de ses clients compromises après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/</link>
-    <description>Les conséquences de la cyberattaque visant l’éditeur français de logiciels logistiques Infflux continuent de se préciser. Après Linvosges,...
-L’article La Poste Mobile : les données de ses clients compromises après une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Sun, 27 Dec 2026 06:28:20 +0000</pubDate>
   </item>
 </channel>
 </rss>
