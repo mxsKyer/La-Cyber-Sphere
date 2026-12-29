@@ -6,6 +6,190 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Cyberattaques bancaires : ZATAZ lance son observatoire</title>
+    <link>https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/</link>
+    <description>Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique.
+Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur…</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 12:02:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Grand Orient de France : le pirate présumé face aux juges</title>
+    <link>https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/</link>
+    <description>Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier.
+Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur…</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 10:57:58 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Microsoft Defender fails to block malicious sites on iPhones</title>
+    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/</link>
+    <description>Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 05:56:50 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cadastre piraté : 81 millions de lignes de données en vente</title>
+    <link>https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/</link>
+    <description>Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes.
+Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 10:23:17 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Onefield : des données financières et accords confidentiels volés après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/onefield-des-donnees-financieres-et-accords-confidentiels-voles-apres-une-cyberattaque/</link>
+    <description>Spécialisé dans le déploiement d&amp;#8217;infrastructures de télécommunications, l&amp;#8217;installation de compteurs intelligents et de bornes de recharge pour véhicules...
+L’article Onefield : des données financières et…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 09:40:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] CISA confirms SonicWall auth bypass now exploited in attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</link>
+    <description>The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 04:16:32 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Citrix discloses breach, urges customers to rotate credentials</title>
+    <link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</link>
+    <description>Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 03:14:58 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Suisse : l’enseigne LANDI confirme une fuite de données après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/suisse-lenseigne-landi-confirme-une-fuite-de-donnees-apres-une-cyberattaque/</link>
+    <description>Importante enseigne suisse de distribution spécialisée dans le jardinage, le bricolage, l’agriculture et les équipements de la maison,...
+L’article Suisse : l’enseigne LANDI confirme une fuite de données après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 08:05:08 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+    <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-81735 (CVSS score:…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 13:20:25 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque contre Ansible Galaxy : des milliers d’entreprises en danger</title>
+    <link>https://www.cyberattaque.org/cyberattaque-contre-ansible-galaxy-une-menace-pour-les-infrastructures-informatiques-du-monde-entier/</link>
+    <description>L’une des principales plateformes de distribution de logiciels destinés à l’automatisation des infrastructures informatiques a été compromise. Le...
+L’article Cyberattaque contre Ansible Galaxy : des milliers…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 06:53:22 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Une faille critique de mailcow permet aux hackers d’accéder à toutes les boîtes email d’un serveur</title>
+    <link>https://www.cyberattaque.org/une-faille-critique-de-mailcow-permet-aux-hackers-dacceder-a-toutes-les-boites-email-dun-serveur/</link>
+    <description>Une importante alerte de sécurité concerne les entreprises et les hébergeurs utilisant mailcow, une solution open source permettant...
+L’article Une faille critique de mailcow permet aux hackers d’accéder à toutes les…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 06:23:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Deloitte visé par une nouvelle revendication de cyberattaque</title>
+    <link>https://www.cyberattaque.org/deloitte-vise-par-une-nouvelle-revendication-de-cyberattaque/</link>
+    <description>Moins de trois semaines après avoir confirmé une cyberattaque ayant compromis les données personnelles et bancaires de ses...
+L’article Deloitte visé par une nouvelle revendication de cyberattaque est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:56:51 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Vision Intérim : un hacker revendique le vol de 376 000 documents d’intérimaires</title>
+    <link>https://www.cyberattaque.org/vision-interim-un-hacker-revendique-le-vol-de-376-000-documents-dinterimaires/</link>
+    <description>Les données personnelles de milliers de travailleurs intérimaires français pourraient être compromises. Ce lundi 28 décembre 2026, un...
+L’article Vision Intérim : un hacker revendique le vol de 376 000 documents…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:47:59 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Simulassur : des dossiers de prêts immobiliers compromis lors d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/simulassur-des-dossiers-de-prets-immobiliers-compromis-lors-dune-cyberattaque/</link>
+    <description>Le périmètre de la cyberattaque ayant touché le groupe Magnolia se précise. Simulassur.fr, sa plateforme d’assurance emprunteur destinée...
+L’article Simulassur : des dossiers de prêts immobiliers compromis lors d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:35:42 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Campus France confirme une fuite de données sur son réseau de 687 000 étudiants et diplômés</title>
+    <link>https://www.cyberattaque.org/campus-france-alumni-cyberattaque/</link>
+    <description>Campus France est de nouveau confronté à une fuite de données personnelles. Ce lundi 28 décembre 2026, l&amp;#8217;établissement...
+L’article Campus France confirme une fuite de données sur son réseau de 687 000 étudiants…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:24:05 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque contre la Grande Loge de France : près de 38 000 documents maçonniques en fuite</title>
+    <link>https://www.cyberattaque.org/cyberattaque-contre-la-grande-loge-de-france-pres-de-38-000-documents-maconniques-en-fuite/</link>
+    <description>La franc-maçonnerie française de nouveau dans le viseur des cybercriminels. La Grande Loge de France (GLDF), l&amp;#8217;une des...
+L’article Cyberattaque contre la Grande Loge de France : près de 38 000 documents…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:15:22 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Au Fil d’Emma : une base de 66 000 données clients diffusée sur le darkweb</title>
+    <link>https://www.cyberattaque.org/au-fil-demma-une-base-de-66-000-donnees-clients-diffusee-sur-le-darkweb/</link>
+    <description>Au Fil d&amp;#8217;Emma, une entreprise française spécialisée dans la vente de tissus, de matériel de couture et de...
+L’article Au Fil d’Emma : une base de 66 000 données clients diffusée sur le darkweb est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 05:03:55 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+    <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+    <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.
+
+"Exploitation of the zero-day…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 09:48:04 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+    <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+    <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.
+
+A test build released on Sunday still carries that…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 09:37:44 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+    <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+    <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.
+
+The theft affected some customers,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 09:18:40 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
+    <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+    <description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.
+
+The updates,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 09:06:54 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] What Happens When Security Teams Give AI a Goal Instead of a Task</title>
+    <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
+    <description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 08:48:00 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+    <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+    <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 08:47:05 +0530</pubDate>
+  </item>
+  <item>
     <title>[Critique] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
     <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
     <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
@@ -209,94 +393,6 @@ Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est appa
     <description>Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Mon, 28 Dec 2026 07:23:41 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le quotidien suisse Le Temps confirme une cyberattaque</title>
-    <link>https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/</link>
-    <description>Info cyberattaque.org. Le Temps, l’un des principaux quotidiens de Suisse romande, a été victime d’une cyberattaque visant son...
-L’article Le quotidien suisse Le Temps confirme une cyberattaque est apparu en premier…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 12:07:35 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Halo2Shell : une faille critique contraint Halo à couper sa plateforme</title>
-    <link>https://www.cyberattaque.org/halo2shell-une-faille-critique-contraint-halo-a-couper-sa-plateforme/</link>
-    <description>En pleine période de fêtes, l&amp;#8217;éditeur britannique Halo Service Solutions a pris la décision radicale de mettre hors...
-L’article Halo2Shell : une faille critique contraint Halo à couper sa plateforme est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 08:51:08 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Suisse : la ville de Lausanne visée par une revendication de cyberattaque</title>
-    <link>https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/</link>
-    <description>Capitale du canton de Vaud et quatrième plus grande ville de Suisse, Lausanne figure désormais parmi les cibles...
-L’article Suisse : la ville de Lausanne visée par une revendication de cyberattaque est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 07:10:01 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de hackers</title>
-    <link>https://www.cyberattaque.org/le-prestataire-informatique-xefi-dans-le-viseur-dun-nouveau-groupe-de-hackers/</link>
-    <description>Spécialisé dans l’infogérance, la cybersécurité et l’hébergement de données des entreprises, le groupe français XEFI est visé par...
-L’article Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 07:04:54 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Dataiku : l’IA française confrontée à une nouvelle cyberattaque</title>
-    <link>https://www.cyberattaque.org/dataiku-lia-francaise-confrontee-a-une-nouvelle-cyberattaque/</link>
-    <description>Quelques jours après Mistral AI, une autre figure majeure de l&amp;#8217;intelligence artificielle française confirme avoir subi une cyberattaque....
-L’article Dataiku : l’IA française confrontée à une nouvelle cyberattaque…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 06:49:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Pexip : une faille critique dans un logiciel de visioconférence utilisé par des banques et administrations françaises</title>
-    <link>https://www.cyberattaque.org/pexip-faille-critique-cve-2026-138599/</link>
-    <description>Spécialisé dans les solutions de visioconférence sécurisée, l&amp;#8217;éditeur norvégien Pexip accompagne de nombreuses entreprises et administrations dans la...
-L’article Pexip : une faille critique dans un logiciel de…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 06:24:22 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Twimmo : 1,2 million de données immobilières en fuite</title>
-    <link>https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/</link>
-    <description>Créée en 2008 et installée à Antibes, dans les Alpes-Maritimes, Twimmo développe des logiciels de gestion destinés aux...
-L’article Twimmo : 1,2 million de données immobilières en fuite est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 05:54:45 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
-    <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
-    <description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 11:16:55 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
-    <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
-    <description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
-
-The sandboxes are temporary cloud workspaces where…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 10:04:56 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
-    <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
-    <description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
-
-The fixed releases, 5.19.13…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 09:46:20 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
-    <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
-    <description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 09:19:24 +0530</pubDate>
   </item>
 </channel>
 </rss>
