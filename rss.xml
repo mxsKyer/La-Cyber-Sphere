@@ -6,6 +6,61 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Critique] mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+    <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+    <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
+
+The bug…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 08:31:25 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Mr.Bricolage : les habitudes d’achat de ses clients exposées lors d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/mr-bricolage-les-habitudes-dachat-de-ses-clients-exposees-lors-dune-cyberattaque/</link>
+    <description>Le secteur français de la grande distribution continue d’être frappé par les cyberattaques. Mr.Bricolage informe ses clients d’une...
+L’article Mr.Bricolage : les habitudes d’achat de ses clients exposées lors d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 00:24:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque : Sephora confirme une fuite de données concernant ses clients français</title>
+    <link>https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/</link>
+    <description>Sephora, le géant français de la parfumerie et des cosmétiques appartenant au groupe LVMH, informe une partie de...
+L’article Cyberattaque : Sephora confirme une fuite de données concernant ses clients français est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 23:22:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Japan suspends some online services after My Number Portal breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
+    <description>Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 28 Dec 2026 17:51:08 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Magnolia.fr confirme une cyberattaque : des dossiers d’assurance de prêts immobiliers compromis</title>
+    <link>https://www.cyberattaque.org/magnolia-fr-confirme-une-cyberattaque-des-dossiers-dassurance-de-prets-immobiliers-compromis/</link>
+    <description>Magnolia.fr, l’un des principaux courtiers français spécialisés dans l’assurance emprunteur en ligne, informe ses clients d’une cyberattaque détectée...
+L’article Magnolia.fr confirme une cyberattaque : des dossiers…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 22:16:51 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Blackboard confirms security breach behind global LMS outage</title>
+    <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+    <description>Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Mon, 28 Dec 2026 16:37:41 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le cadastre français de nouveau piraté : Bercy confirme un vol de données</title>
+    <link>https://www.cyberattaque.org/le-cadastre-francais-de-nouveau-pirate-bercy-confirme-un-vol-de-donnees/</link>
+    <description>Moins de trois semaines après la mise en demeure de la Direction générale des finances publiques (DGFiP) par...
+L’article Le cadastre français de nouveau piraté : Bercy confirme un vol de données est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Mon, 28 Dec 2026 20:40:00 +0000</pubDate>
+  </item>
+  <item>
     <title>[Critique] HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
     <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
     <description>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]</description>
@@ -242,36 +297,6 @@ The fixed releases, 5.19.13…</description>
     <description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security…</description>
     <source>The Hacker News</source>
     <pubDate>Mon, 28 Dec 2026 09:19:24 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
-    <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
-    <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
-
-The editor's strict…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 08:34:29 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-155261 — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261</link>
-    <description>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-28</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968</link>
-    <description>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-28</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654</link>
-    <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-28</pubDate>
   </item>
 </channel>
 </rss>
