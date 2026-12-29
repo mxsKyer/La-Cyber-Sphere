@@ -6,6 +6,225 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
+    <link>https://therecord.media/playstation-privacy-policy-ai</link>
+    <description>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 19:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers exploit critical RCE flaw in ByteDance AI agent</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
+    <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 14:17:32 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Gemini : du code de Google dérobé lors d’une cyberattaque</title>
+    <link>https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/</link>
+    <description>Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests.
+Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 18:39:22 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] France Alumni victime d’un vol de données personnelles</title>
+    <link>https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/</link>
+    <description>France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis.
+Cet article France Alumni victime d&amp;rsquo;un vol de données personnelles est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 18:29:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque : Monoprix alerte les clients de son programme de fidélité</title>
+    <link>https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/</link>
+    <description>Monoprix, enseigne majeure de la grande distribution française et filiale du groupe Casino, est à son tour confrontée...
+L’article Cyberattaque : Monoprix alerte les clients de son programme de fidélité est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 18:18:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Akatsuki Cyber Team : dans les coulisses d’un pirate</title>
+    <link>https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/</link>
+    <description>Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF.
+Cet article Akatsuki Cyber Team : dans les coulisses d&amp;rsquo;un pirate est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 17:15:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google confirme une cyberattaque contre son IA Gemini</title>
+    <link>https://www.cyberattaque.org/google-frappe-par-une-cyberattaque-du-code-de-deux-de-ses-ia-gemini-derobe/</link>
+    <description>Même les géants de l’intelligence artificielle ne sont plus épargnés. Ce mardi 29 décembre 2026, Google a confirmé...
+L’article Google confirme une cyberattaque contre son IA Gemini est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 16:59:10 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</title>
+    <link>https://therecord.media/starlink-hack-vienna-students</link>
+    <description>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 16:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Virtual Regatta : le jeu officiel du Vendée Globe confirme une cyberattaque</title>
+    <link>https://www.cyberattaque.org/virtual-regatta-le-jeu-officiel-du-vendee-globe-confirme-une-cyberattaque/</link>
+    <description>Créé en 2006, Virtual Regatta s’est imposé comme la référence mondiale de la simulation de courses à la...
+L’article Virtual Regatta : le jeu officiel du Vendée Globe confirme une cyberattaque est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 16:32:43 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Wyoming declares state of emergency after flood of cyberattacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
+    <description>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 11:32:43 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+    <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+    <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
+
+The cyber intrusion, which…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 21:41:48 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
+    <link>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</link>
+    <description>Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.
+
+In a statement posted today,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 21:41:45 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough</title>
+    <link>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</link>
+    <description>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.
+
+The flaw can allow…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 21:37:53 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] Testing environment for two AI models penetrated by attacker, Google says</title>
+    <link>https://therecord.media/google-gemini-cyberattack-ai</link>
+    <description>A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Canal+ alerte ses abonnés après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/canal-alerte-ses-abonnes-apres-une-cyberattaque/</link>
+    <description>Les conséquences de la cyberattaque contre Isoskèle, filiale du groupe La Poste, continuent de s’étendre. Cette fois, c’est...
+L’article Canal+ alerte ses abonnés après une cyberattaque est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 15:39:52 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Google confirms hackers stole Gemini 4 AI model code in breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
+    <description>Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 10:00:16 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Euroguitar : les coordonnées des clients dérobés après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/euroguitar-les-coordonnees-des-clients-derobes-apres-une-cyberattaque/</link>
+    <description>Spécialisée dans la vente d&amp;#8217;instruments de musique et de matériel audio, l&amp;#8217;enseigne française Euroguitar informe ses clients d&amp;#8217;une...
+L’article Euroguitar : les coordonnées des clients dérobés après…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 14:45:58 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hidden Claude Code data collector used on less than 10% of users</title>
+    <link>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</link>
+    <description>Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 09:43:10 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque contre les Crous : les données de 32 000 étudiants dérobées</title>
+    <link>https://www.cyberattaque.org/cyberattaque-contre-les-crous-les-donnees-de-32-000-etudiants-derobees/</link>
+    <description>Révélation cyberattaque.org : neuf mois après une importante cyberattaque ayant touché 774 000 personnes, le réseau des Crous...
+L’article Cyberattaque contre les Crous : les données de 32 000 étudiants dérobées est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 14:30:35 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Citrix says breach exposed customers’ device management credentials</title>
+    <link>https://therecord.media/citrix-cyberattack-breach-cloud</link>
+    <description>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 13:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</title>
+    <link>https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</link>
+    <description>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily…</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 13:27:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés</title>
+    <link>https://www.cyberattaque.org/cyberattaque-chez-abo-online-les-abonnes-de-magazines-jeunesse-exposes/</link>
+    <description>Spécialisée dans la vente de magazines jeunesse et les abonnements à la presse, la plateforme Abo-Online informe ses...
+L’article Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 13:09:07 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Oneytrust : le spécialiste français de la lutte contre la fraude victime d’une cyberattaque</title>
+    <link>https://www.cyberattaque.org/oneytrust-le-specialiste-francais-de-la-lutte-contre-la-fraude-victime-dun-vol-de-donnees/</link>
+    <description>Spécialisée dans la lutte contre la fraude en ligne et la vérification des identités numériques, Oneytrust, filiale d’Oney...
+L’article Oneytrust : le spécialiste français de la lutte contre la fraude victime d’une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 12:58:48 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</title>
+    <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
+    <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
+
+The…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 18:16:39 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
+    <link>https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</link>
+    <description>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
+
+The vulnerability, which does not have a CVE…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 18:01:15 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Red Hat takes Ansible Galaxy offline following security breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</link>
+    <description>Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 07:28:42 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] A Defensive Framework to Mitigate Agentic Attacks</title>
+    <link>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</link>
+    <description>The intrusion attack no longer needs a person
+
+Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 17:45:11 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
+    <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket…</description>
+    <source>The Hacker News</source>
+    <pubDate>Tue, 29 Dec 2026 17:33:05 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Cyberattaques bancaires : ZATAZ lance son observatoire</title>
     <link>https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/</link>
     <description>Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique.
@@ -207,6 +426,34 @@ L’article Mr.Bricolage : les habitudes d’achat de ses clients exposées lors
     <pubDate>Tue, 29 Dec 2026 00:24:00 +0000</pubDate>
   </item>
   <item>
+    <title>[Critique] CVE-2026-149358 — CAREL boss Supervisors Use of Weak Credentials Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358</link>
+    <description>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-29</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175</link>
+    <description>Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-29</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-52728 — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728</link>
+    <description>pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-29</pubDate>
+  </item>
+  <item>
+    <title>[Critique] CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211</link>
+    <description>Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-29</pubDate>
+  </item>
+  <item>
     <title>[Élevé] Cyberattaque : Sephora confirme une fuite de données concernant ses clients français</title>
     <link>https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/</link>
     <description>Sephora, le géant français de la parfumerie et des cosmétiques appartenant au groupe LVMH, informe une partie de...
@@ -243,156 +490,6 @@ L’article Magnolia.fr confirme une cyberattaque : des dossiers…</description
 L’article Le cadastre français de nouveau piraté : Bercy confirme un vol de données est apparu en premier…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Mon, 28 Dec 2026 20:40:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
-    <description>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 14:59:35 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] University of Arizona delays classes after cyberattack</title>
-    <link>https://therecord.media/arizona-cyberattack-university-ai</link>
-    <description>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 28 Dec 2026 19:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Cyberattack disrupts access to hundreds of scientific journals</title>
-    <link>https://therecord.media/cyberattack-disrupts-access-to-science-journals</link>
-    <description>Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 28 Dec 2026 18:59:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
-    <link>https://therecord.media/cyberattack-targets-hamburg-hacker-conference</link>
-    <description>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 28 Dec 2026 17:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Avantages Jeunes : 1,8 million de fiches revendiquées</title>
-    <link>https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/</link>
-    <description>Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs.
-Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 28 Dec 2026 17:02:42 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
-    <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
-    <description>Cover up the first half of a few stories this week and try to guess how the attackers got in.
-
-Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 22:30:39 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Wasp : un nouveau groupe de rançonneurs entre en scène</title>
-    <link>https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/</link>
-    <description>Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI.
-Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 28 Dec 2026 16:45:14 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Coinbase confirms security incident after $84 million stolen on Christmas Day</title>
-    <link>https://therecord.media/coinbase-crypto-theft-cyberattack</link>
-    <description>Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.</description>
-    <source>The Record</source>
-    <pubDate>Mon, 28 Dec 2026 16:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
-    <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
-    <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 21:57:40 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
-    <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
-    <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.
-
-The incident, which took…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 21:39:24 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo</title>
-    <link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
-    <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).
-
-The malware…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 21:34:50 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Coinbase piraté, 45 millions de données à vendre</title>
-    <link>https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/</link>
-    <description>Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance.
-Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 28 Dec 2026 15:58:04 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
-    <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
-    <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves…</description>
-    <source>The Hacker News</source>
-    <pubDate>Mon, 28 Dec 2026 21:17:05 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mistral AI discloses breach, asks users to rotate credentials</title>
-    <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
-    <description>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 10:45:22 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : les aéroports de la Côte d’Azur touchés</title>
-    <link>https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/</link>
-    <description>Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients.
-Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur…</description>
-    <source>ZATAZ</source>
-    <pubDate>Mon, 28 Dec 2026 15:28:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Anthropic removes Claude app system scanner after privacy backlash</title>
-    <link>https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</link>
-    <description>Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 10:23:54 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Critique] French law firm whose clients include Telegram’s Durov confirms cyberattack</title>
-    <link>https://therecord.media/france-cyberattack-ransomware-anubis</link>
-    <description>A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group…</description>
-    <source>The Record</source>
-    <pubDate>Mon, 28 Dec 2026 14:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft to disable Exchange Online basic auth by default in January</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/</link>
-    <description>Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 09:39:18 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Microsoft Teams now lets admins block custom file extensions</title>
-    <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</link>
-    <description>Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 08:28:56 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Academic publishing giant Springer Nature hit by cyberattack</title>
-    <link>https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/</link>
-    <description>Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 07:23:41 -0500</pubDate>
   </item>
 </channel>
 </rss>
