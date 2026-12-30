@@ -6,6 +6,83 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Guerre des forums pirates : DarkForums pris pour cible</title>
+    <link>https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/</link>
+    <description>Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques.
+Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Wed, 30 Dec 2026 01:04:29 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] LEAKED.CX ferme après le vol de sa base de données</title>
+    <link>https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/</link>
+    <description>LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données.
+Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Wed, 30 Dec 2026 00:27:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] TikTok Hunter, l’étrange chasse aux dollars</title>
+    <link>https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/</link>
+    <description>TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€.
+Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Wed, 30 Dec 2026 00:19:01 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Crypto.com, 2,9 millions d’adresses électroniques à vendre</title>
+    <link>https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/</link>
+    <description>Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing.
+Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Wed, 30 Dec 2026 00:06:24 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] GTA 6 : un kit d’arnaque informatique vendu 200 dollars</title>
+    <link>https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/</link>
+    <description>GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web.
+Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM.</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 23:45:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Voided : un pirate pirate des pirates et vol 14 435 comptes</title>
+    <link>https://www.zataz.com/voided/</link>
+    <description>Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate !
+Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en…</description>
+    <source>ZATAZ</source>
+    <pubDate>Tue, 29 Dec 2026 23:35:51 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Happy 17th Birthday to KrebsOnSecurity.com</title>
+    <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+    <description>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…</description>
+    <source>Krebs on Security</source>
+    <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Faille critique : ASUS demande de ne plus utiliser 239 modèles d’ordinateurs</title>
+    <link>https://www.cyberattaque.org/asus-faille-securite-239-ordinateurs-portables-cve-2026-137719/</link>
+    <description>Le constructeur informatique taïwanais ASUS vient de prendre une décision radicale face à la découverte d&amp;#8217;une vulnérabilité informatique...
+L’article Faille critique : ASUS demande de ne plus utiliser 239 modèles…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Tue, 29 Dec 2026 22:59:19 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
+    <link>https://therecord.media/wyoming-state-government-cyberattacks</link>
+    <description>The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”</description>
+    <source>The Record</source>
+    <pubDate>Tue, 29 Dec 2026 21:19:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Critique] PaperCut patches seven flaws exploited in zero-day attacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+    <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Tue, 29 Dec 2026 15:36:45 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
     <link>https://therecord.media/playstation-privacy-policy-ai</link>
     <description>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</description>
@@ -416,80 +493,6 @@ The updates,…</description>
 The bug…</description>
     <source>The Hacker News</source>
     <pubDate>Tue, 29 Dec 2026 08:31:25 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Mr.Bricolage : les habitudes d’achat de ses clients exposées lors d’une cyberattaque</title>
-    <link>https://www.cyberattaque.org/mr-bricolage-les-habitudes-dachat-de-ses-clients-exposees-lors-dune-cyberattaque/</link>
-    <description>Le secteur français de la grande distribution continue d’être frappé par les cyberattaques. Mr.Bricolage informe ses clients d’une...
-L’article Mr.Bricolage : les habitudes d’achat de ses clients exposées lors d’une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 29 Dec 2026 00:24:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-149358 — CAREL boss Supervisors Use of Weak Credentials Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358</link>
-    <description>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-29</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175</link>
-    <description>Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-29</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-52728 — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728</link>
-    <description>pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-29</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211</link>
-    <description>Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-29</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque : Sephora confirme une fuite de données concernant ses clients français</title>
-    <link>https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/</link>
-    <description>Sephora, le géant français de la parfumerie et des cosmétiques appartenant au groupe LVMH, informe une partie de...
-L’article Cyberattaque : Sephora confirme une fuite de données concernant ses clients français est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 23:22:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Japan suspends some online services after My Number Portal breach</title>
-    <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
-    <description>Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 17:51:08 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Magnolia.fr confirme une cyberattaque : des dossiers d’assurance de prêts immobiliers compromis</title>
-    <link>https://www.cyberattaque.org/magnolia-fr-confirme-une-cyberattaque-des-dossiers-dassurance-de-prets-immobiliers-compromis/</link>
-    <description>Magnolia.fr, l’un des principaux courtiers français spécialisés dans l’assurance emprunteur en ligne, informe ses clients d’une cyberattaque détectée...
-L’article Magnolia.fr confirme une cyberattaque : des dossiers…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 22:16:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Blackboard confirms security breach behind global LMS outage</title>
-    <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
-    <description>Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Mon, 28 Dec 2026 16:37:41 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le cadastre français de nouveau piraté : Bercy confirme un vol de données</title>
-    <link>https://www.cyberattaque.org/le-cadastre-francais-de-nouveau-pirate-bercy-confirme-un-vol-de-donnees/</link>
-    <description>Moins de trois semaines après la mise en demeure de la Direction générale des finances publiques (DGFiP) par...
-L’article Le cadastre français de nouveau piraté : Bercy confirme un vol de données est apparu en premier…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Mon, 28 Dec 2026 20:40:00 +0000</pubDate>
   </item>
 </channel>
 </rss>
