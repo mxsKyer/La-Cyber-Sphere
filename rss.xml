@@ -6,6 +6,82 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Intelligence and security agencies specify four cryptologic algorithms that need attention now</title>
+    <link>https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades</link>
+    <description>The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Snap to pay $350 million and make sweeping changes in deal over child safety harms</title>
+    <link>https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement</link>
+    <description>A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 30 Dec 2026 20:52:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Zoho : des hackers accèdent aux données de facturation des clients après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/zoho-des-hackers-accedent-aux-donnees-de-facturation-des-clients-apres-une-cyberattaque/</link>
+    <description>Éditeur indien de logiciels professionnels, notamment connu pour ses solutions de gestion de la relation client (CRM), de...
+L’article Zoho : des hackers accèdent aux données de facturation des clients après une…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 20:12:44 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque : l’École de Navigation Française découvre des fichiers suspects datant de 2018</title>
+    <link>https://www.cyberattaque.org/permis-bateau-cyberattaque-lecole-de-navigation-francaise-decouvre-des-fichiers-suspects-datant-de-2018/</link>
+    <description>Exclu cyberattaque.org. Spécialisée dans la formation des candidats au permis bateau, l’École de Navigation Française (ENF Paris) informe...
+L’article Cyberattaque : l’École de Navigation Française découvre des fichiers…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 20:04:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Rhode Island cancels New Year court dates after cyberattack</title>
+    <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
+    <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.</description>
+    <source>The Record</source>
+    <pubDate>Wed, 30 Dec 2026 19:55:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le site des impôts inaccessible, quelques heures après les avertissements de Sébastien Lecornu</title>
+    <link>https://www.cyberattaque.org/le-site-des-impots-inaccessible-quelques-heures-apres-les-avertissements-de-sebastien-lecornu/</link>
+    <description>Le site Internet de l&amp;#8217;administration fiscale française, impots.gouv.fr, est inaccessible ce mercredi 30 décembre 2026. Le portail affiche...
+L’article Le site des impôts inaccessible, quelques heures après les…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 19:26:28 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du Sud</title>
+    <link>https://www.cyberattaque.org/apres-lassemblee-nationale-le-hacker-0xruby-sen-prend-a-jacques-bompard-et-a-la-ligue-du-sud/</link>
+    <description>Le hacker 0xRuby poursuit son offensive contre les sites Internet liés à la vie politique française. Ce mercredi...
+L’article Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 18:50:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand</title>
+    <link>https://therecord.media/singapore-cyberattacks-hiv-ai</link>
+    <description>A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting…</description>
+    <source>The Record</source>
+    <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Properstar : le portail immobilier suisse victime de deux cyberattaques en moins d’un mois</title>
+    <link>https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/</link>
+    <description>Le portail international d’annonces immobilières Properstar, dont le siège est situé à Lausanne, en Suisse, informe ses utilisateurs...
+L’article Properstar : le portail immobilier suisse victime de deux cyberattaques…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 18:28:21 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Ville de Paris : plus de 6 400 comptes de sa plateforme citoyenne en fuite</title>
+    <link>https://www.cyberattaque.org/ville-de-paris-plus-de-6-400-comptes-de-sa-plateforme-citoyenne-en-fuite/</link>
+    <description>Lancée en 2022, « Décider pour Paris » est la plateforme numérique de participation citoyenne de la Ville...
+L’article Ville de Paris : plus de 6 400 comptes de sa plateforme citoyenne en fuite est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Wed, 30 Dec 2026 17:05:47 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Princess Cruises phishing emails use real customer booking data</title>
     <link>https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/</link>
     <description>Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]</description>
@@ -95,6 +171,13 @@ L’article Des milliers d’iPhone piratés : le malware P7 se cache dans les l
 L’article Cyberattaque chez Libertic : l’intimité des membres du site libertin…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Wed, 30 Dec 2026 12:50:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] NCSC statement on algorithms requiring post-quantum cryptography migration</title>
+    <link>https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration</link>
+    <description>NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.</description>
+    <source>NCSC UK</source>
+    <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
   </item>
   <item>
     <title>[Élevé] New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
@@ -332,74 +415,6 @@ Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est appa
 L’article Faille critique : ASUS demande de ne plus utiliser 239 modèles…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Tue, 29 Dec 2026 22:59:19 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
-    <link>https://therecord.media/wyoming-state-government-cyberattacks</link>
-    <description>The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”</description>
-    <source>The Record</source>
-    <pubDate>Tue, 29 Dec 2026 21:19:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] PaperCut patches seven flaws exploited in zero-day attacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
-    <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 29 Dec 2026 15:36:45 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
-    <link>https://therecord.media/playstation-privacy-policy-ai</link>
-    <description>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</description>
-    <source>The Record</source>
-    <pubDate>Tue, 29 Dec 2026 19:45:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Hackers exploit critical RCE flaw in ByteDance AI agent</title>
-    <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
-    <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Tue, 29 Dec 2026 14:17:32 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Gemini : du code de Google dérobé lors d’une cyberattaque</title>
-    <link>https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/</link>
-    <description>Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests.
-Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 29 Dec 2026 18:39:22 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] France Alumni victime d’un vol de données personnelles</title>
-    <link>https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/</link>
-    <description>France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis.
-Cet article France Alumni victime d&amp;rsquo;un vol de données personnelles est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 29 Dec 2026 18:29:52 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : Monoprix alerte les clients de son programme de fidélité</title>
-    <link>https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/</link>
-    <description>Monoprix, enseigne majeure de la grande distribution française et filiale du groupe Casino, est à son tour confrontée...
-L’article Cyberattaque : Monoprix alerte les clients de son programme de fidélité est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 29 Dec 2026 18:18:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Akatsuki Cyber Team : dans les coulisses d’un pirate</title>
-    <link>https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/</link>
-    <description>Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF.
-Cet article Akatsuki Cyber Team : dans les coulisses d&amp;rsquo;un pirate est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 29 Dec 2026 17:15:18 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google confirme une cyberattaque contre son IA Gemini</title>
-    <link>https://www.cyberattaque.org/google-frappe-par-une-cyberattaque-du-code-de-deux-de-ses-ia-gemini-derobe/</link>
-    <description>Même les géants de l’intelligence artificielle ne sont plus épargnés. Ce mardi 29 décembre 2026, Google a confirmé...
-L’article Google confirme une cyberattaque contre son IA Gemini est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 29 Dec 2026 16:59:10 +0000</pubDate>
   </item>
 </channel>
 </rss>
