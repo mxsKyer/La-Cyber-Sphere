@@ -6,6 +6,36 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+    <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
+    <description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 31 Dec 2026 07:47:50 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
+    <link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
+    <description>Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 31 Dec 2026 06:48:44 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+    <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+    <description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.
+
+The activity involved Numa, an AI agent harness…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 31 Dec 2026 06:44:13 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+    <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+    <description>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…</description>
+    <source>BleepingComputer</source>
+    <pubDate>Wed, 30 Dec 2026 17:47:28 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Intelligence and security agencies specify four cryptologic algorithms that need attention now</title>
     <link>https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades</link>
     <description>The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.</description>
@@ -287,134 +317,6 @@ L’article DentMaster : les données des véhicules et de leurs propriétaires�
     <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…</description>
     <source>The Hacker News</source>
     <pubDate>Wed, 30 Dec 2026 10:48:45 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
-    <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
-    <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
-
-The way in was a public demo…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 30 Dec 2026 08:08:42 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Guerre des forums pirates : DarkForums pris pour cible</title>
-    <link>https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/</link>
-    <description>Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques.
-Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 30 Dec 2026 01:04:29 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] LEAKED.CX ferme après le vol de sa base de données</title>
-    <link>https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/</link>
-    <description>LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données.
-Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 30 Dec 2026 00:27:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] TikTok Hunter, l’étrange chasse aux dollars</title>
-    <link>https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/</link>
-    <description>TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€.
-Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 30 Dec 2026 00:19:01 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Crypto.com, 2,9 millions d’adresses électroniques à vendre</title>
-    <link>https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/</link>
-    <description>Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing.
-Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Wed, 30 Dec 2026 00:06:24 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-160619 — PaperCut MF Deserialization of Untrusted Data Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619</link>
-    <description>PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618</link>
-    <description>PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616</link>
-    <description>PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182</link>
-    <description>PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-107101 — Trellix HX Console Authentication Bypass by Spoofing Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101</link>
-    <description>Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-13403 — Trellix HX Console Server-Side Request Forgery Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403</link>
-    <description>Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566</link>
-    <description>Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-107105 — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105</link>
-    <description>Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-30</pubDate>
-  </item>
-  <item>
-    <title>[Faible] GTA 6 : un kit d’arnaque informatique vendu 200 dollars</title>
-    <link>https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/</link>
-    <description>GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web.
-Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM.</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 29 Dec 2026 23:45:18 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Voided : un pirate pirate des pirates et vol 14 435 comptes</title>
-    <link>https://www.zataz.com/voided/</link>
-    <description>Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate !
-Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en…</description>
-    <source>ZATAZ</source>
-    <pubDate>Tue, 29 Dec 2026 23:35:51 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Happy 17th Birthday to KrebsOnSecurity.com</title>
-    <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
-    <description>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…</description>
-    <source>Krebs on Security</source>
-    <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Faille critique : ASUS demande de ne plus utiliser 239 modèles d’ordinateurs</title>
-    <link>https://www.cyberattaque.org/asus-faille-securite-239-ordinateurs-portables-cve-2026-137719/</link>
-    <description>Le constructeur informatique taïwanais ASUS vient de prendre une décision radicale face à la découverte d&amp;#8217;une vulnérabilité informatique...
-L’article Faille critique : ASUS demande de ne plus utiliser 239 modèles…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Tue, 29 Dec 2026 22:59:19 +0000</pubDate>
   </item>
 </channel>
 </rss>
