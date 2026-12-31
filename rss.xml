@@ -6,6 +6,122 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Anthropic confirms failed cyberattacks amid Google AI breach</title>
+    <link>https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/</link>
+    <description>Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 31 Dec 2026 11:14:11 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Vail Resorts data breach exposed personal info of 8.9 million guests</title>
+    <link>https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/</link>
+    <description>Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 31 Dec 2026 10:49:47 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Marne : les données personnelles de jeunes sapeurs-pompiers en fuite</title>
+    <link>https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/</link>
+    <description>Les données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées sur un...
+L’article Marne : les données personnelles de jeunes sapeurs-pompiers en fuite est apparu en premier sur…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 15:34:02 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données</title>
+    <link>https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/</link>
+    <description>Une semaine après la suspension de nombreux services en ligne de Suez à la suite d’une cyberattaque, le...
+L’article Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 15:29:18 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</title>
+    <link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+    <description>ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.
+
+According to the virtual networking solutions…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 31 Dec 2026 20:47:26 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées</title>
+    <link>https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/</link>
+    <description>Au lendemain de l’annonce d’une cyberattaque chez Keepcool, c’est au tour d’un autre géant français du fitness d’alerter...
+L’article Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 15:16:09 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Galeries Lafayette : les historiques d’achats des clients en fuite</title>
+    <link>https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/</link>
+    <description>Les cyberattaques et incidents de sécurité se multiplient dans le secteur du commerce français en cette fin d’année...
+L’article Galeries Lafayette : les historiques d’achats des clients en fuite est apparu en premier…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 15:12:20 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Alptis : des données de santé et bancaires dérobées après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/</link>
+    <description>La fin d’année 2026 continue d’être marquée par une succession de cyberattaques visant des entreprises françaises. Selon les...
+L’article Alptis : des données de santé et bancaires dérobées après une cyberattaque est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Zoho confirms data breach after hackers compromise employee accounts</title>
+    <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
+    <description>Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 31 Dec 2026 09:45:30 -0500</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand</title>
+    <link>https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom</link>
+    <description>The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major…</description>
+    <source>The Record</source>
+    <pubDate>Thu, 31 Dec 2026 14:37:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] France pulls the plug on state websites amid ‘unprecedented’ hacks</title>
+    <link>https://therecord.media/france-cyberattacks-website-offline</link>
+    <description>The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is…</description>
+    <source>The Record</source>
+    <pubDate>Thu, 31 Dec 2026 14:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués</title>
+    <link>https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/</link>
+    <description>Quelques heures après la confirmation d&amp;#8217;une intrusion informatique au sein de France Titres (ANTS) par le ministre de...
+L’article Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 13:45:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Spanish soccer federation hit by cyberattack ahead of winter transfer window</title>
+    <link>https://therecord.media/spain-football-rfef-cyberattack</link>
+    <description>Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.</description>
+    <source>The Record</source>
+    <pubDate>Thu, 31 Dec 2026 13:15:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>[Faible] La Banque Populaire alerte ses clients après une cyberattaque</title>
+    <link>https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/</link>
+    <description>L’incident de sécurité survenu chez iPaidThat touche désormais les deux principaux réseaux bancaires du groupe BPCE. Après la...
+L’article La Banque Populaire alerte ses clients après une cyberattaque est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 12:17:34 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</title>
+    <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
+    <description>GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.
+
+"Last night we became aware of a potential…</description>
+    <source>The Hacker News</source>
+    <pubDate>Thu, 31 Dec 2026 17:24:01 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] ANTS : une nouvelle cyberattaque confirmée, les demandes de permis de conduire suspendues</title>
     <link>https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/</link>
     <description>La série noire se poursuit pour les administrations françaises. Ce jeudi 31 décembre 2026, le ministre de l’Intérieur,...
@@ -117,6 +233,13 @@ The activity involved Numa, an AI agent harness…</description>
     <pubDate>Thu, 31 Dec 2026 06:44:13 +0530</pubDate>
   </item>
   <item>
+    <title>[Critique] CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777</link>
+    <description>Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.</description>
+    <source>CISA — Catalogue KEV</source>
+    <pubDate>2026-12-31</pubDate>
+  </item>
+  <item>
     <title>[Faible] European banks shut off online services as cyberattacks surge</title>
     <link>https://therecord.media/european-banks-shut-online-services-amid-ai-fears</link>
     <description>At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks…</description>
@@ -151,151 +274,6 @@ The activity involved Numa, an AI agent harness…</description>
 L’article Zoho : des hackers accèdent aux données de facturation des clients après une…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Wed, 30 Dec 2026 20:12:44 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque : l’École de Navigation Française découvre des fichiers suspects datant de 2018</title>
-    <link>https://www.cyberattaque.org/permis-bateau-cyberattaque-lecole-de-navigation-francaise-decouvre-des-fichiers-suspects-datant-de-2018/</link>
-    <description>Exclu cyberattaque.org. Spécialisée dans la formation des candidats au permis bateau, l’École de Navigation Française (ENF Paris) informe...
-L’article Cyberattaque : l’École de Navigation Française découvre des fichiers…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 20:04:37 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Rhode Island cancels New Year court dates after cyberattack</title>
-    <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
-    <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 19:55:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le site des impôts inaccessible, quelques heures après les avertissements de Sébastien Lecornu</title>
-    <link>https://www.cyberattaque.org/le-site-des-impots-inaccessible-quelques-heures-apres-les-avertissements-de-sebastien-lecornu/</link>
-    <description>Le site Internet de l&amp;#8217;administration fiscale française, impots.gouv.fr, est inaccessible ce mercredi 30 décembre 2026. Le portail affiche...
-L’article Le site des impôts inaccessible, quelques heures après les…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 19:26:28 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du Sud</title>
-    <link>https://www.cyberattaque.org/apres-lassemblee-nationale-le-hacker-0xruby-sen-prend-a-jacques-bompard-et-a-la-ligue-du-sud/</link>
-    <description>Le hacker 0xRuby poursuit son offensive contre les sites Internet liés à la vie politique française. Ce mercredi...
-L’article Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 18:50:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand</title>
-    <link>https://therecord.media/singapore-cyberattacks-hiv-ai</link>
-    <description>A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting…</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 18:30:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Properstar : le portail immobilier suisse victime de deux cyberattaques en moins d’un mois</title>
-    <link>https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/</link>
-    <description>Le portail international d’annonces immobilières Properstar, dont le siège est situé à Lausanne, en Suisse, informe ses utilisateurs...
-L’article Properstar : le portail immobilier suisse victime de deux cyberattaques…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 18:28:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Ville de Paris : plus de 6 400 comptes de sa plateforme citoyenne en fuite</title>
-    <link>https://www.cyberattaque.org/ville-de-paris-plus-de-6-400-comptes-de-sa-plateforme-citoyenne-en-fuite/</link>
-    <description>Lancée en 2022, « Décider pour Paris » est la plateforme numérique de participation citoyenne de la Ville...
-L’article Ville de Paris : plus de 6 400 comptes de sa plateforme citoyenne en fuite est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 17:05:47 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Princess Cruises phishing emails use real customer booking data</title>
-    <link>https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/</link>
-    <description>Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 11:31:42 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/</link>
-    <description>La série noire se poursuit pour les plateformes de facturation électronique. La Caisse d’Épargne informe ses clients professionnels...
-L’article Caisse d’Épargne : les IBAN de clients professionnels menacés après une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 16:20:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</title>
-    <link>https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</link>
-    <description>An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 10:26:18 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
-    <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
-    <description>A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.
-
-The activity, which took place on…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 30 Dec 2026 20:48:58 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</title>
-    <link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
-    <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.
-
-The list of critical- and…</description>
-    <source>The Hacker News</source>
-    <pubDate>Wed, 30 Dec 2026 20:37:26 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques</title>
-    <link>https://www.cyberattaque.org/des-milliers-diphone-pirates-le-malware-p7-se-cache-dans-les-logos-de-grandes-marques/</link>
-    <description>Posséder un iPhone ne garantit pas d&amp;#8217;être à l&amp;#8217;abri des cybercriminels. Dans un rapport publié le 29 décembre...
-L’article Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 14:53:21 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Apache Software Foundation discloses breach, resets credentials</title>
-    <link>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</link>
-    <description>The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 08:58:29 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Slovakia confirms cyberattack on government systems</title>
-    <link>https://therecord.media/slovakia-cyberattack-government-office</link>
-    <description>Slovakia’s Government Office —  a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 13:15:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Webinar: Why protecting passwords is no longer enough</title>
-    <link>https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/</link>
-    <description>Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 08:10:18 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] AI agents breached dozens of systems in Uzbekistan hacking campaign</title>
-    <link>https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan</link>
-    <description>A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] 26-year-old Linux glibc flaw gives hackers root on most distros</title>
-    <link>https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/</link>
-    <description>A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 07:51:52 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque chez Libertic : l’intimité des membres du site libertin menacée</title>
-    <link>https://www.cyberattaque.org/cyberattaque-chez-libertic-lintimite-des-membres-du-site-libertin-menacee/</link>
-    <description>Réseau social spécialisé dans les rencontres libertines, Libertic confirme avoir été victime d’une cyberattaque le 23 décembre 2026....
-L’article Cyberattaque chez Libertic : l’intimité des membres du site libertin…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 12:50:09 +0000</pubDate>
   </item>
 </channel>
 </rss>
