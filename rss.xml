@@ -6,6 +6,40 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Moyen] Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+    <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+    <description>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+"Attackers…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 01 Jan 2027 12:32:29 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</title>
+    <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+    <description>Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+
+The company said an unauthorized third-party used a Zapier team member's account to gain…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 01 Jan 2027 12:24:38 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Moyen] CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation</title>
+    <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
+
+The agency, on Thursday, added…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 01 Jan 2027 11:17:13 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+    <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+    <description>Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…</description>
+    <source>The Hacker News</source>
+    <pubDate>Fri, 01 Jan 2027 07:33:26 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Datadog, géant de la surveillance informatique, frappé par une cyberattaque</title>
     <link>https://www.cyberattaque.org/datadog-geant-de-la-surveillance-informatique-frappe-par-une-cyberattaque/</link>
     <description>Le géant américain de la surveillance et de la sécurité des infrastructures cloud Datadog confirme avoir été victime...
@@ -159,93 +193,6 @@ L’article La Banque Populaire alerte ses clients après une cyberattaque est a
 L’article ANTS : une nouvelle cyberattaque confirmée, les demandes de permis de conduire…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Thu, 31 Dec 2026 10:30:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Suisse : Magic Pass victime d’une cyberattaque, les données des skieurs compromises</title>
-    <link>https://www.cyberattaque.org/suisse-magic-pass-victime-dune-cyberattaque-les-donnees-des-skieurs-compromises/</link>
-    <description>En pleine saison hivernale, Magic Pass, le célèbre abonnement donnant accès à de nombreuses stations de ski, informe...
-L’article Suisse : Magic Pass victime d’une cyberattaque, les données des skieurs compromises est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 09:06:38 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
-    <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
-    <description>Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.
-
-The AI behemoth detected and successfully blocked attempts to…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 14:21:31 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</title>
-    <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
-    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 14:18:35 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</title>
-    <link>https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</link>
-    <description>Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.
-
-To that end, the tech giant said it's rolling out hybrid…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 14:04:19 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] New Vim flaw allows Linux, macOS command execution when opening files</title>
-    <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
-    <description>A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 31 Dec 2026 03:15:23 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Cyberattaque de Parcoursup : plus de 2 millions d’enregistrements en fuite</title>
-    <link>https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/</link>
-    <description>La série noire se poursuit pour les institutions françaises. Ce jeudi 31 décembre 2026, le hacker 0xRuby, déjà...
-L’article Cyberattaque de Parcoursup : plus de 2 millions d’enregistrements en fuite est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 08:01:00 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Impôts, PayFiP, Assemblée nationale : les sites de l’État tombent les uns après les autres</title>
-    <link>https://www.cyberattaque.org/impots-payfip-assemblee-nationale-les-sites-de-letat-tombent-les-uns-apres-les-autres/</link>
-    <description>La France termine l’année 2026 dans une situation particulièrement préoccupante pour la sécurité et la disponibilité de ses...
-L’article Impôts, PayFiP, Assemblée nationale : les sites de l’État tombent les uns après…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 07:28:33 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Interflora : 2,5 millions de clients revendiqués par un hacker</title>
-    <link>https://www.cyberattaque.org/cyberattaque-interflora-25-millions-de-clients-revendiques-par-un-hacker/</link>
-    <description>Le géant de la livraison de fleurs Interflora se retrouve dans le viseur d’un pirate informatique. Ce mercredi...
-L’article Interflora : 2,5 millions de clients revendiqués par un hacker est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 05:18:42 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Linktree alerte ses utilisateurs 5 mois après sa cyberattaque</title>
-    <link>https://www.cyberattaque.org/linktree-alerte-ses-utilisateurs-5-mois-apres-sa-cyberattaque/</link>
-    <description>Utilisée par plus de 70 millions de personnes dans le monde, notamment des influenceurs, des artistes et des...
-L’article Linktree alerte ses utilisateurs 5 mois après sa cyberattaque est apparu en premier sur…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 05:01:49 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] La NSA dévoile les algorithmes cryptographiques menacés par l’IA</title>
-    <link>https://www.cyberattaque.org/la-nsa-devoile-les-algorithmes-cryptographiques-menaces-par-lia/</link>
-    <description>Les inquiétudes que nous relayons depuis plusieurs semaines autour des capacités cryptographiques de l’intelligence artificielle se précisent. Ce...
-L’article La NSA dévoile les algorithmes cryptographiques menacés par…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 04:23:44 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
-    <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
-    <description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 07:47:50 +0530</pubDate>
   </item>
 </channel>
 </rss>
