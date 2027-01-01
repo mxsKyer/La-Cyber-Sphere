@@ -6,6 +6,37 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Datadog, géant de la surveillance informatique, frappé par une cyberattaque</title>
+    <link>https://www.cyberattaque.org/datadog-geant-de-la-surveillance-informatique-frappe-par-une-cyberattaque/</link>
+    <description>Le géant américain de la surveillance et de la sécurité des infrastructures cloud Datadog confirme avoir été victime...
+L’article Datadog, géant de la surveillance informatique, frappé par une cyberattaque est apparu en…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 01 Jan 2027 00:04:19 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Élevé] Cyberattaque de Plaud : des enregistrements audio et des conversations confidentielles compromis</title>
+    <link>https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/</link>
+    <description>Spécialisée dans les enregistreurs audio intelligents capables de transcrire et de résumer des conversations grâce à l’intelligence artificielle,...
+L’article Cyberattaque de Plaud : des enregistrements audio et des…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 23:48:10 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur</title>
+    <link>https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/</link>
+    <description>L’année 2027 débute avec une nouvelle revendication de cyberattaque visant une collectivité française. Le hacker 0xRuby, déjà à...
+L’article Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur est…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Thu, 31 Dec 2026 23:35:13 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Virginia declares state of emergency over escalating AI cyberattacks</title>
+    <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
+    <description>Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]</description>
+    <source>BleepingComputer</source>
+    <pubDate>Thu, 31 Dec 2026 15:56:54 -0500</pubDate>
+  </item>
+  <item>
     <title>[Faible] Anthropic confirms failed cyberattacks amid Google AI breach</title>
     <link>https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/</link>
     <description>Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]</description>
@@ -215,65 +246,6 @@ L’article La NSA dévoile les algorithmes cryptographiques menacés par…</de
     <description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key…</description>
     <source>The Hacker News</source>
     <pubDate>Thu, 31 Dec 2026 07:47:50 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
-    <link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
-    <description>Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 06:48:44 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
-    <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
-    <description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.
-
-The activity involved Numa, an AI agent harness…</description>
-    <source>The Hacker News</source>
-    <pubDate>Thu, 31 Dec 2026 06:44:13 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
-    <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777</link>
-    <description>Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.</description>
-    <source>CISA — Catalogue KEV</source>
-    <pubDate>2026-12-31</pubDate>
-  </item>
-  <item>
-    <title>[Faible] European banks shut off online services as cyberattacks surge</title>
-    <link>https://therecord.media/european-banks-shut-online-services-amid-ai-fears</link>
-    <description>At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks…</description>
-    <source>The Record</source>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
-    <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
-    <description>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote…</description>
-    <source>BleepingComputer</source>
-    <pubDate>Wed, 30 Dec 2026 17:47:28 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Intelligence and security agencies specify four cryptologic algorithms that need attention now</title>
-    <link>https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades</link>
-    <description>The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Snap to pay $350 million and make sweeping changes in deal over child safety harms</title>
-    <link>https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement</link>
-    <description>A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.</description>
-    <source>The Record</source>
-    <pubDate>Wed, 30 Dec 2026 20:52:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Zoho : des hackers accèdent aux données de facturation des clients après une cyberattaque</title>
-    <link>https://www.cyberattaque.org/zoho-des-hackers-accedent-aux-donnees-de-facturation-des-clients-apres-une-cyberattaque/</link>
-    <description>Éditeur indien de logiciels professionnels, notamment connu pour ses solutions de gestion de la relation client (CRM), de...
-L’article Zoho : des hackers accèdent aux données de facturation des clients après une…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Wed, 30 Dec 2026 20:12:44 +0000</pubDate>
   </item>
 </channel>
 </rss>
