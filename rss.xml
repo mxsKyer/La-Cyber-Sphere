@@ -6,6 +6,22 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours</title>
+    <link>https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/</link>
+    <description>L&amp;#8217;année 2027 commence sous tension pour le secteur de la facturation électronique. Sellsy, éditeur français de logiciels de...
+L’article Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 01 Jan 2027 20:45:00 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées</title>
+    <link>https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/</link>
+    <description>Info Cyberattaque.org. L&amp;#8217;année 2027 commence par une nouvelle revendication de cyberattaque d&amp;#8217;une ampleur considérable contre l&amp;#8217;État français. Ce...
+L’article Cyberattaque du ministère du Logement :…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Fri, 01 Jan 2027 19:45:00 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées</title>
     <link>https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/</link>
     <description>Le secteur hôtelier continue d’être durement touché par les cyberattaques. Accor, l’un des plus importants groupes hôteliers au...
@@ -138,29 +154,6 @@ The agency, on Thursday, added…</description>
 L’article Datadog, géant de la surveillance informatique, frappé par une cyberattaque est apparu en…</description>
     <source>Cyberattaque.org</source>
     <pubDate>Fri, 01 Jan 2027 00:04:19 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Cyberattaque de Plaud : des enregistrements audio et des conversations confidentielles compromis</title>
-    <link>https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/</link>
-    <description>Spécialisée dans les enregistreurs audio intelligents capables de transcrire et de résumer des conversations grâce à l’intelligence artificielle,...
-L’article Cyberattaque de Plaud : des enregistrements audio et des…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 23:48:10 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur</title>
-    <link>https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/</link>
-    <description>L’année 2027 débute avec une nouvelle revendication de cyberattaque visant une collectivité française. Le hacker 0xRuby, déjà à...
-L’article Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Thu, 31 Dec 2026 23:35:13 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Virginia declares state of emergency over escalating AI cyberattacks</title>
-    <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
-    <description>Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]</description>
-    <source>BleepingComputer</source>
-    <pubDate>Thu, 31 Dec 2026 15:56:54 -0500</pubDate>
   </item>
 </channel>
 </rss>
