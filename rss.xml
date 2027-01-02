@@ -6,6 +6,15 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</title>
+    <link>https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html</link>
+    <description>The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.
+
+The exploit…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 02 Jan 2027 07:22:58 +0530</pubDate>
+  </item>
+  <item>
     <title>[Faible] Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours</title>
     <link>https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/</link>
     <description>L&amp;#8217;année 2027 commence sous tension pour le secteur de la facturation électronique. Sellsy, éditeur français de logiciels de...
@@ -130,30 +139,6 @@ L’article Kumulus Vape victime d’une cyberattaque après l’exploitation de
 The company said an unauthorized third-party used a Zapier team member's account to gain…</description>
     <source>The Hacker News</source>
     <pubDate>Fri, 01 Jan 2027 12:24:38 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation</title>
-    <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
-    <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
-
-The agency, on Thursday, added…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 11:17:13 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
-    <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
-    <description>Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 07:33:26 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Datadog, géant de la surveillance informatique, frappé par une cyberattaque</title>
-    <link>https://www.cyberattaque.org/datadog-geant-de-la-surveillance-informatique-frappe-par-une-cyberattaque/</link>
-    <description>Le géant américain de la surveillance et de la sécurité des infrastructures cloud Datadog confirme avoir été victime...
-L’article Datadog, géant de la surveillance informatique, frappé par une cyberattaque est apparu en…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 01 Jan 2027 00:04:19 +0000</pubDate>
   </item>
 </channel>
 </rss>
