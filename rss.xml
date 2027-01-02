@@ -6,6 +6,51 @@
   <description>Alertes critiques et élevées, résumées et sourcées.</description>
   <language>fr-fr</language>
   <item>
+    <title>[Faible] Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down</title>
+    <link>https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html</link>
+    <description>Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and "funds have been drained" from some customers of its Alby Cloud hosting service, it said…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 02 Jan 2027 18:00:52 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses</title>
+    <link>https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html</link>
+    <description>Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses,…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 02 Jan 2027 17:55:16 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Critique] Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software</title>
+    <link>https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html</link>
+    <description>AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the…</description>
+    <source>The Hacker News</source>
+    <pubDate>Sat, 02 Jan 2027 17:30:38 +0530</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Meilisearch : des clés donnant un accès total aux projets clients dérobées</title>
+    <link>https://www.cyberattaque.org/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobees/</link>
+    <description>Meilisearch, entreprise française spécialisée dans les technologies de recherche pour les sites internet et les applications, confirme avoir...
+L’article Meilisearch : des clés donnant un accès total aux projets clients…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 02 Jan 2027 09:55:37 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Alby piraté : des utilisateurs signalent des vols de bitcoins</title>
+    <link>https://www.cyberattaque.org/alby-pirate-des-utilisateurs-signalent-des-vols-de-bitcoins/</link>
+    <description>L&amp;#8217;année 2027 commence particulièrement mal pour le secteur des cryptomonnaies. Ce samedi 2 janvier, Alby, spécialiste des portefeuilles...
+L’article Alby piraté : des utilisateurs signalent des vols de bitcoins…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 02 Jan 2027 07:48:03 +0000</pubDate>
+  </item>
+  <item>
+    <title>[Faible] Basecamp et HEY victimes d’une cyberattaque : une clé d’accès laissée publique pendant plus d’un an</title>
+    <link>https://www.cyberattaque.org/basecamp-et-hey-victimes-dune-cyberattaque-une-cle-dacces-laissee-publique-pendant-plus-dun-an/</link>
+    <description>L&amp;#8217;éditeur américain 37signals, à l&amp;#8217;origine de la plateforme de gestion de projets Basecamp et du service de messagerie...
+L’article Basecamp et HEY victimes d&amp;rsquo;une cyberattaque : une clé d&amp;rsquo;accès…</description>
+    <source>Cyberattaque.org</source>
+    <pubDate>Sat, 02 Jan 2027 07:32:07 +0000</pubDate>
+  </item>
+  <item>
     <title>[Faible] New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</title>
     <link>https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html</link>
     <description>The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.
@@ -68,77 +113,6 @@ L’article Clementine.fr : une possible cyberattaque inquiète les clients…</
     <description>A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]</description>
     <source>BleepingComputer</source>
     <pubDate>Fri, 01 Jan 2027 08:31:39 -0500</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Zapier révèle une cyberattaque qui a duré près de quatre mois</title>
-    <link>https://www.cyberattaque.org/zapier-revele-une-cyberattaque-qui-a-dure-pres-de-quatre-mois/</link>
-    <description>Utilisée par plus de 3,4 millions d’entreprises à travers le monde, la plateforme américaine d’automatisation Zapier confirme avoir...
-L’article Zapier révèle une cyberattaque qui a duré près de quatre mois est apparu…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 01 Jan 2027 12:43:39 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
-    <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
-    <description>Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 17:00:00 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Faible] JCDecaux touché par une cyberattaque, cinq sociétés du groupe concernées</title>
-    <link>https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/</link>
-    <description>Les répercussions de la cyberattaque contre Basware continuent de s’étendre parmi les grandes entreprises françaises. JCDecaux, numéro un...
-L’article JCDecaux touché par une cyberattaque, cinq sociétés du groupe…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 01 Jan 2027 11:26:23 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Critique] ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
-    <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
-    <description>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 16:50:28 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Critique] CEVA Logistics : 7,5 millions d’enregistrements revendiqués chez une filiale de CMA CGM</title>
-    <link>https://www.cyberattaque.org/ceva-logistics-75-millions-denregistrements-revendiques-chez-une-filiale-de-cma-cgm/</link>
-    <description>L’année 2027 débute avec une nouvelle revendication visant un poids lourd de l’économie française. Le groupe de ransomware...
-L’article CEVA Logistics : 7,5 millions d’enregistrements revendiqués chez une filiale de CMA…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 01 Jan 2027 11:19:06 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Kumulus Vape victime d’une cyberattaque après l’exploitation de deux failles PrestaShop</title>
-    <link>https://www.cyberattaque.org/kumulus-vape-victime-dune-cyberattaque-apres-lexploitation-de-deux-failles-prestashop/</link>
-    <description>Spécialiste français de la vente en ligne de cigarettes électroniques et de produits de vapotage, Kumulus Vape a...
-L’article Kumulus Vape victime d’une cyberattaque après l’exploitation de deux failles PrestaShop est…</description>
-    <source>Cyberattaque.org</source>
-    <pubDate>Fri, 01 Jan 2027 11:00:56 +0000</pubDate>
-  </item>
-  <item>
-    <title>[Faible] Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years</title>
-    <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
-    <description>Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 16:02:44 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Moyen] Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
-    <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
-    <description>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
-
-"Attackers…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 12:32:29 +0530</pubDate>
-  </item>
-  <item>
-    <title>[Élevé] Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</title>
-    <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
-    <description>Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
-
-The company said an unauthorized third-party used a Zapier team member's account to gain…</description>
-    <source>The Hacker News</source>
-    <pubDate>Fri, 01 Jan 2027 12:24:38 +0530</pubDate>
   </item>
 </channel>
 </rss>
